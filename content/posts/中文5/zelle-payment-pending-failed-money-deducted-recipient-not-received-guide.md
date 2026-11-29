@@ -129,7 +129,6 @@ CBPayments按钮仅用于访问CBPayments官网了解服务，不代表Zelle、�
 ## Zelle官方参考资料
 
 - [Zelle：付款已发送但收款人未收到怎么办](https://www.zelle.com/faq/i-sent-money-someone-and-they-never-received-it-what-should-i-do)
-- [Bank of America：Zelle付款状态、限额和收款信息核对](https://www.bankofamerica.com/online-banking/zelle-faqs/)
 - [Zelle：官方支持与联系入口（付款问题通常由金融机构处理）](https://www.zellepay.com/contact-us)
 - [Bank of America：Zelle付款状态、限额和收款信息核对](https://www.bankofamerica.com/online-banking/zelle-faqs/)
 - [Wells Fargo：Zelle收款登记与Pending付款取消说明](https://www.wellsfargo.com/help/online-banking/zelle-faqs/)
