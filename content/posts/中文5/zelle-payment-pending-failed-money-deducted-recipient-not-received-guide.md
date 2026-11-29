@@ -68,7 +68,7 @@ Zelle官方帮助指出，只有某些Pending付款可取消，例如收款人�
 
 ## 付款因银行或Zelle安全检查被拒
 
-Zelle官方“Payment Declined”说明，付款无法完成可能是银行或卡片发行方拒绝，也可能触发Zelle自动安全标记。遇到一般错误，按页面提示处理；如果提示资金来源有问题，确认绑定账户或卡片仍有效、账户没有冻结、银行允许该类交易。可以联系金融机构核实是否收到请求。
+Zelle官方联系页面说明，付款和注册问题通常由提供Zelle服务的合作金融机构处理。若银行App显示付款被拒或无法完成，先按具体错误提示检查资金来源，再通过银行或信用社的官方渠道核实是否收到授权、是否触发交易限制或安全审核。银行的Zelle帮助页面也可能列出该机构自己的限额和拒绝情形；这些规则不一定适用于其他银行。
 
 若错误没有说明具体原因，不要通过拆分金额、频繁换收款人或重复提交来绕开安全检查。Zelle或金融机构可能因交易风险审查而暂时拒绝付款，外部用户未必能获得完整风控原因。等待一段时间后再按官方建议尝试，或联系银行/信用社客服；不要把账户验证信息交给任何声称能解除限制的第三方。
 
@@ -129,7 +129,7 @@ CBPayments按钮仅用于访问CBPayments官网了解服务，不代表Zelle、�
 ## Zelle官方参考资料
 
 - [Zelle：付款已发送但收款人未收到怎么办](https://www.zelle.com/faq/i-sent-money-someone-and-they-never-received-it-what-should-i-do)
-- [Zelle：付款被拒的原因与处理建议](https://help.venmo.com/cs/articles/payment-declined-vhel228)
+- [Bank of America：Zelle付款状态、限额和收款信息核对](https://www.bankofamerica.com/online-banking/zelle-faqs/)
 - [Zelle：官方支持与联系入口（付款问题通常由金融机构处理）](https://www.zellepay.com/contact-us)
 - [Bank of America：Zelle付款状态、限额和收款信息核对](https://www.bankofamerica.com/online-banking/zelle-faqs/)
 - [Wells Fargo：Zelle收款登记与Pending付款取消说明](https://www.wellsfargo.com/help/online-banking/zelle-faqs/)
