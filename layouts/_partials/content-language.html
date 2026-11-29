@@ -1,0 +1,28 @@
+{{- $dir := "" -}}
+{{- with .File -}}
+  {{- $dir = .Dir | strings.TrimSuffix "/" -}}
+{{- end -}}
+{{- $dir = replace $dir "\\" "/" -}}
+{{- $language := dict "html" site.Language.Lang "locale" site.Language.LanguageCode "schema" site.Language.Lang -}}
+{{- $folders := dict
+  "英文" (dict "html" "en" "locale" "en_US" "schema" "en")
+  "英文2" (dict "html" "en" "locale" "en_US" "schema" "en")
+  "中文" (dict "html" "zh-CN" "locale" "zh_CN" "schema" "zh-CN")
+  "中文1" (dict "html" "zh-CN" "locale" "zh_CN" "schema" "zh-CN")
+  "中文2" (dict "html" "zh-CN" "locale" "zh_CN" "schema" "zh-CN")
+  "中文3" (dict "html" "zh-CN" "locale" "zh_CN" "schema" "zh-CN")
+  "中文4" (dict "html" "zh-CN" "locale" "zh_CN" "schema" "zh-CN")
+  "中文5" (dict "html" "zh-CN" "locale" "zh_CN" "schema" "zh-CN")
+  "香港" (dict "html" "zh-HK" "locale" "zh_HK" "schema" "zh-HK")
+  "日语" (dict "html" "ja-JP" "locale" "ja_JP" "schema" "ja-JP")
+  "越南语" (dict "html" "vi-VN" "locale" "vi_VN" "schema" "vi-VN")
+-}}
+{{- range $folder, $values := $folders -}}
+  {{- $root := printf "posts/%s" $folder -}}
+  {{- if or (eq $dir $root) (hasPrefix $dir (printf "%s/" $root)) -}}
+    {{- $language = $values -}}
+  {{- end -}}
+{{- $dir = replace $dir "\\" "/" -}}
+{{- end -}}
+{{- $dir = replace $dir "\\" "/" -}}
+{{- return $language -}}
