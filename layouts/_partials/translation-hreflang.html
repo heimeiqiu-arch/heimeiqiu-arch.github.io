@@ -1,0 +1,9 @@
+{{- $current := .RelPermalink -}}
+{{- range site.Data.translation_pairs -}}
+  {{- $sourceURL := .source.url -}}
+  {{- $targetURL := .target.url -}}
+  {{- if or (eq $current $sourceURL) (eq $current $targetURL) -}}
+<link rel="alternate" hreflang="{{ .source.lang }}" href="{{ $sourceURL | absURL }}">
+<link rel="alternate" hreflang="{{ .target.lang }}" href="{{ $targetURL | absURL }}">
+  {{- end -}}
+{{- end -}}
