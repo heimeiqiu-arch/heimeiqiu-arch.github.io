@@ -1,6 +1,6 @@
 ---
 title: "海外 SaaS 扣款显示陌生商户名怎么办？账单描述符核对流程"
-date: 2026-12-04T02:30:00+08:00
+date: 2026-12-04T02:20:00+08:00
 slug: "overseas-saas-unknown-statement-descriptor-identification-guide"
 description: "海外 SaaS 账单上的商户名称与产品品牌不一致时，按订阅记录、金额、日期、收据和发卡行信息逐项核对，区分可解释差异与需尽快报告的异常。"
 tags:
