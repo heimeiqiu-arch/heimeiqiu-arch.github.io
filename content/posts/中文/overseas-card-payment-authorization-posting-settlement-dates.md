@@ -1,6 +1,6 @@
 ---
 title: "海外卡付款日期和入账日期不同？看懂授权、清算与结算"
-date: 2026-12-04T10:00:00+08:00
+date: 2026-12-04T01:05:00+08:00
 slug: "overseas-card-payment-authorization-posting-settlement-dates"
 description: "海外卡付款后，商户订单时间、银行卡待处理记录和正式入账日期可能不同。本文梳理授权、请款、清算与结算，并给出核对账单和避免重复付款的方法。"
 tags:
