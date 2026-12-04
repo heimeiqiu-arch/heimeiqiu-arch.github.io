@@ -14,7 +14,7 @@ draft: false
 - [海外网站弹出 3D Secure 验证怎么办？](/posts/中文5/3d-secure-authentication-overseas-card-payment-guide/)介绍在线支付验证与失败排查。
 - [海外网站要求账单地址和邮编，AVS 如何验证？](/posts/中文5/overseas-card-billing-address-postal-code-avs-guide/)说明地址信息核对。
 - [CVV/CVC、安全码、PIN 和验证码有什么区别？](/posts/中文5/cvv-cvc-card-security-code-vs-pin-otp-online-payment/)帮助区分不同验证信息。
-- [陌生的海外银行卡账单商户名怎么核对？](/posts/中文5/unrecognized-card-statement-descriptor-overseas-merchant-charge-guide/)解释账单描述与品牌名不一致的情形。
+- [支付令牌与真实银行卡号有什么区别？](/posts/中文5/payment-token-vs-card-number-online-card-storage-guide/)说明线上保存卡片时的令牌化概念。
 
 ## 汇率、费用与取现
 
