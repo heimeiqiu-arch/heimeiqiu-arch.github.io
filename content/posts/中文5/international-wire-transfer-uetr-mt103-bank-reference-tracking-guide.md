@@ -17,6 +17,9 @@ categories:
 
 SWIFT 将 UETR（Unique End-to-End Transaction Reference，唯一端到端交易参考号）定义为一个 36 字符的唯一识别编号，用于跟踪通过 SWIFT 传递的付款指令；其说明指出，UETR 用于识别和追踪付款生命周期中的相关消息。[SWIFT：What is a UETR?](https://www.swift.com/payments/what-unique-end-end-transaction-reference-uetr) SWIFT 的 MT 标准资料则把 MT103 列为客户付款报文类型之一，并在适用消息中要求包含 UETR 字段。这些编号和报文是银行间付款处理资料，不是消费者直接操作的银行账户或自动到账保证。
 
+
+其他国际电汇费用与收款资料见[国际电汇指南](/guides/international-wire/)。
+
 ## UETR、MT103 与银行参考号的区别
 
 ### UETR：跨境付款生命周期的识别号
@@ -100,4 +103,4 @@ UETR 是 SWIFT 跨境付款的端到端参考号；MT103 是客户付款报文�
 - [SWIFT：Standards MT Usage Guidelines（MT103 与 UETR 字段说明）](https://www2.swift.com/knowledgecentre/rest/v1/publications/usug_20230720/1.0/usug_20230720.pdf?logDownload=true)
 - [SWIFT：Swift Frontend Tracker（面向客户的付款跟踪方案概述）](https://www.swift.com/products/swift-frontend-tracker)
 
-相关阅读：[国际汇款 OUR、SHA、BEN 费用承担方式说明](/posts/中文5/international-wire-transfer-our-sha-ben-fees-explained/)。
+相关阅读：[国际汇款 OUR、SHA、BEN 费用承担方式说明](/posts/中文5/international-wire-our-sha-ben-fee-options-guide/)。
