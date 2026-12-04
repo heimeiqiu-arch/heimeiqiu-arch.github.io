@@ -1,6 +1,6 @@
 ---
 title: "银行卡换新后海外 SaaS 订阅会怎样？保存卡片与自动更新说明"
-date: 2026-12-04T19:03:00+08:00
+date: 2026-12-04T18:44:00+08:00
 slug: "replaced-card-overseas-saas-subscription-card-updater-guide"
 description: "说明银行卡补发、到期或换号后，海外 SaaS 已保存的付款资料如何影响续费，介绍参与式卡片更新服务的范围及用户核对办法。"
 tags:
