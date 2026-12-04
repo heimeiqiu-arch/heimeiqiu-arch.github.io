@@ -98,4 +98,4 @@ FBI IC3 的建议包括使用第二渠道验证账户资料变更，并在电话
 - [FBI IC3：Business E-mail Compromise: The $5 Billion Scam（供应商付款变更与核验建议）](https://www.ic3.gov/PSA/2017/PSA170504)
 - [FBI IC3：Business Email Compromise: The $55 Billion Scam（防范建议及资金转移后的处理）](https://www.ic3.gov/PSA/2024/PSA240911)
 
-相关阅读：[跨境汇款 OUR、SHA、BEN 费用承担方式说明](/posts/中文5/international-wire-transfer-our-sha-ben-fees-explained/)。
+相关阅读：[跨境汇款 OUR、SHA、BEN 费用承担方式说明](/posts/中文5/international-wire-our-sha-ben-fee-options-guide/)。
