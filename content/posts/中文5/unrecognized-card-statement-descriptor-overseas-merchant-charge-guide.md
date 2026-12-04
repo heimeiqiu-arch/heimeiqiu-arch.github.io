@@ -1,6 +1,6 @@
 ---
 title: "支付令牌和真实银行卡号有什么区别？线上保存卡片说明"
-date: 2026-12-04T19:35:00+08:00
+date: 2026-12-04T18:46:00+08:00
 slug: "payment-token-vs-card-number-online-card-storage-guide"
 description: "介绍 EMV 支付令牌如何替代银行卡主账号用于特定交易，解释其与虚拟卡、商户保存卡片及换卡更新的差异和安全边界。"
 tags:
