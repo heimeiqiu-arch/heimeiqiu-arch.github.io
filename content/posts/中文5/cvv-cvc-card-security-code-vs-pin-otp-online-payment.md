@@ -1,6 +1,6 @@
 ---
 title: "海外网站付款为什么要填 CVV？安全码、PIN 和验证码的区别"
-date: 2026-12-04T19:14:00+08:00
+date: 2026-12-04T18:45:00+08:00
 slug: "cvv-cvc-card-security-code-vs-pin-otp-online-payment"
 description: "解释 CVV/CVC 银行卡安全码在海外线上付款中的用途，并区分银行卡 PIN 与银行一次性验证码，说明哪些场景应停止操作。"
 tags:
