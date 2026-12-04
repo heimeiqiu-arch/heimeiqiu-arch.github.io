@@ -17,6 +17,9 @@ categories:
 
 SWIFT 负责维护若干国际数据标准。它将 BIC（Business Identifier Code）定义为用于寻址消息、路由业务交易和识别业务参与方的代码；将 IBAN（International Bank Account Number）定义为便于自动处理跨境付款的国际银行账号格式。[SWIFT：数据标准概览](https://www.swift.com/standards/data-standards) 这些标识的作用不同：BIC 标识机构或业务方，IBAN 在采用该标准的国家/地区用于标识账户信息，不能相互替代。
 
+
+本主题的费用、到账和追踪资料也可从[国际电汇指南](/guides/international-wire/)进入。
+
 ## 常见字段分别代表什么
 
 ### 收款人姓名或受益人名称
@@ -70,7 +73,7 @@ BIC 是国际标准 ISO 9362 下的业务识别码，通常由 8 位或 11 位�
 
 **误用中间行信息。** 不同币种、银行和付款路线可能需要不同中间行；使用不匹配的中间行信息可能导致延迟、查询或退回。以开户行针对该收款币种的正式说明为准。
 
-**忽略付款币种和费用。** 即使银行识别了账号和 BIC，付款仍可能涉及汇率转换、收款行收费或中间行费用。费用承担方式 OUR、SHA、BEN 的解释见[国际汇款费用承担说明](/posts/中文5/international-wire-transfer-our-sha-ben-fee-options-guide/)；具体金额和收款结果以银行提供的付款说明为准。
+**忽略付款币种和费用。** 即使银行识别了账号和 BIC，付款仍可能涉及汇率转换、收款行收费或中间行费用。费用承担方式 OUR、SHA、BEN 的解释见[国际汇款费用承担说明](/posts/中文5/international-wire-our-sha-ben-fee-options-guide/)；具体金额和收款结果以银行提供的付款说明为准。
 
 ## 常见问题
 
