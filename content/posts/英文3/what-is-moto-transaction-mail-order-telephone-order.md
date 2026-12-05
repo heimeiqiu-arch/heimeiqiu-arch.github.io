@@ -39,7 +39,7 @@ The physical card is not read at the merchant's point of sale. This means the tr
 | E-commerce | Customer enters or uses payment credentials in an online checkout or app | No |
 | Card-present | Customer pays at a physical or attended/unattended terminal with the card or device present, according to the applicable acceptance method | Yes or an accepted payment device is presented |
 
-These categories describe how a transaction is initiated or accepted. They do not by themselves determine the authorization outcome. The network, acquirer, issuer, merchant setup, and applicable transaction indicators all matter. For a broader overview, see [what card-not-present payments mean](/posts/英文/what-is-card-not-present-transaction/).
+These categories describe how a transaction is initiated or accepted. They do not by themselves determine the authorization outcome. The network, acquirer, issuer, merchant setup, and applicable transaction indicators all matter. For a broader overview, see [what card-not-present payments mean](/posts/英文/card-present-vs-card-not-present-transactions/).
 
 ## MOTO Is Not the Same as a Subscription
 
