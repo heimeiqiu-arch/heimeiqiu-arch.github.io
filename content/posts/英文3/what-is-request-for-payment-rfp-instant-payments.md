@@ -46,7 +46,7 @@ Do not treat an RFP as an automatic payment authorization or assume that it has 
 
 The Federal Reserve lists request-for-payment capability as an optional FedNow feature for participating institutions. The service is offered to banks and credit unions; it is not a standalone consumer app. A bank decides whether and how to expose the capability to its customers.
 
-The Clearing House's RTP Operating Rules define an RFP as a payment-related message submitted to request an RTP payment from a customer of a receiving participant. The RTP Network also supports other payment-related messages, such as remittance advice. Institutions determine what channels and options they make available.
+The Clearing House's RTP Operating Rules define an RFP as a payment-related message submitted to request an RTP payment from a customer of a receiving participant. The RTP Network also supports other payment-related messages, such as remittance advice. Institutions determine what channels and options they make available. For a comparison of the two U.S. instant payment networks, see [FedNow vs. RTP: How U.S. Instant Payment Networks Differ](/posts/英文/fednow-vs-rtp-us-instant-payment-networks/).
 
 An RFP received through one provider does not mean every bank supports the same format or workflow. Ask your institution whether it supports incoming requests, how it verifies the sender, and how to report a suspicious request.
 
