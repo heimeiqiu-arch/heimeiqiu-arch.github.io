@@ -131,6 +131,76 @@ jobs:
           test -f public/robots.txt
           test -f public/sitemap.xml
 
+      - name: Validate generated Sitemap
+        run: |
+          python - <<'PY'
+          from collections import Counter
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import sys
+          import xml.etree.ElementTree as ET
+
+          sitemap_path = Path("public/sitemap.xml")
+          site_host = "heimeiqiu-arch.github.io"
+          site_prefix = "https://heimeiqiu-arch.github.io/"
+          sitemap_ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+          errors = []
+          try:
+              root = ET.parse(sitemap_path).getroot()
+          except (ET.ParseError, OSError) as exc:
+              print(f"ERROR: sitemap.xml is not valid XML: {exc}")
+              sys.exit(1)
+
+          if root.tag != sitemap_ns + "urlset":
+              errors.append(f"Unexpected root element: {root.tag!r}; expected sitemap urlset")
+
+          url_nodes = root.findall(f"./{sitemap_ns}url")
+          loc_nodes = root.findall(f"./{sitemap_ns}url/{sitemap_ns}loc")
+          urls = [(node.text or "").strip() for node in loc_nodes]
+
+          if not url_nodes:
+              errors.append("Sitemap contains no <url> entries")
+          if len(urls) != len(url_nodes):
+              errors.append("One or more <url> entries are missing a direct <loc> value")
+          if any(not url for url in urls):
+              errors.append("Sitemap contains an empty <loc>")
+
+          for url in urls:
+              parsed = urlsplit(url)
+              if (
+                  not url.startswith(site_prefix)
+                  or parsed.scheme != "https"
+                  or parsed.netloc != site_host
+              ):
+                  errors.append(f"URL is outside the expected HTTPS site: {url}")
+                  continue
+
+              path_segments = [segment.lower() for segment in parsed.path.split("/") if segment]
+              if "tags" in path_segments:
+                  errors.append(f"Tag URL must not be included in the sitemap: {url}")
+
+          duplicates = sorted(url for url, count in Counter(urls).items() if count > 1)
+          if duplicates:
+              errors.append(f"Duplicate <loc> values found ({len(duplicates)}):")
+              errors.extend(f"  {url}" for url in duplicates[:30])
+
+          count = len(urls)
+          print(f"Sitemap URL count: {count}")
+          if count < 1000 or count > 4500:
+              errors.append(
+                  f"URL count {count} is outside the expected safety range 1000-4500"
+              )
+
+          if errors:
+              print("Sitemap validation FAILED:")
+              for error in errors:
+                  print(f"- {error}")
+              sys.exit(1)
+
+          print("Sitemap validation PASSED: valid XML, expected host, no tag URLs, no duplicates.")
+          PY
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -148,3 +218,43 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Wait for GitHub Pages propagation
+        run: sleep 30
+
+      - name: Smoke test deployed Sitemap
+        env:
+          SITEMAP_URL: https://heimeiqiu-arch.github.io/sitemap.xml
+        run: |
+          set -euo pipefail
+          sitemap_file="$(mktemp)"
+          trap 'rm -f "$sitemap_file"' EXIT
+
+          for attempt in {1..6}; do
+            response="$(curl -sS -L -o "$sitemap_file" -w '%{http_code}|%{content_type}' "$SITEMAP_URL" || true)"
+            status="${response%%|*}"
+            content_type="${response#*|}"
+
+            if [[ "$status" == "200" && "${content_type,,}" == *xml* ]]; then
+              python - "$sitemap_file" <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+
+          root = ET.parse(sys.argv[1]).getroot()
+          expected = "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset"
+          if root.tag != expected:
+              raise SystemExit(f"Unexpected online sitemap root: {root.tag}")
+          print("Online Sitemap smoke test passed.")
+          PY
+              echo "HTTP $status; Content-Type: $content_type"
+              exit 0
+            fi
+
+            echo "Attempt $attempt/6: HTTP $status; Content-Type: $content_type"
+            if [[ "$attempt" -lt 6 ]]; then
+              sleep 10
+            fi
+          done
+
+          echo "ERROR: deployed Sitemap did not return HTTP 200 with an XML Content-Type."
+          exit 1

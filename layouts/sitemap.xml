@@ -1,0 +1,43 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{- $seen := slice -}}
+  {{- range .Pages -}}
+    {{- $isHome := eq .Kind "home" -}}
+    {{- $isPost := and (eq .Kind "page") (eq .Section "posts") -}}
+    {{- $isCategory := and (or (eq .Kind "taxonomy") (eq .Kind "term")) (eq .Data.Plural "categories") -}}
+    {{- $isTag := and (or (eq .Kind "taxonomy") (eq .Kind "term")) (eq .Data.Plural "tags") -}}
+    {{- $isTagPath := or (eq .RelPermalink "/tags") (hasPrefix .RelPermalink "/tags/") -}}
+    {{- $isNoindex := or .Params.noindex .Params.hidden .Sitemap.Disable -}}
+    {{- $isAllowed := or $isHome $isPost $isCategory -}}
+    {{- if and $isAllowed (not $isTag) (not $isTagPath) (not $isNoindex) .Permalink (not (in $seen .Permalink)) -}}
+      {{- $seen = $seen | append .Permalink -}}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{- if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML (.Lastmod.Format "2006-01-02T15:04:05-07:00") }}</lastmod>
+    {{- end }}
+    {{- with .Sitemap.ChangeFreq }}
+    <changefreq>{{ . }}</changefreq>
+    {{- end }}
+    {{- if ge .Sitemap.Priority 0.0 }}
+    <priority>{{ . }}</priority>
+    {{- end }}
+    {{- if .IsTranslated }}
+      {{- range .Translations }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.LanguageCode }}"
+                href="{{ .Permalink }}"
+                />
+      {{- end }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.LanguageCode }}"
+                href="{{ .Permalink }}"
+                />
+    {{- end }}
+  </url>
+    {{- end -}}
+  {{- end -}}
+</urlset>
