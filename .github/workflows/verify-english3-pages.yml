@@ -1,0 +1,120 @@
+name: Verify English 3 article pages
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/verify-english3-pages.yml"
+      - "content/posts/英文3/**"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Wait for Pages deployment
+        run: sleep 60
+
+      - name: Verify changed article pages
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import html
+          import os
+          import re
+          import subprocess
+          import sys
+          import time
+          import urllib.request
+          from html.parser import HTMLParser
+
+          before = os.environ.get("PUSH_BEFORE", "")
+          after = os.environ["PUSH_AFTER"]
+          if not before or set(before) == {"0"}:
+              before = subprocess.check_output(
+                  ["git", "rev-parse", f"{after}^"], text=True
+              ).strip()
+          changed = subprocess.check_output(
+              ["git", "diff", "--name-only", "--diff-filter=AM", before, after],
+              text=True,
+          ).splitlines()
+          posts = [
+              path for path in changed
+              if path.startswith("content/posts/英文3/")
+              and path.endswith(".md")
+              and not path.endswith("/_index.md")
+          ]
+          if not posts:
+              posts = subprocess.check_output(
+                  ["git", "log", "-1", "--format=", "--name-only", "--", "content/posts/英文3"],
+                  text=True,
+              ).splitlines()
+              posts = [p for p in posts if p.endswith(".md") and not p.endswith("/_index.md")]
+          if not posts:
+              raise SystemExit("No English 3 article found to verify.")
+
+          class TitleParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.in_title = False
+                  self.title = []
+              def handle_starttag(self, tag, attrs):
+                  if tag.lower() == "title":
+                      self.in_title = True
+              def handle_endtag(self, tag):
+                  if tag.lower() == "title":
+                      self.in_title = False
+              def handle_data(self, data):
+                  if self.in_title:
+                      self.title.append(data)
+
+          failures = []
+          for path in posts:
+              raw = open(path, encoding="utf-8").read()
+              match = re.search(r'(?m)^url:\s*["\']?([^"\'\r\n]+)', raw)
+              title_match = re.search(r'(?m)^title:\s*["\'](.+?)["\']\s*$', raw)
+              if not match or not title_match:
+                  failures.append(f"{path}: missing front matter url or title")
+                  continue
+              url = "https://heimeiqiu-arch.github.io" + match.group(1).strip()
+              expected = title_match.group(1)
+              success = False
+              for attempt in range(1, 7):
+                  try:
+                      request = urllib.request.Request(
+                          url, headers={"User-Agent": "CBPayments-Article-Page-Check"}
+                      )
+                      with urllib.request.urlopen(request, timeout=20) as response:
+                          body = response.read().decode("utf-8", errors="replace")
+                          status = response.status
+                      if status == 200:
+                          parser = TitleParser()
+                          parser.feed(body)
+                          actual = html.unescape("".join(parser.title)).strip()
+                          if expected in actual:
+                              print(f"PASS HTTP {status}: {url} — {actual}")
+                              success = True
+                              break
+                          failures.append(f"{url}: page title mismatch; expected {expected!r}, got {actual!r}")
+                          break
+                      failures.append(f"{url}: HTTP {status}")
+                  except Exception as exc:
+                      print(f"Attempt {attempt}/6 failed for {url}: {exc}")
+                  if attempt < 6:
+                      time.sleep(10)
+              if not success and not any(url in item for item in failures):
+                  failures.append(f"{url}: page was not verified")
+
+          if failures:
+              print("\n".join(failures))
+              sys.exit(1)
+          PY
