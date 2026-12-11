@@ -55,7 +55,7 @@ jobs:
           ]
           if not posts:
               posts = subprocess.check_output(
-                  ["git", "log", "--format=", "--name-only", "--", "content/posts/英文3"],
+                  ["git", "-c", "core.quotepath=false", "log", "--format=", "--name-only", "--", "content/posts/英文3"],
                   text=True,
               ).splitlines()
               posts = [p for p in posts if p.endswith(".md") and not p.endswith("/_index.md")]
