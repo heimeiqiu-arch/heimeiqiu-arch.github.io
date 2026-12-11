@@ -36,6 +36,7 @@ jobs:
           import time
           import urllib.request
           from html.parser import HTMLParser
+          from urllib.parse import quote
 
           before = os.environ.get("PUSH_BEFORE", "")
           after = os.environ["PUSH_AFTER"]
@@ -86,7 +87,7 @@ jobs:
               if not match or not title_match:
                   failures.append(f"{path}: missing front matter url or title")
                   continue
-              url = "https://heimeiqiu-arch.github.io" + match.group(1).strip()
+              url = "https://heimeiqiu-arch.github.io" + quote(match.group(1).strip(), safe="/")
               expected = title_match.group(1)
               success = False
               for attempt in range(1, 7):
