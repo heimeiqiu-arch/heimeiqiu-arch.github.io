@@ -59,6 +59,7 @@ jobs:
                   text=True,
               ).splitlines()
               posts = [p for p in posts if p.endswith(".md") and not p.endswith("/_index.md")]
+              posts = posts[:1]  # The most recent matching article is listed first by git log.
           if not posts:
               raise SystemExit("No English 3 article found to verify.")
 
