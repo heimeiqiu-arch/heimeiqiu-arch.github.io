@@ -1,6 +1,6 @@
 ---
 title: "ACH Return Code R30: RDFI Not in Check Truncation Program"
-date: 2026-12-12
+date: 2026-12-11
 slug: "ach-return-code-r30-rdfi-not-in-check-truncation-program"
 url: "/posts/英文3/ach-return-code-r30-rdfi-not-in-check-truncation-program/"
 description: "Learn what ACH return code R30 means, why it is an uncommon check-truncation return, how it differs from R33, and what an ODFI should verify."
