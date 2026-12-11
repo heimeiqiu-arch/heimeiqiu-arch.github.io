@@ -50,11 +50,11 @@ That starting point differs from a simple count beginning on the original settle
 
 ## R23 compared with other ACH return codes
 
-- **R23 vs. R24:** R23 means the Receiver refused a credit. R24 means the RDFI received what appears to be a duplicate entry. A duplicate may already be addressed by a reversal, so confirm the trace number, amount, date, and related entries before issuing a second refund or payment. See [ACH return code R24: Duplicate Entry](/posts/英文3/ach-return-code-r24-duplicate-entry/).
+- **R23 vs. R24:** R23 means the Receiver refused a credit. R24 means the RDFI received what appears to be a duplicate entry. A duplicate may already be addressed by a reversal, so confirm the trace number, amount, date, and related entries before issuing a second refund or payment. See [ACH return code R24: Duplicate Entry](/posts/英文/ach-return-code-r24-duplicate-entry/).
 - **R23 vs. R20:** R20 means the account is a non-transaction account against which the submitted transaction is prohibited or limited. It does not simply mean that the Receiver refused a particular credit. See [ACH return code R20: Non-Transaction Account](/posts/英文3/ach-return-code-r20-non-transaction-account/).
 - **R23 vs. R29:** R29 is the corporate customer’s notice that a specific entry was not authorized, and Nacha’s mapping limits it to CCD and CTX entries. R23 is the broader return reason for a refused credit entry. Do not substitute one code for another without confirming the entry type and return facts. See [ACH return code R29: Corporate Customer Advises Not Authorized](/posts/英文3/ach-return-code-r29-corporate-customer-not-authorized/).
 
-If a return instead says an account is closed or cannot be located, compare [R02 and R03](/posts/英文3/ach-return-code-r02-vs-r03-account-closed-vs-no-account/). Those codes describe account-status issues rather than a Receiver’s refusal of a credit.
+If a return instead says an account is closed or cannot be located, compare [R02 and R03](/posts/英文/ach-return-code-r02-vs-r03-account-closed-vs-no-account/). Those codes describe account-status issues rather than a Receiver’s refusal of a credit.
 
 ## What should an Originator do after receiving R23?
 
