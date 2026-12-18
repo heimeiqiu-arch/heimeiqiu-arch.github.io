@@ -201,4 +201,4 @@ A virtual card may be useful for Zoom subscriptions if it is compatible with the
 
 If a payment fails, investigate the reason before retrying. Checking the account's subscription status and the card's transaction history can help prevent unnecessary duplicate attempts.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Canva accepts virtual cards](/posts/does-canva-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Canva accepts virtual cards](/posts/英文/does-canva-accept-virtual-cards/).

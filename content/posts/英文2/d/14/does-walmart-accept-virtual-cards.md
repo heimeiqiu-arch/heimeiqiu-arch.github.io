@@ -72,7 +72,7 @@ Review the following before submitting:
 
 A mismatch between the information submitted and the details used for verification can cause a payment to fail.
 
-For more information, see our guide to [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more information, see our guide to [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Review Online and International Payment Restrictions
 
@@ -158,7 +158,7 @@ A transaction may be declined or left incomplete if required verification is not
 
 A pending card authorization does not necessarily mean that an order has been completed. Payment processing and order confirmation are related but distinct steps.
 
-**What to do:** Review Walmart's order status and your card's transaction history. Read our guide to [virtual card authorization holds and available balance](/posts/virtual-card-authorization-holds-available-balance/) for a clearer explanation of pending authorizations.
+**What to do:** Review Walmart's order status and your card's transaction history. Read our guide to [virtual card authorization holds and available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) for a clearer explanation of pending authorizations.
 
 If the status remains unclear, contact Walmart through its official Help Centre and ask your issuer about the pending transaction.
 

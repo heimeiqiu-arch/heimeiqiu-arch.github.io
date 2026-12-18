@@ -1,6 +1,7 @@
 ---
 title: バーチャルカードでプロジェクト管理ツールを支払える？タスク管理サービスの料金と注意点
-slug: virtual-card-project-management-payment-guide
+slug: virtual-card-project-management-task-payment-guide
+description: "プロジェクト・タスク管理ツールの利用料金をバーチャルカードで決済する際の座席数変更による課金変動、自動更新管理、確認すべき条件を解説。"
 date: 2026-10-08
 draft: false
 categories:

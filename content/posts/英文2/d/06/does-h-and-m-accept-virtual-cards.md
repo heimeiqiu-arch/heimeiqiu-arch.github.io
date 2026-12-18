@@ -145,7 +145,7 @@ If the order confirmation is missing:
 
 Pending authorizations can temporarily affect your available balance. The time needed for a hold to be released depends on the merchant and issuer.
 
-For additional information, see [how virtual card authorization holds affect available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For additional information, see [how virtual card authorization holds affect available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## How Do Refunds Work With an H&M Virtual Card Purchase?
 
@@ -155,7 +155,7 @@ Refund timing depends on the merchant, the card issuer, and the transaction stat
 
 Keep your order number, return confirmation, and refund records. If your virtual card has expired or been replaced, ask the issuer how the refund will be handled.
 
-For a broader explanation, read [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For a broader explanation, read [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Are Virtual Cards Suitable for Fashion Shopping?
 

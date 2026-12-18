@@ -113,7 +113,7 @@ For recurring subscriptions, confirm that the virtual card remains active and th
 
 Teams can also make subscription administration easier by assigning a clear billing owner, recording renewal dates, and reviewing seat counts regularly. Keep payment credentials restricted to authorized administrators and follow your organization's expense policies.
 
-If you use virtual cards across multiple software services, see [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) for a general explanation of card types and common limitations. For another software-billing example, read [whether Atlassian accepts virtual cards](/posts/does-atlassian-accept-virtual-cards/).
+If you use virtual cards across multiple software services, see [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) for a general explanation of card types and common limitations. For another software-billing example, read [whether Atlassian accepts virtual cards](/posts/英文/does-atlassian-accept-virtual-cards/).
 
 ## Frequently asked questions
 

@@ -225,4 +225,4 @@ A virtual card may work for Figma when the available checkout supports it and th
 
 If a payment fails, investigate the cause before retrying. Checking both the subscription status and the issuer's transaction history can help prevent unnecessary duplicate attempts.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Notion accepts virtual cards](/posts/does-notion-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Notion accepts virtual cards](/posts/英文/does-notion-accept-virtual-cards/).

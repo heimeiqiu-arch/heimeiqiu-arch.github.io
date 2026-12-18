@@ -54,7 +54,7 @@ Google Workspace is a business productivity subscription that can include Gmail,
 
 Workspace billing may be managed through the Google Admin console or by a reseller. If your business subscription is reseller-managed, the reseller may be responsible for changing the payment method.
 
-For more details, read our guide on [whether Google Workspace accepts virtual cards](/posts/does-google-workspace-accept-virtual-cards/).
+For more details, read our guide on [whether Google Workspace accepts virtual cards](/posts/英文/does-google-workspace-accept-virtual-cards/).
 
 ## How to Pay for Google Drive Storage With a Virtual Card
 
@@ -168,4 +168,4 @@ A virtual card may be suitable for a Google Drive storage subscription when your
 
 Before paying, identify whether you are managing personal Google One storage or a business Google Workspace subscription. Check recurring-payment support, available funds, card status, and the billing provider. If a payment fails, investigate the cause before trying again.
 
-For more background, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Google Workspace accepts virtual cards](/posts/does-google-workspace-accept-virtual-cards/).
+For more background, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Google Workspace accepts virtual cards](/posts/英文/does-google-workspace-accept-virtual-cards/).

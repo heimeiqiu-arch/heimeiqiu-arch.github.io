@@ -51,7 +51,7 @@ A card that works at one online store may not necessarily work at another.
 
 Some payment systems check the billing address or postal code associated with a card. Enter the billing details supplied by your issuer, and do not automatically substitute the delivery address unless your provider's instructions allow it.
 
-For more guidance, see [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more guidance, see [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Check the Final Amount
 
@@ -76,13 +76,13 @@ Common reasons include:
 - **Checkout limitations:** The payment flow does not support that specific card.
 - **Temporary errors:** A technical interruption prevents the transaction from completing.
 
-Read the error message and review your card activity. If the cause is unclear, contact the issuer rather than repeatedly submitting the same payment. You can also read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+Read the error message and review your card activity. If the cause is unclear, contact the issuer rather than repeatedly submitting the same payment. You can also read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If the Payment Is Pending?
 
 A pending authorization does not necessarily mean that your order has been completed. Check the order status and your card activity before trying again. If the order is not confirmed but a pending transaction appears, avoid immediately placing the same order a second time.
 
-If the status does not resolve within the expected period, contact PetSmart or your card provider. Timing depends on the payment process and issuer. For more details, see [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+If the status does not resolve within the expected period, contact PetSmart or your card provider. Timing depends on the payment process and issuer. For more details, see [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## Frequently Asked Questions
 

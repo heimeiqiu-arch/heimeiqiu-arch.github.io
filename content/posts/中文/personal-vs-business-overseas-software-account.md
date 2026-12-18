@@ -1,5 +1,5 @@
 ---
-title: "购买海外软件时，个人账户和企业账户有什么区别？ 指南"
+title: "购买海外软件时，个人账户和企业账户有什么区别？"
 date: 2026-11-08T13:00:00+08:00
 slug: "personal-vs-business-overseas-software-account"
 description: "海外软件个人版与企业版在成员管理、权限、账单和费用结构上可能不同，本文帮助用户按实际需求选择。"

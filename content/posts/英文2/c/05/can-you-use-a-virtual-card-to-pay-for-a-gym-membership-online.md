@@ -35,7 +35,7 @@ Confirm that the gym accepts the card network and funding type you have. A succe
 
 Most monthly memberships use stored payment details to collect future payments automatically. Your card must remain usable when the next billing date arrives. If the card is single-use, expires soon, or has restrictions that prevent later charges, the first payment may succeed while a renewal fails.
 
-For background on how renewal dates and billing periods work, see [virtual card billing cycles and subscription charges](/posts/virtual-card-billing-cycles-how-subscription-charges-are-scheduled/).
+For background on how renewal dates and billing periods work, see [virtual card billing cycles and subscription charges](/posts/英文/virtual-card-billing-cycles-how-subscription-charges-are-scheduled/).
 
 ### 3. Whether the available balance and limits are sufficient
 
@@ -70,7 +70,7 @@ Common causes include:
 - **Authentication was not completed.** The issuer may require an additional security step.
 - **The merchant's processor rejects the transaction.** A decline can occur on the merchant or processor side, even when the card details are correct.
 
-For a practical troubleshooting checklist, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a practical troubleshooting checklist, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 If the payment fails, read the decline message, confirm your card settings and balance, and contact the gym or issuer to identify the reason. Avoid making many repeated attempts in a short period, since repeated authorizations can create confusion or temporary holds.
 

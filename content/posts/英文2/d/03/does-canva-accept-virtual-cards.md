@@ -229,4 +229,4 @@ A virtual card may work for Canva Pro if it is supported by the checkout and app
 
 If a payment fails, identify the cause before retrying. Confirm the subscription status and investigate pending transactions to avoid unnecessary duplicate attempts.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Adobe accepts virtual cards](/posts/does-adobe-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Adobe accepts virtual cards](/posts/英文/does-adobe-accept-virtual-cards/).

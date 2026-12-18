@@ -82,7 +82,7 @@ These terms refer to different parts of a card transaction.
 
 These identifiers are not interchangeable. A descriptor is generally useful for recognising a charge, while reference numbers can help support teams investigate a particular transaction.
 
-For more detail, see [What Is an Acquirer Reference Number (ARN)?](/posts/acquirer-reference-number-arn-explained/) and [What Is a Retrieval Reference Number (RRN) in Payments?](/posts/retrieval-reference-number-rrn-explained/).
+For more detail, see [What Is an Acquirer Reference Number (ARN)?](/posts/英文/acquirer-reference-number-arn-explained/) and [What Is a Retrieval Reference Number (RRN) in Payments?](/posts/英文/retrieval-reference-number-rrn-explained/).
 
 ## How Can Customers Identify an Unfamiliar Charge?
 

@@ -65,7 +65,7 @@ Clearing 还可能涉及授权金额与最终清算金额的匹配。某些行�
 
 ## 付款人和商户怎样核对状态
 
-**持卡人：** 查看银行 App 中交易是待处理还是正式入账，再对照商户订单、收据和金额。如果商户称付款成功但订单未更新，提供订单号让商户查处理状态；若银行出现重复的待处理或已入账记录，可参阅[银行卡待处理授权与额度占用说明](/posts/中文5/card-pending-authorization-hold-overseas-payment-guide/)和[重复授权与重复入账核对指南](/posts/中文5/duplicate-card-charges-pending-authorizations-posted-transactions-guide/)。
+**持卡人：** 查看银行 App 中交易是待处理还是正式入账，再对照商户订单、收据和金额。如果商户称付款成功但订单未更新，提供订单号让商户查处理状态；若银行出现重复的待处理或已入账记录，可参阅[银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)和[重复授权与重复入账核对指南](/posts/中文5/duplicate-card-charges-pending-authorizations-posted-transactions-guide/)。
 
 **商户：** 在支付处理后台查看授权、capture、清算和 payout 的不同对象或事件，不要只看网页上的“付款成功”提示。对账时关联订单号、支付对象 ID、capture 记录、清算批次、退款和 payout 记录。
 

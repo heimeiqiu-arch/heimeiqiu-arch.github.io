@@ -1,5 +1,5 @@
 ---
-title: "海外网站付款遇到 3D Secure 验证怎么办？ 指南"
+title: "海外网站付款遇到 3D Secure 验证怎么办？"
 date: 2026-11-08T13:00:00+08:00
 slug: "3d-secure-verification-overseas-payment"
 description: "3D Secure 是部分线上银行卡交易使用的额外验证机制，本文介绍常见验证方式、失败排查和安全注意事项。"

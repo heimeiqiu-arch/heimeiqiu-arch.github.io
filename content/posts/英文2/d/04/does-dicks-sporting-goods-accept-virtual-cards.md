@@ -54,7 +54,7 @@ Online payment systems may compare the billing address or postal code entered at
 
 Use the billing information associated with your virtual card and follow your provider's instructions. Do not automatically use the shipping address as the billing address unless your issuer says that is appropriate.
 
-For additional guidance, see [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For additional guidance, see [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Check the Final Amount and Currency
 
@@ -79,7 +79,7 @@ Common causes of a declined payment include:
 - **Checkout limitations:** The particular payment flow does not support the card.
 - **Temporary errors:** A technical issue interrupts the payment process.
 
-Start with the checkout error message and your card's transaction history. If the reason is unclear, contact the issuer rather than repeatedly submitting the same transaction. You may also find [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/) useful.
+Start with the checkout error message and your card's transaction history. If the reason is unclear, contact the issuer rather than repeatedly submitting the same transaction. You may also find [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/) useful.
 
 ## What If Your Payment Is Pending?
 
@@ -87,7 +87,7 @@ A pending authorization does not necessarily mean that the order is complete. Ch
 
 If the order is not confirmed but the card shows a pending transaction, avoid immediately placing the same order again. Doing so could create duplicate orders or additional authorization attempts. Contact the retailer or issuer if you cannot determine the status.
 
-For more detail, read [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more detail, read [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## Frequently Asked Questions
 

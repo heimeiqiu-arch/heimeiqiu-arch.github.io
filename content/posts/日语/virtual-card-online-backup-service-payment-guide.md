@@ -1,6 +1,7 @@
 ---
 title: バーチャルカードでオンラインバックアップサービスを支払える？クラウドバックアップの料金と注意点
-slug: virtual-card-online-backup-payment-guide
+slug: virtual-card-online-backup-service-payment-guide
+description: "クラウドバックアップサービスの利用料金をバーチャルカードで支払う前に確認したい容量追加時の請求額、自動更新と限度額の設定ポイントを解説。"
 date: 2026-10-08
 draft: false
 categories:

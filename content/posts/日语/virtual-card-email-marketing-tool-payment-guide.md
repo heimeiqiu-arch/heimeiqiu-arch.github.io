@@ -1,6 +1,7 @@
 ---
 title: バーチャルカードでメールマーケティングツールを支払える？配信サービスの料金と注意点
-slug: virtual-card-email-marketing-payment-guide
+slug: virtual-card-email-marketing-tool-payment-guide
+description: "メールマーケティングツールの月額・年額料金をバーチャルカードで支払う際の登録手順、配信数増加による請求変動、更新時の注意点を整理。"
 date: 2026-10-08
 draft: false
 categories:

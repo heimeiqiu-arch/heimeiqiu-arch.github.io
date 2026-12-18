@@ -218,4 +218,4 @@ A virtual card may work for Jira, Confluence, or another Atlassian subscription 
 
 Before adding a card, confirm recurring-payment support, available funds, card status, billing permissions, and whether a reseller manages the subscription. If a payment fails, investigate the reason before retrying to avoid unnecessary duplicate transactions.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Dropbox accepts virtual cards](/posts/does-dropbox-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Dropbox accepts virtual cards](/posts/英文/does-dropbox-accept-virtual-cards/).

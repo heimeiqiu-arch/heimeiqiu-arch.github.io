@@ -71,7 +71,7 @@ Check:
 
 An error in the card details can lead to a decline even when sufficient funds are available.
 
-For more information, see our guide to [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more information, see our guide to [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Check International Payment Permissions
 
@@ -157,7 +157,7 @@ The issuer may require authentication or may decline the payment under its own s
 
 A pending authorization may appear even when an order is not confirmed. The authorization and the final payment are not always the same thing.
 
-**What to do:** Check Temu's order status and the transaction details in your card account. Read our guide to [virtual card authorization holds and available balance](/posts/virtual-card-authorization-holds-available-balance/) to understand why a pending amount may temporarily affect available funds.
+**What to do:** Check Temu's order status and the transaction details in your card account. Read our guide to [virtual card authorization holds and available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) to understand why a pending amount may temporarily affect available funds.
 
 If the order remains unconfirmed, contact Temu through its official support options and ask your issuer about the transaction before retrying.
 

@@ -32,7 +32,7 @@ Some cards restrict cross-border transactions or work only with particular merch
 Merchants can have their own payment requirements. A merchant may accept certain networks but reject a particular card, issuing region, or payment arrangement. A card that works on one website may fail on another.
 
 ### 3. Billing information does not match
-Incorrect or inconsistent billing information can cause authorization to fail. Use the information required by your issuer and follow the merchant's instructions. Do not invent billing details to bypass verification. See [Why Online Card Payments Ask for a Billing Address](/posts/why-online-card-payments-ask-for-billing-address/).
+Incorrect or inconsistent billing information can cause authorization to fail. Use the information required by your issuer and follow the merchant's instructions. Do not invent billing details to bypass verification. See [Why Online Card Payments Ask for a Billing Address](/posts/英文/why-online-card-payments-ask-for-billing-address/).
 
 ### 4. Balance or transaction limits are insufficient
 A payment can be declined when available funds are lower than the amount required or the transaction exceeds a card limit. Currency conversion, taxes, and temporary authorization holds can affect the amount needed.

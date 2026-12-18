@@ -51,7 +51,7 @@ Incremental Authorization（增量授权或追加授权）是在某些合资格�
 
 原始授权和一笔或多笔追加授权可能分别显示在账户记录中；不同发卡机构也可能选择汇总显示或分开显示。再加上最终收费、撤销请求和账户更新并非同一时点完成，用户可能在一段时间内看到重叠的待处理金额。
 
-这类显示不能单独证明商户最终会收取所有授权金额，也不能证明重复入账已经发生。应把以下信息放在一起核对：酒店或租车的订单号、入住或租车日期、最终账单、收据上的交易金额、银行记录的交易状态，以及商户能提供的授权参考信息。关于待处理授权占用额度的基本情况，可参阅[银行卡待处理授权与额度占用说明](/posts/中文5/card-pending-authorization-hold-overseas-payment-guide/)；若出现多笔已入账记录，可继续阅读[银行卡重复授权与重复入账核对指南](/posts/中文5/duplicate-card-charges-pending-authorizations-posted-transactions-guide/)。
+这类显示不能单独证明商户最终会收取所有授权金额，也不能证明重复入账已经发生。应把以下信息放在一起核对：酒店或租车的订单号、入住或租车日期、最终账单、收据上的交易金额、银行记录的交易状态，以及商户能提供的授权参考信息。关于待处理授权占用额度的基本情况，可参阅[银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)；若出现多笔已入账记录，可继续阅读[银行卡重复授权与重复入账核对指南](/posts/中文5/duplicate-card-charges-pending-authorizations-posted-transactions-guide/)。
 
 ## 持卡人如何核对酒店或租车的授权
 

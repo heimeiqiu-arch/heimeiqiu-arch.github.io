@@ -144,7 +144,7 @@ A virtual card can be convenient for shopping online, but repeat orders are not 
 
 For a new order, you generally submit a new transaction. A subscription or scheduled recurring charge may follow different authorization and card-validity requirements.
 
-If you use virtual cards for recurring services elsewhere, learn more about [how virtual cards work with subscription services](/posts/can-you-use-a-virtual-card-for-subscription-services/) and [how to manage virtual cards for online subscriptions](/posts/how-to-manage-virtual-cards-for-online-subscriptions/).
+If you use virtual cards for recurring services elsewhere, learn more about [how virtual cards work with subscription services](/posts/英文/can-you-use-a-virtual-card-for-subscription-services/) and [how to manage virtual cards for online subscriptions](/posts/英文/how-to-manage-virtual-cards-for-online-subscriptions/).
 
 ## What if My Payment Is Pending but No Order Appears?
 
@@ -160,7 +160,7 @@ If you do not receive an order confirmation:
 
 The time needed for an authorization to be released can vary. Your issuer can explain how pending transactions affect your available balance.
 
-For further guidance, read [how virtual card authorization holds affect available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For further guidance, read [how virtual card authorization holds affect available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## How Do Refunds Work With a Virtual Card?
 
@@ -170,7 +170,7 @@ Refund eligibility and timing depend on the product, the merchant's return polic
 
 Keep your order number, receipt, and refund confirmation. If the card has expired, been replaced, or no longer appears in your app, contact the issuer to confirm how the refund will be handled.
 
-See [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/) for more information.
+See [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/) for more information.
 
 ## Are Virtual Cards a Good Choice for Bath & Body Works Shopping?
 

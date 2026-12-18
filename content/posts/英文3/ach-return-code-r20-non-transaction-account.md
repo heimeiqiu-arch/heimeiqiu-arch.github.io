@@ -80,9 +80,9 @@ A clear explanation can say that the receiving institution did not accept the AC
 
 ## R20 compared with other ACH return codes
 
-- **R02** indicates that an account is closed. **R03** indicates that the RDFI cannot locate an account matching the information. R20 instead concerns a transaction restriction on an account. See [ACH Return Codes R02 and R03: Account Closed or No Account?](/posts/英文3/ach-return-code-r02-vs-r03-account-closed-vs-no-account/).
+- **R02** indicates that an account is closed. **R03** indicates that the RDFI cannot locate an account matching the information. R20 instead concerns a transaction restriction on an account. See [ACH Return Codes R02 and R03: Account Closed or No Account?](/posts/英文/ach-return-code-r02-vs-r03-account-closed-vs-no-account/).
 - **R16** currently covers an account frozen or an entry returned per OFAC instruction. That is different from an account that exists but cannot accept the entry type. See [ACH Return Code R16: Account Frozen or Returned per OFAC Instruction](/posts/英文3/ach-return-code-r16-account-frozen-ofac-instruction/).
-- **R01** and **R09** concern insufficient or uncollected funds. Those codes describe a funds-availability issue, not an account-product restriction. See [ACH Return Code R01 vs. R09: Insufficient Funds or Uncollected Funds?](/posts/英文3/ach-return-code-r01-vs-r09-insufficient-vs-uncollected-funds/).
+- **R01** and **R09** concern insufficient or uncollected funds. Those codes describe a funds-availability issue, not an account-product restriction. See [ACH Return Code R01 vs. R09: Insufficient Funds or Uncollected Funds?](/posts/英文/ach-return-code-r01-vs-r09-insufficient-vs-uncollected-funds/).
 
 A code comparison can narrow the question, but it cannot replace the RDFI's return detail or the current Nacha Operating Rules.
 

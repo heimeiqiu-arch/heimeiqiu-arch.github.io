@@ -1,5 +1,5 @@
 ---
-title: "Virtual Card Authorization Holds: Why Your Available Balance May Change 中文别名"
+title: "Virtual Card Authorization Holds: Why Your Available Balance May Change"
 slug: virtual-card-authorization-holds-available-balance
 url: "/posts/英文/virtual-card-authorization-holds-available-balance/"
 date: 2026-10-06
@@ -18,6 +18,7 @@ tags:
   - payment authorization
   - digital payments
 ---
+
 # Virtual Card Authorization Holds: Why Your Available Balance May Change
 
 When you use a virtual card for an online purchase, you may notice that your available balance changes before the payment is fully completed.

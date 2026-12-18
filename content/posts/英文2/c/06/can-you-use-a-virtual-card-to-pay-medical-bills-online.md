@@ -70,7 +70,7 @@ A useful troubleshooting sequence is:
 
 If your transaction is pending, do not immediately pay again. Check the provider's portal and your card history first. A second attempt could create a duplicate payment if the first transaction is still being processed.
 
-For additional help, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For additional help, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 If the due date is close, contact the billing department to confirm the status and ask how to pay safely before the deadline.
 
@@ -90,7 +90,7 @@ Refunds and corrections follow the provider's policies. A refund may be returned
 
 Keep your original receipt and any written confirmation of the correction. If the virtual card has expired or been replaced, ask the provider or card issuer how the refund will be processed rather than assuming it cannot be completed.
 
-You can also review [how virtual card refunds work for online payments](/posts/virtual-card-refunds-how-online-refunds-work/).
+You can also review [how virtual card refunds work for online payments](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is It Safe to Pay Medical Bills Online With a Virtual Card?
 

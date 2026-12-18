@@ -84,7 +84,7 @@ A failed parking payment can have several causes:
 - **App or processor errors:** The service may have a temporary technical problem.
 - **Vehicle or session details:** A mismatch in the parking location, vehicle registration, or session information may prevent a valid booking even if the card itself is fine.
 
-For more troubleshooting steps, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting steps, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 If you receive a decline, verify the details and card settings, then check with the parking operator or card issuer. If the vehicle is already parked, use the operator's published alternative payment or assistance process so that a payment issue does not leave you relying on an unconfirmed session.
 

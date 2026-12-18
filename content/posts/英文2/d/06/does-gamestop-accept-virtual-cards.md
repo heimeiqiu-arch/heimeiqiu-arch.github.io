@@ -97,7 +97,7 @@ Before paying for a digital product, confirm:
 
 Do not confuse paying for a digital game with redeeming a game code or adding funds to a gaming account. These are different transaction types, and a merchant or issuer may apply different restrictions to each.
 
-If your main goal is to pay for digital gaming content, you may also find [this guide to using a virtual card for online gaming](/posts/can-you-use-a-virtual-card-for-online-gaming/) useful.
+If your main goal is to pay for digital gaming content, you may also find [this guide to using a virtual card for online gaming](/posts/英文/can-you-use-a-virtual-card-for-online-gaming/) useful.
 
 ## Can You Buy GameStop Gift Cards With a Virtual Card?
 
@@ -155,7 +155,7 @@ If GameStop does not show a completed order, avoid immediately submitting the sa
 
 A temporary authorization may reduce your available balance while it is being resolved. The time needed for a hold to disappear depends on the merchant and issuer.
 
-For more detail, read [how virtual card authorization holds affect available balance](/posts/virtual-card-authorization-holds-available-balance/) and [what happens when a virtual card payment is reversed](/posts/what-happens-when-a-virtual-card-payment-is-reversed/).
+For more detail, read [how virtual card authorization holds affect available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) and [what happens when a virtual card payment is reversed](/posts/英文/what-happens-when-a-virtual-card-payment-is-reversed/).
 
 ## Can GameStop Refund a Purchase to a Virtual Card?
 
@@ -165,7 +165,7 @@ Keep in mind that refund eligibility can differ for physical products, digital p
 
 If the virtual card has expired or been replaced, contact the issuer to confirm how incoming refunds are handled. Keep the original receipt and refund confirmation until the funds appear.
 
-You can also read [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+You can also read [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Are Virtual Cards a Good Choice for Gaming Purchases?
 

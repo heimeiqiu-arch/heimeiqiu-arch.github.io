@@ -56,7 +56,7 @@ A billing address mismatch can cause an online payment to fail.
 
 Enter the billing address and postal code associated with your virtual card according to the provider's instructions. The shipping address for your pet supplies may be different, but you should not substitute it for the billing address unless the issuer's requirements allow that.
 
-For a more detailed explanation, see [how virtual card billing addresses work for online payments](/posts/virtual-card-billing-address-online-payments/).
+For a more detailed explanation, see [how virtual card billing addresses work for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Review the Final Order Total
 
@@ -96,7 +96,7 @@ If your virtual card is declined, the cause may be unrelated to the card number 
 
 Review the message shown at checkout and check your card account before attempting another payment. If the reason is unclear, contact the issuer for more specific information.
 
-You can also read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+You can also read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What Should You Do if the Order Is Pending?
 
@@ -108,7 +108,7 @@ If the card shows a pending authorization, the funds may remain unavailable temp
 
 If the status remains unclear, contact customer service with the order details and transaction information. Do not share your full card number, security code, password, or one-time verification code in an unsecured message.
 
-For more information, read [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information, read [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## Are Virtual Cards Useful for Managing Pet-Supply Spending?
 

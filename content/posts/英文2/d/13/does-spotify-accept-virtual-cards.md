@@ -193,4 +193,4 @@ A virtual card may work for Spotify Premium, but compatibility is not guaranteed
 
 When a payment fails, check the error message, balance, card restrictions, billing details, and account region. Resolve the underlying issue before retrying.
 
-For more background, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [how virtual cards can be used for online purchases](/posts/does-amazon-accept-virtual-cards/).
+For more background, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [how virtual cards can be used for online purchases](/posts/英文/does-amazon-accept-virtual-cards/).

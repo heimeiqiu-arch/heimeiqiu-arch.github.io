@@ -72,7 +72,7 @@ Then verify:
 - That any required authentication was completed.
 - That the card is active and has enough available balance.
 
-For more troubleshooting guidance, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting guidance, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 If the premium deadline is approaching, contact the insurer to confirm the payment status and ask about an alternative payment method. Do not assume that a failed card transaction has extended the payment deadline.
 

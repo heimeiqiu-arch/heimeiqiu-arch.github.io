@@ -153,7 +153,7 @@ Follow a structured process to narrow down the problem.
 
 **Step 8: Contact Dell if needed.** If the issuer says the payment was authorised but the order has not progressed, contact Dell Support with the order and transaction details.
 
-For related guidance, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/) and [virtual card payment limits: transaction, daily, and monthly limits](/posts/virtual-card-payment-limits-transaction-daily-monthly/).
+For related guidance, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/) and [virtual card payment limits: transaction, daily, and monthly limits](/posts/英文/virtual-card-payment-limits-transaction-daily-monthly/).
 
 ## Virtual Cards vs Physical Cards for Dell Purchases
 

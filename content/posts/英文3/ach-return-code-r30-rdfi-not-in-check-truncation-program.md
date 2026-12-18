@@ -57,7 +57,7 @@ The ACH return-code mapping lists these codes separately. Read the code together
 
 ### 1. Match the return to the original entry
 
-Locate the entry using the file and batch references, trace number, amount, effective date, receiver, and SEC code available in your records. Preserve the original file and the return detail through the secure channel approved by your ODFI or processor. For general file structure, see [ACH File Format Basics: Record Types, Batches, and Control Totals](/posts/英文/ach-file-format-record-types-batches-control-totals/). If you need help locating the entry, see [What Is an ACH Trace Number? How to Find and Use It](/posts/英文3/what-is-an-ach-trace-number-how-to-find-it/).
+Locate the entry using the file and batch references, trace number, amount, effective date, receiver, and SEC code available in your records. Preserve the original file and the return detail through the secure channel approved by your ODFI or processor. For general file structure, see [ACH File Format Basics: Record Types, Batches, and Control Totals](/posts/英文/ach-file-format-record-types-batches-control-totals/). If you need help locating the entry, see [What Is an ACH Trace Number? How to Find and Use It](/posts/英文/what-is-an-ach-trace-number-how-to-find-it/).
 
 ### 2. Confirm the code and entry context
 

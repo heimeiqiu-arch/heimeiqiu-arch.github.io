@@ -101,7 +101,7 @@ An approval notification may be missed, a code may expire, or a verification pag
 
 A website or payment processor may occasionally have a temporary issue. If the issuer confirms the card is eligible, wait and try again after confirming that no order or authorization has already been created.
 
-For more general troubleshooting, see [why virtual cards fail at certain merchants](/posts/why-virtual-cards-fail-at-certain-merchants/).
+For more general troubleshooting, see [why virtual cards fail at certain merchants](/posts/英文/why-virtual-cards-fail-at-certain-merchants/).
 
 ## Can You Use a Virtual Card in a Uniqlo Store?
 
@@ -115,7 +115,7 @@ Returns and cancellations are handled under Uniqlo's applicable policy and payme
 
 Keep your order number, return confirmation, and transaction record. If the merchant confirms a refund but you cannot see it, ask your card issuer whether it has received or processed the credit. The timing can vary by merchant, processor, and issuer.
 
-Read [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/) for more information about refund status and timing.
+Read [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/) for more information about refund status and timing.
 
 ## How to Make Online Clothing Payments More Reliably
 
@@ -135,7 +135,7 @@ These steps cannot guarantee approval, but they can help you identify common cau
 
 A virtual card can be convenient for digital purchases, but security still depends on your provider and your own practices. Obtain card details only from the legitimate issuer, use the official Uniqlo website or app, and avoid sharing card security codes or authentication messages.
 
-Review transaction activity after purchases. If you suspect unauthorized use, use your issuer's official controls to freeze or disable the card and contact support. For more advice, read [how to keep virtual card payments secure online](/posts/how-to-keep-virtual-card-payments-secure-online/).
+Review transaction activity after purchases. If you suspect unauthorized use, use your issuer's official controls to freeze or disable the card and contact support. For more advice, read [how to keep virtual card payments secure online](/posts/英文/how-to-keep-virtual-card-payments-secure-online/).
 
 ## Frequently Asked Questions
 

@@ -84,7 +84,7 @@ If Google Play requests billing details, enter the information associated with y
 
 A transaction may require an authentication step. If verification cannot be completed, the payment may not go through even if the card details are correct.
 
-For general troubleshooting, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For general troubleshooting, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What can you do if Google Play does not accept your virtual card?
 

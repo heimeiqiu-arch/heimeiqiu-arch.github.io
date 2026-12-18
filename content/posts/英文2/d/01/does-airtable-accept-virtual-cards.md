@@ -161,7 +161,7 @@ For a team that relies on Airtable, subscription management should not depend on
 
 Virtual cards may help separate subscriptions by project or department if your issuer provides suitable controls. However, they do not replace invoice review, access management, or an internal expense policy.
 
-If you are new to virtual cards, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/). For a related example involving project and team software, see [whether Notion accepts virtual cards](/posts/does-notion-accept-virtual-cards/).
+If you are new to virtual cards, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/). For a related example involving project and team software, see [whether Notion accepts virtual cards](/posts/英文/does-notion-accept-virtual-cards/).
 
 ## Frequently asked questions
 

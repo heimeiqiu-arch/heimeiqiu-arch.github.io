@@ -111,7 +111,7 @@ First, determine which part failed: the BNPL application, the merchant checkout,
 6. **Check for a pending transaction.** If the card shows a pending authorization, confirm the order or repayment status before attempting the same payment again.
 7. **Contact the correct support team.** The BNPL provider can explain eligibility or repayment issues; the card issuer can investigate a card authorization decline.
 
-For more general card-payment troubleshooting, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more general card-payment troubleshooting, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 Avoid repeatedly submitting a failed transaction without understanding the error. Multiple attempts may create additional pending authorizations or make the payment history harder to interpret.
 

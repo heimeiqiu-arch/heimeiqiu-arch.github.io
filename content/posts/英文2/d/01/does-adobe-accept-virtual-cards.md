@@ -187,4 +187,4 @@ A virtual card can be a convenient way to manage online spending, but its suitab
 
 If a payment is declined, identify the reason first. A balance issue, billing mismatch, issuer restriction, or unsupported card type each requires a different solution.
 
-For related guidance, read [how to use virtual cards for online purchases](/posts/what-is-a-virtual-card/) and [whether Microsoft accepts virtual cards](/posts/does-microsoft-accept-virtual-cards/).
+For related guidance, read [how to use virtual cards for online purchases](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Microsoft accepts virtual cards](/posts/英文/does-microsoft-accept-virtual-cards/).

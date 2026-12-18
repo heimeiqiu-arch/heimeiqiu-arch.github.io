@@ -184,4 +184,4 @@ A virtual card may be suitable for Disney+ when the payment option is available 
 
 If payment fails, investigate the reason before retrying. Checking the subscription status and transaction history can help you avoid unnecessary duplicate attempts.
 
-For more background, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Netflix accepts virtual cards](/posts/does-netflix-accept-virtual-cards/).
+For more background, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Netflix accepts virtual cards](/posts/英文/does-netflix-accept-virtual-cards/).

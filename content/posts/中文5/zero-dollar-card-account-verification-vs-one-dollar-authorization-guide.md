@@ -41,7 +41,7 @@ Visa 的规则将零金额账户验证（zero-amount Account Verification）作�
 | 正式消费 | 支付商品或服务 | 通常是实际交易 | 可能先待处理，之后成为正式入账 |
 | 退款或撤销 | 调整已发起或已完成的交易 | 不是新购买 | 可能显示独立的撤销、退款或账单调整 |
 
-这张表是帮助理解交易阶段的概览，并非所有银行都使用相同术语。授权记录在 App 中如何标示、商户实际提交的交易类型以及银行何时更新，都可能不同。关于待处理授权金额，可阅读[海外银行卡付款为什么显示待处理？授权冻结和正式扣款区别](/posts/中文5/card-pending-authorization-hold-overseas-payment-guide/)；若不清楚 CVV、CVC、安全码与一次性验证码的区别，可参阅[银行卡 CVV/CVC 与 PIN、OTP 的用途](/posts/中文5/cvv-cvc-card-security-code-vs-pin-otp-online-payment/)。
+这张表是帮助理解交易阶段的概览，并非所有银行都使用相同术语。授权记录在 App 中如何标示、商户实际提交的交易类型以及银行何时更新，都可能不同。关于待处理授权金额，可阅读[海外银行卡付款为什么显示待处理？授权冻结和正式扣款区别](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)；若不清楚 CVV、CVC、安全码与一次性验证码的区别，可参阅[银行卡 CVV/CVC 与 PIN、OTP 的用途](/posts/中文5/cvv-cvc-card-security-code-vs-pin-otp-online-payment/)。
 
 ## 发现小额交易后的核对步骤
 

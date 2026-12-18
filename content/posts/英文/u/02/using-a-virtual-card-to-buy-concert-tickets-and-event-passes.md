@@ -77,7 +77,7 @@ The exact wording varies by platform. After paying, check the order page and loo
 
 If the payment page shows an error but your card account displays a transaction, do not immediately pay again. First check the order history and contact the ticket seller if the purchase status is unclear.
 
-For more background on temporary holds, see [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more background on temporary holds, see [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## 4. What If the Ticketing Website Declines Your Card?
 
@@ -100,7 +100,7 @@ If the platform requests an additional verification step, follow the instruction
 **Step 5: Contact the right provider.**  
 The ticket seller can clarify its accepted payment methods and order status. The card issuer may be able to identify a decline reason or transaction restriction.
 
-For broader troubleshooting advice, see [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For broader troubleshooting advice, see [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## 5. Avoid Duplicate Orders During a Busy Sale
 
@@ -120,7 +120,7 @@ If you decide to try again, first establish whether the original order exists. T
 
 If a duplicate charge appears, keep the transaction records and contact the seller or payment provider for instructions. Whether a duplicate payment can be refunded depends on the seller's policies and the circumstances of the transaction.
 
-You can also read [How to Avoid Duplicate Card Charges After a Checkout Timeout](/posts/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
+You can also read [How to Avoid Duplicate Card Charges After a Checkout Timeout](/posts/英文/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
 
 ## 6. Consider Refunds, Cancellations, and Event Changes
 
@@ -139,7 +139,7 @@ If a refund is approved, it will generally be handled through the seller's payme
 
 If the virtual card has expired, been replaced, or is no longer accessible, ask the card issuer how refunds to that card are handled. Do not assume that creating a new card automatically redirects a refund.
 
-For additional information, see [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For additional information, see [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## 7. Be Careful With Ticket Resale and Unofficial Links
 

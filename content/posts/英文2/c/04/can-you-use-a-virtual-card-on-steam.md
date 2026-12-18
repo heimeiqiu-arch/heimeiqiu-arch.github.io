@@ -91,7 +91,7 @@ Useful official resources include:
 - [Steam: Card declined because of an incorrect billing address](https://help.steampowered.com/en/faqs/view/002F-D14F-9E51-937B)
 - [Steam: Unexpected purchase error](https://help.steampowered.com/en/faqs/view/1C94-8CCC-CDC5-E1E7)
 
-For broader virtual-card troubleshooting, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For broader virtual-card troubleshooting, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## Why is there a pending charge after a failed Steam purchase?
 

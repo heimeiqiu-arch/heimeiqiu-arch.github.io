@@ -24,7 +24,7 @@ categories:
 
 没有保存付款方式的账户，试用期结束后也可能进入暂停或等待更新付款资料的状态；具体取决于商户如何设置订阅。Stripe 官方 API 文档提供了在试用结束时缺少付款方式时可采取不同处理的选项，但这只是某一支付服务的商户配置示例，不代表所有 SaaS 使用相同默认值或处理逻辑。[Stripe：订阅试用结束处理选项](https://docs.stripe.com/api/subscriptions/update)
 
-还要区分“免费试用”和“低价试用”。有的服务会在试用期间收取优惠价格，有的会先做账户验证或授权检查。账户验证、待处理授权和正式扣款在银行流水中可能呈现不同状态；若看到小额或待处理金额，可参阅[银行卡零金额验证与一美元授权的区别](/posts/中文5/zero-dollar-card-account-verification-vs-one-dollar-authorization-guide/)和[银行卡待处理授权与额度占用说明](/posts/中文5/card-pending-authorization-hold-overseas-payment-guide/)。
+还要区分“免费试用”和“低价试用”。有的服务会在试用期间收取优惠价格，有的会先做账户验证或授权检查。账户验证、待处理授权和正式扣款在银行流水中可能呈现不同状态；若看到小额或待处理金额，可参阅[银行卡零金额验证与一美元授权的区别](/posts/中文5/zero-dollar-card-account-verification-vs-one-dollar-authorization-guide/)和[银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)。
 
 ## 试用到期日期和首笔续费金额怎么核对
 

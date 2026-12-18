@@ -141,7 +141,7 @@ Keep the order confirmation and cancellation or return reference. Check the refu
 
 If the virtual card expires or is replaced, contact the issuer before assuming a refund cannot be received. The issuer can explain how credits are handled for the underlying account.
 
-For more information, see [what happens when a virtual card payment is reversed](/posts/what-happens-when-a-virtual-card-payment-is-reversed/) and [why a virtual card payment stays pending](/posts/why-does-a-virtual-card-payment-stay-pending/).
+For more information, see [what happens when a virtual card payment is reversed](/posts/英文/what-happens-when-a-virtual-card-payment-is-reversed/) and [why a virtual card payment stays pending](/posts/英文/why-does-a-virtual-card-payment-stay-pending/).
 
 ## How to Fix a Declined Sony Virtual Card Payment
 
@@ -161,7 +161,7 @@ For more information, see [what happens when a virtual card payment is reversed]
 
 **Step 8: Contact support.** Ask the issuer whether it received the payment request. If the issuer confirms approval but Sony has not completed the order, contact Sony Support.
 
-For additional troubleshooting, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/) and [how to keep virtual card payments secure online](/posts/how-to-keep-virtual-card-payments-secure-online/).
+For additional troubleshooting, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/) and [how to keep virtual card payments secure online](/posts/英文/how-to-keep-virtual-card-payments-secure-online/).
 
 ## Virtual Cards vs Physical Cards for Sony Purchases
 

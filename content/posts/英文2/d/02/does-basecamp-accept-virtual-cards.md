@@ -159,7 +159,7 @@ For teams, designate a billing owner and record renewal dates. Keep invoices ava
 
 A virtual card may help separate Basecamp expenses from other business spending if the issuer offers useful controls. Nevertheless, it does not replace the account's permission system, invoice records, or your organization's expense policy.
 
-For a general introduction to card types and limitations, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/). If you are comparing payment workflows for team software, you may also find [the guide to paying for Trello with a virtual card](/posts/does-trello-accept-virtual-cards/) useful.
+For a general introduction to card types and limitations, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/). If you are comparing payment workflows for team software, you may also find [the guide to paying for Trello with a virtual card](/posts/英文/does-trello-accept-virtual-cards/) useful.
 
 ## Frequently asked questions
 

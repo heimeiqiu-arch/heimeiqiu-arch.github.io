@@ -28,7 +28,7 @@ Stripe 将 PaymentIntent 用作跟踪一笔支付从创建到完成的对象；�
 
 **processing**：付款已进入处理阶段，但还未完成。Stripe 文档以异步支付方式为例说明，银行扣款等方式可能需要更长时间确认结果；此状态不能当作资金已最终成功，也不应立刻重复发起相同付款。
 
-**requires_capture**：付款已完成授权，等待商户捕获（capture）资金。它常见于先授权、后请款的流程；只有在满足商户的捕获条件并完成后续步骤后，才会进入其他状态。授权与正式请款的区别可参阅[银行卡待处理授权与额度占用说明](/posts/中文5/card-pending-authorization-hold-overseas-payment-guide/)。
+**requires_capture**：付款已完成授权，等待商户捕获（capture）资金。它常见于先授权、后请款的流程；只有在满足商户的捕获条件并完成后续步骤后，才会进入其他状态。授权与正式请款的区别可参阅[银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)。
 
 **succeeded**：Stripe 生命周期文档将其描述为相应付款流程已完成。商户可以根据自己的业务规则继续履约，但对用户而言，订单后台、银行入账和退款状态仍可能分别更新。
 

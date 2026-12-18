@@ -206,4 +206,4 @@ A virtual card may be a workable payment method for Linear when the workspace's 
 
 Before subscribing, confirm that you are managing the correct workspace, have the required billing permissions, and understand the card's recurring-payment restrictions. If a payment fails, check the exact error and transaction status before trying again.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Atlassian accepts virtual cards](/posts/does-atlassian-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Atlassian accepts virtual cards](/posts/英文/does-atlassian-accept-virtual-cards/).

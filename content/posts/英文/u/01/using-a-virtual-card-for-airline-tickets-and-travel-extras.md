@@ -114,7 +114,7 @@ After paying, check the airline's confirmation page and email. Look for a bookin
 
 If the website times out after you submit payment, do not immediately repeat the transaction. First check your email, booking account, and card transaction history. You can also contact the airline with the booking details you have.
 
-For more information about temporary holds, see [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information about temporary holds, see [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## 6. Be Careful With Later Charges and Travel Extras
 
@@ -152,7 +152,7 @@ The airline can explain its accepted payment methods, while the card issuer may 
 
 If you try another payment method, first determine whether the original attempt created a pending transaction. This helps reduce the risk of duplicate bookings or charges.
 
-For broader troubleshooting guidance, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For broader troubleshooting guidance, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## 8. Protect Your Travel Payment Information
 

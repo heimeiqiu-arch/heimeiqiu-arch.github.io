@@ -45,7 +45,7 @@ A rental deposit may be handled as a pre-authorisation rather than an immediate 
 
 This matters because the card may need enough available funds to cover both the rental payment and the deposit. A payment that covers the booking price alone may not be enough for pickup.
 
-Read more about how [virtual card authorization holds affect available balance](/posts/virtual-card-authorization-holds-available-balance/).
+Read more about how [virtual card authorization holds affect available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 Before travelling, confirm:
 
@@ -63,7 +63,7 @@ A declined transaction does not always mean that virtual cards are categorically
 
 Check the transaction status before trying again repeatedly. If a transaction appears pending, review it first so you do not accidentally create duplicate bookings or charges. Then verify the rental company's payment requirements and the card's available balance.
 
-This guide explains common reasons for [virtual card payments being declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+This guide explains common reasons for [virtual card payments being declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 If the merchant does not accept your card type, use a payment method that meets the stated policy rather than repeatedly submitting the same details.
 

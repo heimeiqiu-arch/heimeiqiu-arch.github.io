@@ -53,7 +53,7 @@ Some issuers require you to verify your identity or confirm the card before it c
 
 **How to fix it:** Follow the verification steps displayed on your device. If no usable option appears, contact the issuer and ask how to complete Apple Pay provisioning.
 
-For more information about online card verification, see our guide to [3D Secure authentication](/posts/what-is-3d-secure-authentication/). Apple Pay provisioning and 3D Secure checkout authentication are not the same process, although both can involve additional security checks.
+For more information about online card verification, see our guide to [3D Secure authentication](/posts/英文/what-is-3d-secure-authentication/). Apple Pay provisioning and 3D Secure checkout authentication are not the same process, although both can involve additional security checks.
 
 ### 4. The card details or account information are incorrect
 
@@ -120,7 +120,7 @@ A merchant may accept the card details for an online transaction even though the
 
 This means a successful online purchase does not prove that Apple Pay will accept the card. If you need the card only for online purchases, you may be able to continue using it directly at eligible checkout pages without adding it to Wallet.
 
-For a broader comparison, read [virtual cards versus digital wallets](/posts/virtual-card-vs-digital-wallet-online-payments/).
+For a broader comparison, read [virtual cards versus digital wallets](/posts/英文/virtual-card-vs-digital-wallet-online-payments/).
 
 ## Is a virtual card number the same as an Apple Pay card number?
 

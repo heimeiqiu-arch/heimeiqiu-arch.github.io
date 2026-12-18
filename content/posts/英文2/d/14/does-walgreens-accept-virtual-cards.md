@@ -61,7 +61,7 @@ A billing address or postal-code mismatch can cause an online payment to fail.
 
 Enter the billing details associated with your card according to the issuer's instructions. Your delivery address may differ from your billing address, so do not assume they should always be identical.
 
-If your provider supplies a billing address for the virtual card, use the information it provides. You can find more detail in our guide to [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+If your provider supplies a billing address for the virtual card, use the information it provides. You can find more detail in our guide to [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Confirm the Final Order Amount
 
@@ -97,7 +97,7 @@ A payment can fail for several reasons:
 
 Review the exact message shown at checkout and check your card activity. If the cause remains unclear, contact the issuer rather than repeatedly retrying the same transaction.
 
-For more troubleshooting advice, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting advice, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If the Order Is Pending?
 
@@ -107,7 +107,7 @@ Check your Walgreens order status and your card transaction history before tryin
 
 If the status remains unresolved, contact the retailer or card issuer. Authorization timing varies depending on the payment flow and the parties involved.
 
-See [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/) for additional information.
+See [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) for additional information.
 
 ## How Do Refunds to Virtual Cards Work?
 
@@ -115,7 +115,7 @@ If you return an eligible purchase, the retailer may process the refund through 
 
 Keep your order confirmation and transaction records until the refund is complete. If the virtual card has expired or is no longer available in your account, contact your card provider for instructions instead of assuming the refund cannot be processed.
 
-For more information, read [how virtual card refunds work for online purchases](/posts/virtual-card-refunds-how-online-refunds-work/).
+For more information, read [how virtual card refunds work for online purchases](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Frequently Asked Questions
 

@@ -40,7 +40,7 @@ draft: false
 
 事業用として利用する場合は、契約者名、請求先情報、会計上の記録が実態と一致するように管理してください。カードの登録情報を実際と異なる内容に変更することは避けましょう。
 
-海外サービスへの登録手順については、[海外サービスにバーチャルカードを登録する方法](/posts/how-to-register-a-virtual-card-with-international-services/)も参考になります。
+海外サービスへの登録手順については、[海外サービスにバーチャルカードを登録する方法](/posts/日语/how-to-register-a-virtual-card-with-international-services/)も参考になります。
 
 ## 3. 年額料金や申告時期の支出を計画する
 

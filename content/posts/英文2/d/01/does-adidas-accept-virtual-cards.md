@@ -92,7 +92,7 @@ A verification code may expire, an approval notification may be missed, or a sec
 
 A website or payment processor can occasionally experience a temporary issue. If your issuer confirms that the card is valid and eligible, wait and try again after checking that no order or authorization already exists.
 
-For more troubleshooting guidance, see [why virtual cards fail at certain merchants](/posts/why-virtual-cards-fail-at-certain-merchants/).
+For more troubleshooting guidance, see [why virtual cards fail at certain merchants](/posts/英文/why-virtual-cards-fail-at-certain-merchants/).
 
 ## What Should You Check Before Buying?
 
@@ -111,13 +111,13 @@ These checks will not guarantee approval, but they can help identify common caus
 
 If you later return an item or cancel an order, the refund is subject to Adidas's return policy and the payment processor's procedures. A refund may take time to appear in your card account, and the timing depends on the merchant, processor, and issuer.
 
-Keep the order confirmation, return confirmation, and transaction record. If Adidas confirms that a refund was issued but it does not appear, contact your card provider with the transaction details. You can also read [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+Keep the order confirmation, return confirmation, and transaction record. If Adidas confirms that a refund was issued but it does not appear, contact your card provider with the transaction details. You can also read [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is It Safe to Use a Virtual Card on Adidas?
 
 A virtual card can be a practical online payment option, but it does not eliminate every payment risk. Use the official Adidas website or app, obtain card details only from your legitimate provider, and never share security codes with someone claiming to be customer support.
 
-Review transaction notifications and card activity. If you suspect unauthorized use, use the issuer's official controls to freeze or disable the card and contact support. For additional guidance, see [how to keep virtual card payments secure online](/posts/how-to-keep-virtual-card-payments-secure-online/).
+Review transaction notifications and card activity. If you suspect unauthorized use, use the issuer's official controls to freeze or disable the card and contact support. For additional guidance, see [how to keep virtual card payments secure online](/posts/英文/how-to-keep-virtual-card-payments-secure-online/).
 
 ## Frequently Asked Questions
 

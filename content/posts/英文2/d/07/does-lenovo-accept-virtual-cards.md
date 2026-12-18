@@ -158,7 +158,7 @@ If the transaction is posted but no matching order appears, contact Lenovo and t
 
 **Step 8: Contact support.** Ask the issuer whether it received the payment request. If the issuer confirms approval but the order remains unresolved, contact Lenovo Support.
 
-For related guidance, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/) and [virtual card payment limits: transaction, daily, and monthly limits](/posts/virtual-card-payment-limits-transaction-daily-monthly/).
+For related guidance, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/) and [virtual card payment limits: transaction, daily, and monthly limits](/posts/英文/virtual-card-payment-limits-transaction-daily-monthly/).
 
 ## Virtual Cards vs Physical Cards for Lenovo Purchases
 

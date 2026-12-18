@@ -1,5 +1,5 @@
 ---
-title: Why Some Virtual Cards Work Online but Fail at Certain Merchants 中文别名
+title: Why Some Virtual Cards Work Online but Fail at Certain Merchants
 slug: why-virtual-cards-fail-at-certain-merchants
 url: "/posts/英文/why-virtual-cards-fail-at-certain-merchants/"
 date: 2026-10-06
@@ -15,6 +15,7 @@ tags:
   - payment failures
   - card compatibility
 ---
+
 # Why Some Virtual Cards Work Online but Fail at Certain Merchants
 
 A virtual card can work successfully on one website and still be declined by another. This can be confusing, especially when the card has enough balance and the card details appear to be correct.

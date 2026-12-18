@@ -112,7 +112,7 @@ For a team workspace, make sure the person responsible for billing has access to
 
 Virtual cards may help separate online subscriptions from other spending, especially when the issuer provides clear transaction records or configurable limits. They do not replace account permissions, invoice review, or an organization's expense controls.
 
-For the basics, see [what a virtual card is and how it works](/posts/what-is-a-virtual-card/). If you manage several tools in the same workflow, you may also find the guide to [Atlassian and virtual-card payments](/posts/does-atlassian-accept-virtual-cards/) useful for comparing the billing checks involved.
+For the basics, see [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/). If you manage several tools in the same workflow, you may also find the guide to [Atlassian and virtual-card payments](/posts/英文/does-atlassian-accept-virtual-cards/) useful for comparing the billing checks involved.
 
 ## Frequently asked questions
 

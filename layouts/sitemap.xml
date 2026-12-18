@@ -5,11 +5,14 @@
   {{- range .Pages -}}
     {{- $isHome := eq .Kind "home" -}}
     {{- $isPost := and (eq .Kind "page") (eq .Section "posts") -}}
+    {{- $isGuide := and (or (eq .Kind "page") (eq .Kind "section")) (eq .Section "guides") -}}
+    {{- $isUtilityLayout := or (eq .Layout "search") (eq .Layout "archives") -}}
+    {{- $isRootInfo := and (eq .Kind "page") (eq .Section "") (not $isUtilityLayout) -}}
     {{- $isCategory := and (or (eq .Kind "taxonomy") (eq .Kind "term")) (eq .Data.Plural "categories") -}}
     {{- $isTag := and (or (eq .Kind "taxonomy") (eq .Kind "term")) (eq .Data.Plural "tags") -}}
     {{- $isTagPath := or (eq .RelPermalink "/tags") (hasPrefix .RelPermalink "/tags/") -}}
     {{- $isNoindex := or .Params.noindex .Params.hidden .Sitemap.Disable -}}
-    {{- $isAllowed := or $isHome $isPost $isCategory -}}
+    {{- $isAllowed := or $isHome $isPost $isGuide $isRootInfo $isCategory -}}
     {{- if and $isAllowed (not $isTag) (not $isTagPath) (not $isNoindex) .Permalink (not (in $seen .Permalink)) -}}
       {{- $seen = $seen | append .Permalink -}}
   <url>

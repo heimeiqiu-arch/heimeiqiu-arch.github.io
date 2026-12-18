@@ -91,7 +91,7 @@ The status can change what you should do next:
 
 The precise labels and timing vary by issuer. A pending entry may change as the merchant finalises the transaction. If you need help interpreting the status, use the issuer's official support channel.
 
-You can read more about checking card activity in [Virtual Card Transaction History: How to Track Payments](/posts/virtual-card-transaction-history-how-to-track-payments/).
+You can read more about checking card activity in [Virtual Card Transaction History: How to Track Payments](/posts/英文/virtual-card-transaction-history-how-to-track-payments/).
 
 ## Step 6: Contact the merchant safely
 

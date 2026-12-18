@@ -222,4 +222,4 @@ A virtual card may be a useful way to pay for Nintendo eShop purchases, but the 
 
 Before purchasing, check the available payment methods and confirm that your card can support the transaction. If a payment fails, review the error message and transaction status before trying again.
 
-For related information, read [what a virtual card is](/posts/what-is-a-virtual-card/) and [whether Sony accepts virtual cards](/posts/does-sony-accept-virtual-cards/).
+For related information, read [what a virtual card is](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Sony accepts virtual cards](/posts/英文/does-sony-accept-virtual-cards/).

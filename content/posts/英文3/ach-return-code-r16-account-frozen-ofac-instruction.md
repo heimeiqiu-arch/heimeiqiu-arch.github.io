@@ -74,9 +74,9 @@ An R16 code does not promise that a later entry will succeed. If the restriction
 
 R16 should not be confused with return codes that identify a more specific account or authorization issue:
 
-- **R02** refers to a closed account, while **R03** concerns an account number that does not correspond to the Receiver. See [ACH Return Codes R02 and R03: Account Closed or No Account?](/posts/英文3/ach-return-code-r02-vs-r03-account-closed-vs-no-account/).
-- **R07** describes an authorization that was revoked; **R10** covers a Receiver's claim that the Originator is unknown or not authorized to debit the account. See [ACH Return Code R07 vs. R10: Revoked or Unauthorized?](/posts/英文3/ach-return-code-r07-vs-r10-revoked-vs-unauthorized/).
-- **R01** and **R09** concern insufficient funds or uncollected funds, not an account restriction or sanctions instruction. See [ACH Return Code R01 vs. R09: Insufficient Funds or Uncollected Funds?](/posts/英文3/ach-return-code-r01-vs-r09-insufficient-vs-uncollected-funds/).
+- **R02** refers to a closed account, while **R03** concerns an account number that does not correspond to the Receiver. See [ACH Return Codes R02 and R03: Account Closed or No Account?](/posts/英文/ach-return-code-r02-vs-r03-account-closed-vs-no-account/).
+- **R07** describes an authorization that was revoked; **R10** covers a Receiver's claim that the Originator is unknown or not authorized to debit the account. See [ACH Return Code R07 vs. R10: Revoked or Unauthorized?](/posts/英文/ach-return-code-r07-vs-r10-revoked-vs-unauthorized/).
+- **R01** and **R09** concern insufficient funds or uncollected funds, not an account restriction or sanctions instruction. See [ACH Return Code R01 vs. R09: Insufficient Funds or Uncollected Funds?](/posts/英文/ach-return-code-r01-vs-r09-insufficient-vs-uncollected-funds/).
 
 A return-code comparison can help narrow the issue, but the receiving institution's actual return information and the current Nacha Operating Rules govern how a specific entry should be handled.
 

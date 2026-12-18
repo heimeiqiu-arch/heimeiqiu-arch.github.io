@@ -85,7 +85,7 @@ No. Offline processing describes how a payment is accepted or processed without 
 
 A payment can remain pending for reasons unrelated to offline processing. An ordinary online card payment, for example, may remain pending while the merchant completes its processing.
 
-If a transaction remains pending, review the details and ask the merchant or card issuer what stage it has reached. See [Why Does a Virtual Card Payment Stay Pending?](/posts/why-does-a-virtual-card-payment-stay-pending/).
+If a transaction remains pending, review the details and ask the merchant or card issuer what stage it has reached. See [Why Does a Virtual Card Payment Stay Pending?](/posts/英文/why-does-a-virtual-card-payment-stay-pending/).
 
 ## Can a Virtual Card Be Used Offline?
 

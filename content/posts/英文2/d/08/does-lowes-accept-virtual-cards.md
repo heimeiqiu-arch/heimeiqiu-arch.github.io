@@ -50,7 +50,7 @@ Make sure the available balance can cover the amount shown at checkout, includin
 
 The amount available to spend may be lower than the balance you remember adding to the card. Earlier pending authorizations can temporarily reduce available funds.
 
-For more detail, read [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more detail, read [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ### 3. Review Transaction Limits
 
@@ -58,7 +58,7 @@ A card may have a maximum amount for a single transaction or a limit that applie
 
 Check the limits shown by your issuer before placing an expensive order. Do not assume that every virtual card has the same maximum transaction amount.
 
-The guide [Virtual Card Limits Explained](/posts/virtual-card-limits-explained/) covers the difference between available balance and spending limits.
+The guide [Virtual Card Limits Explained](/posts/英文/virtual-card-limits-explained/) covers the difference between available balance and spending limits.
 
 ### 4. Use the Correct Billing Address
 
@@ -66,7 +66,7 @@ Enter the billing information associated with your card account. Your billing ad
 
 If the issuer provides a specific billing address for online payments, follow its instructions. Incorrect or inconsistent information can trigger verification problems.
 
-See [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/) for more guidance.
+See [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/) for more guidance.
 
 ### 5. Check the Card's Terms
 
@@ -116,7 +116,7 @@ Some online payments require additional authentication. If the verification proc
 
 Follow the checkout instructions and avoid closing the page while verification is in progress.
 
-For a broader troubleshooting process, see [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader troubleshooting process, see [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## How to Troubleshoot a Failed Lowe's Payment
 
@@ -149,7 +149,7 @@ If you paid using a virtual card, keep the original order confirmation and trans
 
 Do not assume that a refund will appear immediately. Check the retailer's refund status and the transaction activity shown by the issuer. If the records do not match, contact the appropriate support team.
 
-For more information, read [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For more information, read [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is a Virtual Card Suitable for Home Improvement Shopping?
 
@@ -166,7 +166,7 @@ Before choosing a card for home improvement shopping, consider:
 - How the issuer handles refunds and authorization holds.
 - Whether you can review and manage transactions through a secure account dashboard.
 
-The guide [How to Choose the Right Virtual Card](/posts/how-to-choose-the-right-virtual-card/) explains other factors to consider.
+The guide [How to Choose the Right Virtual Card](/posts/英文/how-to-choose-the-right-virtual-card/) explains other factors to consider.
 
 ## Frequently Asked Questions
 

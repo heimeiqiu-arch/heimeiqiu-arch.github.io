@@ -61,7 +61,7 @@ Some online checkout systems verify the billing information associated with a pa
 
 Use the billing address and postal code registered with your card provider. Do not automatically substitute your shipping address unless it matches the issuer's requirements.
 
-For additional guidance, read [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For additional guidance, read [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Check the Full Purchase Amount
 
@@ -97,7 +97,7 @@ A declined payment can result from several possible causes:
 
 Start by checking the error message and the transaction status in your card account. If the cause remains unclear, contact the issuer instead of repeatedly submitting the same payment.
 
-You can also read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+You can also read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What Should You Do if the Payment Is Pending?
 
@@ -107,7 +107,7 @@ Check your CVS order status and card activity before trying again. If the order 
 
 If the transaction remains unresolved, contact the retailer or issuer. The time needed to finalize or release an authorization depends on the payment process.
 
-For more details, see [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more details, see [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## Can You Receive a Refund to a Virtual Card?
 
@@ -115,7 +115,7 @@ When an eligible purchase is refunded, the retailer may send the funds back thro
 
 Keep your order confirmation and transaction records until the refund is complete. If the virtual card has expired or is no longer available, contact your provider for instructions rather than assuming that the refund cannot be processed.
 
-Read [how virtual card refunds work for online purchases](/posts/virtual-card-refunds-how-online-refunds-work/) for more information.
+Read [how virtual card refunds work for online purchases](/posts/英文/virtual-card-refunds-how-online-refunds-work/) for more information.
 
 ## Frequently Asked Questions
 

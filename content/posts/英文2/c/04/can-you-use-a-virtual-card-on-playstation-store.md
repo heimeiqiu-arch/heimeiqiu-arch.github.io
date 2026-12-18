@@ -133,7 +133,7 @@ Different merchants and payment processors apply different acceptance rules. A c
 
 A failure on PlayStation Store does not necessarily mean the card is unusable everywhere. Check the specific error and ask your issuer whether the transaction was declined or whether the card is not eligible for the payment flow.
 
-For broader guidance, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For broader guidance, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## Frequently asked questions
 

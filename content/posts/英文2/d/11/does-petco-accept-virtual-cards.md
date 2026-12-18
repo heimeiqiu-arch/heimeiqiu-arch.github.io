@@ -61,7 +61,7 @@ Some checkout systems verify the billing information associated with a payment c
 
 Use the billing address and postal code registered with your card provider. Your shipping address may be different, so do not automatically substitute it for the billing address unless the issuer's instructions allow that.
 
-For more guidance, read [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more guidance, read [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Check the Total Before Submitting Payment
 
@@ -92,7 +92,7 @@ Several factors can prevent a virtual card payment from completing:
 
 Start by reviewing the error message and your card transaction history. If the reason is unclear, contact the issuer rather than repeatedly submitting the same payment.
 
-You can also read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+You can also read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If the Payment Is Pending?
 
@@ -102,7 +102,7 @@ Check your order status and card activity before trying again. If the order is n
 
 If the pending status does not resolve within the expected period, contact the retailer or issuer. The time required to finalize or release an authorization depends on the payment process.
 
-For more information, see [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information, see [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## Frequently Asked Questions
 

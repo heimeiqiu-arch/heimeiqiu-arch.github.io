@@ -70,7 +70,7 @@ Check the following:
 
 Incorrect details can lead to a declined payment even if your card has sufficient funds.
 
-For more information, see our guide to [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more information, see our guide to [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Check Country and Currency Restrictions
 
@@ -156,7 +156,7 @@ The card issuer may require an authentication step or may decline the transactio
 
 A pending authorization does not necessarily mean that the order has been completed. The payment process and the order confirmation are separate steps.
 
-**What to do:** Check the order status and card transaction history. Our guide to [virtual card authorization holds and available balance](/posts/virtual-card-authorization-holds-available-balance/) explains why pending authorizations can temporarily reduce available funds.
+**What to do:** Check the order status and card transaction history. Our guide to [virtual card authorization holds and available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) explains why pending authorizations can temporarily reduce available funds.
 
 If the order remains unconfirmed, contact DoorDash through its official support options and ask your card issuer about the pending transaction before retrying.
 

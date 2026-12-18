@@ -60,7 +60,7 @@ Use the billing details associated with your card and follow the fields displaye
 
 If you are unsure which address is registered with the card, consult your provider's account information.
 
-For more guidance, see [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/).
+For more guidance, see [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Review Delivery and Order Information
 
@@ -131,7 +131,7 @@ A transaction can sometimes fail because of a temporary issue involving the merc
 
 Check whether an order was created and whether the card account shows a pending transaction. If the payment status is unclear, contact the merchant or issuer through its official support channel before trying again.
 
-For a wider troubleshooting guide, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a wider troubleshooting guide, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What Happens if You Cancel an Order or Request a Refund?
 
@@ -145,7 +145,7 @@ Keep your order number, cancellation confirmation, and any payment reference ava
 
 If your virtual card has expired, been frozen, or been replaced, do not assume that an existing refund will automatically be redirected to another card. Ask the issuer how it handles refunds associated with the original card details.
 
-For additional information, read [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For additional information, read [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Are Virtual Cards Suitable for Fashion and Beauty Shopping?
 

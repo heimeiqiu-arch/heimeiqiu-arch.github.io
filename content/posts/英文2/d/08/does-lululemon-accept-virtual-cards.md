@@ -95,7 +95,7 @@ An authentication prompt may fail because a code expired, a notification was mis
 
 A payment processor or website may occasionally experience a temporary problem. If your card is otherwise eligible, wait and try again after confirming that no order or authorization is already pending.
 
-For a broader troubleshooting checklist, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader troubleshooting checklist, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## Does It Matter Whether You Shop Online or In Store?
 
@@ -107,7 +107,7 @@ A virtual card that works online is not automatically usable at a payment termin
 
 If you complete a purchase with a virtual card and later return an item, the refund is subject to Lululemon's return policy and payment-processing procedures. It may take time to appear in your card account, depending on the issuer and processor.
 
-Keep your order number, return confirmation, and refund notification. If the merchant confirms that a refund has been issued but you cannot see it, contact your card provider with the transaction information. See [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/) for a general explanation.
+Keep your order number, return confirmation, and refund notification. If the merchant confirms that a refund has been issued but you cannot see it, contact your card provider with the transaction information. See [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/) for a general explanation.
 
 ## Is a Virtual Card a Good Option for Lululemon Shopping?
 
@@ -115,7 +115,7 @@ A virtual card can be convenient if you prefer digital card management and your 
 
 Before using one, consider whether online purchases are enabled, the card supports the relevant checkout, your available balance covers the full order, and the issuer provides transaction support if a payment fails. A virtual card is not automatically more reliable in every situation.
 
-For a wider comparison of payment options, read [virtual card vs. bank card for online payments](/posts/virtual-card-vs-bank-card-for-online-payments/).
+For a wider comparison of payment options, read [virtual card vs. bank card for online payments](/posts/英文/virtual-card-vs-bank-card-for-online-payments/).
 
 ## Frequently Asked Questions
 

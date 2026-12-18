@@ -44,7 +44,7 @@ For larger purchases, a card's spending limit may matter as much as its balance.
 
 Also remember that pending authorizations from earlier transactions may temporarily reduce the balance available for a new purchase.
 
-See [Virtual Card Limits Explained](/posts/virtual-card-limits-explained/) for more information about the distinction between available funds and spending limits.
+See [Virtual Card Limits Explained](/posts/英文/virtual-card-limits-explained/) for more information about the distinction between available funds and spending limits.
 
 ### 2. Confirm the Card Is Active
 
@@ -58,7 +58,7 @@ The billing address is the address associated with the payment card, which may b
 
 Use the billing information recorded by your issuer. If the card has a specific billing-address format, follow the provider's instructions rather than guessing.
 
-Learn more in [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/).
+Learn more in [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Review Transaction Restrictions
 
@@ -114,7 +114,7 @@ An online transaction may require an authentication step. If verification is not
 
 Follow the instructions displayed during checkout and avoid closing the page before the verification process finishes.
 
-For more general troubleshooting, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more general troubleshooting, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## How to Troubleshoot a Failed Home Depot Payment
 
@@ -147,7 +147,7 @@ Keep the original order confirmation and payment record until the transaction is
 
 Do not assume that a refund will appear immediately. Check the retailer's refund status and your card account, and contact the relevant support team if the records do not match.
 
-For a broader explanation, see [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For a broader explanation, see [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is a Virtual Card Suitable for Home Improvement Shopping?
 
@@ -164,7 +164,7 @@ Before using one for home improvement purchases, consider:
 - How the issuer handles refunds and authorization holds.
 - Whether you can review payment activity through a secure account dashboard.
 
-The guide [How to Choose the Right Virtual Card](/posts/how-to-choose-the-right-virtual-card/) provides additional selection criteria.
+The guide [How to Choose the Right Virtual Card](/posts/英文/how-to-choose-the-right-virtual-card/) provides additional selection criteria.
 
 ## Frequently Asked Questions
 

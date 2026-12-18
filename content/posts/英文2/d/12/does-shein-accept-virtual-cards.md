@@ -75,7 +75,7 @@ Make sure your available balance and spending limit can cover the amount the mer
 
 Remember that pending transactions may reduce your available funds temporarily. A card can appear to have enough money in its account while still lacking sufficient available balance for another purchase.
 
-For more information, read [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information, read [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ### 4. Enter Accurate Billing Details
 
@@ -85,7 +85,7 @@ Check the card number, expiration date, security code, billing name, and any req
 
 Do not invent a billing address or substitute unrelated details to get around a verification check. If you are unsure which billing address to use, consult your card provider.
 
-See [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/) for a more detailed explanation.
+See [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/) for a more detailed explanation.
 
 ## How to Pay on SHEIN With a Virtual Card
 
@@ -145,7 +145,7 @@ A temporary problem with the website, payment processor, or issuer may interrupt
 
 **What to do:** Review the order status and transaction history before trying again. If the result remains unclear, contact the merchant or issuer through an official support channel.
 
-For more troubleshooting guidance, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting guidance, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## Can You Use a Virtual Card for SHEIN Refunds?
 
@@ -157,7 +157,7 @@ For a completed purchase, check the refund status in your SHEIN account and moni
 
 If the original virtual card has expired, been frozen, or been replaced, do not assume that the refund will automatically be transferred to a different card. Ask the issuer how it handles refunds associated with the original card.
 
-You can learn more in [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+You can learn more in [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is a Virtual Card a Good Choice for SHEIN Shopping?
 

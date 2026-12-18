@@ -101,7 +101,7 @@ Some transactions require an authentication step. If the process is interrupted 
 
 A temporary checkout issue can also occur. If your card account shows a pending transaction, first check whether the order was placed and whether the transaction is still being processed.
 
-For a broader troubleshooting checklist, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader troubleshooting checklist, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What if the card is charged but the order is not confirmed?
 
@@ -117,7 +117,7 @@ Refund handling depends on how the original transaction was processed and the po
 
 If the virtual card has expired, been frozen, or been replaced, do not assume the refund is lost or that you must create a new card. Contact the issuer to ask how refunds to that card are handled. Keep the original transaction record until the refund is resolved.
 
-For more background, see [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For more background, see [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is it safe to save a virtual card to Amazon?
 

@@ -51,7 +51,7 @@ These checks can help identify problems before checkout, although they cannot gu
 
 Some online merchants use address verification as part of their payment process. Enter the billing address and postal code associated with your card according to the issuer's instructions.
 
-The shipping address and billing address may be different. If your provider gives you specific billing details for the virtual card, use those details rather than guessing. See [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/) for more information.
+The shipping address and billing address may be different. If your provider gives you specific billing details for the virtual card, use those details rather than guessing. See [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/) for more information.
 
 ### 4. Make Sure the Balance Covers the Whole Order
 
@@ -76,7 +76,7 @@ A payment may be declined for several reasons:
 - **Checkout incompatibility:** The payment flow does not support the specific card.
 - **Temporary technical issues:** A network or website error interrupts payment processing.
 
-Check the exact error message and review your transaction history. If the reason is not clear, ask your card provider before repeatedly trying the same payment. For additional help, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+Check the exact error message and review your transaction history. If the reason is not clear, ask your card provider before repeatedly trying the same payment. For additional help, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If the Order Is Pending or the Card Shows a Hold?
 
@@ -84,7 +84,7 @@ A pending transaction may be an authorization rather than a completed charge. Ch
 
 If the order is not confirmed but a pending transaction appears, avoid immediately submitting the payment again. Contact the retailer or issuer if the status remains unclear. The time needed to finalize or release an authorization varies by payment process.
 
-Read [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/) for more information.
+Read [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) for more information.
 
 ## Frequently Asked Questions
 

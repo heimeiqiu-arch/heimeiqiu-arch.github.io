@@ -1,7 +1,8 @@
 ---
 title: "Virtual Cards for Recurring Payments: How to Manage Automatic Online Charges"
-slug: virtual-cards-for-recurring-payments
-url: "/posts/英文/virtual-cards-for-recurring-payments/"
+slug: virtual-cards-for-managing-automatic-recurring-payments
+url: "/posts/英文/virtual-cards-for-managing-automatic-recurring-payments/"
+description: "Learn how virtual cards work with recurring billing, why automatic subscription charges fail, and how to set limits and track renewals cleanly."
 date: 2026-10-06
 draft: false
 categories:

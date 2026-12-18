@@ -79,7 +79,7 @@ If the order contains multiple items or services, review the complete checkout s
 
 Pending transactions may temporarily reduce the available balance. If a previous authorization is still pending, the funds available for a new transaction may be lower than expected.
 
-For an explanation, read [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For an explanation, read [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ### 4. Enter the Correct Billing Information
 
@@ -91,7 +91,7 @@ Your billing address and delivery address serve different purposes. They may be 
 
 If you are unsure which billing details are associated with your card, consult your provider's account dashboard or support documentation.
 
-See [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/) for more information.
+See [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/) for more information.
 
 ## Can You Use a Virtual Card at an IKEA Store?
 
@@ -161,7 +161,7 @@ A pending authorization does not necessarily mean that the purchase is complete.
 
 **What to do:** Review your IKEA order status and card transaction history. Do not submit another payment until you understand whether the first attempt created an authorization.
 
-For more help, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more help, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What if an IKEA Order Is Cancelled or Refunded?
 
@@ -175,7 +175,7 @@ Keep your order number, payment confirmation, and any refund reference available
 
 If your virtual card has expired, been frozen, or been replaced, do not assume that a refund will automatically move to another card. Ask your issuer how it handles refunds linked to the original card.
 
-For additional information, see [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For additional information, see [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is a Virtual Card Suitable for IKEA Purchases?
 

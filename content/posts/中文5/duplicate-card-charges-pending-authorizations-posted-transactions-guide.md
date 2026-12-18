@@ -43,7 +43,7 @@ Visa 的商户争议指引把“同一付款凭证、同一交易日期、同一
 5. **让发卡机构确认银行端状态。** 提供日期、金额、商户描述和交易状态，询问两笔记录是授权、待处理还是正式入账，银行是否能关联到对应的撤销或退款。
 6. **若无法解决，再询问争议流程。** 如果商户确认重复入账但没有更正，或交易并非本人授权，联系发卡机构了解可用的争议方式、期限和材料。发卡行会根据交易类型和适用规则判断，不要通过未经验证的电话或链接提交资料。
 
-如果记录仍是待处理，先参考[海外银行卡待处理授权与额度占用说明](/posts/中文5/card-pending-authorization-hold-overseas-payment-guide/)；如果已经确定正式入账重复，可对照[海外银行卡交易争议材料清单](/posts/中文5/overseas-card-transaction-dispute-evidence-checklist/)。撤销待处理授权、退回正式消费和持卡人提出争议是不同流程，更多区别见[交易取消后的授权撤销、冲正与退款区别](/posts/中文5/card-payment-cancelled-authorization-reversal-vs-refund-guide/)。
+如果记录仍是待处理，先参考[海外银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)；如果已经确定正式入账重复，可对照[海外银行卡交易争议材料清单](/posts/中文5/overseas-card-transaction-dispute-evidence-checklist/)。撤销待处理授权、退回正式消费和持卡人提出争议是不同流程，更多区别见[交易取消后的授权撤销、冲正与退款区别](/posts/中文5/card-payment-cancelled-authorization-reversal-vs-refund-guide/)。
 
 ## 为什么重复记录会发生
 

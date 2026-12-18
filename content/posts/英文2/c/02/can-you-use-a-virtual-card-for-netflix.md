@@ -117,7 +117,7 @@ The card provider may decline a payment because of a security check, a transacti
 
 **What to do:** Check for alerts in the provider's app and contact the issuer if the reason is unclear.
 
-For general troubleshooting, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For general troubleshooting, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What happens if a Netflix renewal fails?
 
@@ -141,7 +141,7 @@ A disposable virtual card is designed for limited use, while a Netflix membershi
 
 If a card becomes unusable after one transaction, it may not be suitable for ongoing subscription billing. The next renewal could fail if Netflix attempts to charge a card number that is no longer active.
 
-Before choosing a card for a subscription, understand whether it is reusable, how long it remains active, and whether recurring payments are supported. For more detail, read [what a disposable virtual card is](/posts/what-is-a-disposable-virtual-card/).
+Before choosing a card for a subscription, understand whether it is reusable, how long it remains active, and whether recurring payments are supported. For more detail, read [what a disposable virtual card is](/posts/英文/what-is-a-disposable-virtual-card/).
 
 A reusable card may be more appropriate for a recurring bill, but it still needs to meet Netflix's regional and issuer requirements.
 

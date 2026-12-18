@@ -39,7 +39,7 @@ Recurring payments can fail if the card expires, is replaced, is locked, reaches
 
 If you plan to use a virtual card for monthly bills, confirm that the provider supports recurring card payments and review the card's expiration and limit settings. Keep track of the due date and the expected billing amount, especially when bills vary from month to month.
 
-For more detail, see how [virtual card billing cycles and subscription charges are scheduled](/posts/virtual-card-billing-cycles-how-subscription-charges-are-scheduled/).
+For more detail, see how [virtual card billing cycles and subscription charges are scheduled](/posts/英文/virtual-card-billing-cycles-how-subscription-charges-are-scheduled/).
 
 ## Check the total amount and payment limits
 
@@ -70,7 +70,7 @@ Common causes of a failed card payment include:
 - The payment requires an authentication step that was not completed.
 - The card or provider has temporarily restricted the transaction.
 
-You can review this guide to [common reasons virtual card payments are declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+You can review this guide to [common reasons virtual card payments are declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 If the bill is close to its due date, contact the provider to confirm the payment status and ask about alternative ways to pay. Do not assume a payment has settled simply because you received an on-screen message; keep the receipt and verify the bill balance.
 
@@ -80,7 +80,7 @@ Refund and adjustment procedures depend on the provider and the type of bill. Ov
 
 Keep the original transaction details and ask the provider how an adjustment will be handled. If a card has expired or been replaced, contact the issuer or provider rather than assuming a refund cannot be completed.
 
-For an overview of the process, read [how virtual card refunds work for online payments](/posts/virtual-card-refunds-how-online-refunds-work/).
+For an overview of the process, read [how virtual card refunds work for online payments](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is using a virtual card for utility bills safe?
 

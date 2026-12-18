@@ -140,7 +140,7 @@ A temporary problem may interrupt the checkout process. If the page freezes or r
 
 First check whether an order was created and whether the card account shows a pending transaction.
 
-For a broader troubleshooting guide, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader troubleshooting guide, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If Etsy Shows a Pending Charge but No Order?
 
@@ -156,7 +156,7 @@ If you cannot find the order confirmation:
 
 Avoid paying repeatedly while the original transaction is unresolved. Repeated attempts may create multiple pending authorizations or make it harder to identify the successful payment.
 
-If you notice duplicate transactions after a checkout error, see [how to avoid duplicate card charges after a checkout timeout](/posts/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
+If you notice duplicate transactions after a checkout error, see [how to avoid duplicate card charges after a checkout timeout](/posts/英文/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
 
 ## Can You Get an Etsy Refund to a Virtual Card?
 
@@ -166,7 +166,7 @@ If an order is refunded, check the refund status in Etsy and monitor the relevan
 
 Do not assume that you need to create a new card or that a refund is lost simply because the original card is no longer active.
 
-Keep your order confirmation and transaction records until the refund is resolved. For additional guidance, read [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+Keep your order confirmation and transaction records until the refund is resolved. For additional guidance, read [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is It Safe to Use a Virtual Card on Etsy?
 

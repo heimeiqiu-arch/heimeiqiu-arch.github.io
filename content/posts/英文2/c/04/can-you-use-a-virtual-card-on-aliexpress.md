@@ -50,7 +50,7 @@ If the transaction is processed in a currency different from the one held by you
 
 Also account for pending authorizations from previous transactions, which may reduce the balance available for a new purchase.
 
-For more information, read [How Currency Conversion Works With Virtual Cards](/posts/how-currency-conversion-works-with-virtual-cards/).
+For more information, read [How Currency Conversion Works With Virtual Cards](/posts/英文/how-currency-conversion-works-with-virtual-cards/).
 
 ### 3. Check the Billing Address
 
@@ -58,7 +58,7 @@ Enter the billing information associated with the card. Your delivery address an
 
 Follow the issuer's instructions if it provides a specific billing address or format for online payments.
 
-Incorrect billing details can trigger verification problems or contribute to a declined transaction. See [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/).
+Incorrect billing details can trigger verification problems or contribute to a declined transaction. See [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Review Transaction and Currency Restrictions
 
@@ -122,7 +122,7 @@ The issuer may decline a transaction because of security controls, account setti
 
 Check your card app for a notification or contact the issuer to ask whether it received the authorization request.
 
-For a broader troubleshooting guide, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader troubleshooting guide, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What to Do When an AliExpress Payment Fails
 
@@ -158,7 +158,7 @@ If the virtual card has expired, been frozen, or been replaced since the purchas
 
 If the amount or status shown by the retailer differs from what you see in your card account, contact the relevant support team with the order and transaction details.
 
-For more detail, see [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For more detail, see [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is a Virtual Card a Good Choice for International Online Shopping?
 
@@ -175,7 +175,7 @@ Before using one for AliExpress or another international retailer, consider:
 - How pending authorizations and refunds are handled.
 - Whether the provider offers clear transaction records and account controls.
 
-You can also read [Virtual Cards for International Online Shopping](/posts/virtual-cards-for-international-online-shopping/) for a broader overview of using virtual cards across online retailers.
+You can also read [Virtual Cards for International Online Shopping](/posts/英文/virtual-cards-for-international-online-shopping/) for a broader overview of using virtual cards across online retailers.
 
 ## Frequently Asked Questions
 

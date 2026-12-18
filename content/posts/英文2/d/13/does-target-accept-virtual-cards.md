@@ -48,7 +48,7 @@ Make sure the available balance can cover the full amount that Target is expecte
 
 The amount to consider may include taxes, shipping, delivery fees, or other charges shown at checkout. Pending transactions and previous authorization holds may also reduce the balance available for a new purchase.
 
-For more information, see [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information, see [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ### 3. Enter the Correct Billing Details
 
@@ -56,7 +56,7 @@ Use the billing address associated with the card account. Do not assume that you
 
 Some payment systems compare submitted billing information with records held by the issuer. Inconsistent details can lead to additional verification or a declined transaction.
 
-Read [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/) for a closer explanation.
+Read [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/) for a closer explanation.
 
 ### 4. Review the Card's Restrictions
 
@@ -106,7 +106,7 @@ Some online transactions require additional authentication. A browser problem, i
 
 Try completing the process in a current browser or the official app, and make sure you do not close the page while verification is in progress.
 
-For a broader troubleshooting checklist, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader troubleshooting checklist, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What Should You Do If Your Payment Fails?
 
@@ -144,7 +144,7 @@ Before choosing a card, consider:
 - How refunds and pending authorizations are handled.
 - Whether you can review transactions and manage the card through an account dashboard.
 
-The general guide [How to Choose the Right Virtual Card](/posts/how-to-choose-the-right-virtual-card/) explains additional factors to consider.
+The general guide [How to Choose the Right Virtual Card](/posts/英文/how-to-choose-the-right-virtual-card/) explains additional factors to consider.
 
 ## Frequently Asked Questions
 

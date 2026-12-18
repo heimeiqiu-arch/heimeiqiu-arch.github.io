@@ -147,7 +147,7 @@ If you do not see an order confirmation:
 
 A temporary authorization can affect your available balance while it is being resolved. The time needed for it to disappear depends on the merchant and issuer.
 
-For more information, read [how virtual card authorization holds affect available balance](/posts/virtual-card-authorization-holds-available-balance/) and [what happens when a virtual card payment is reversed](/posts/what-happens-when-a-virtual-card-payment-is-reversed/).
+For more information, read [how virtual card authorization holds affect available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) and [what happens when a virtual card payment is reversed](/posts/英文/what-happens-when-a-virtual-card-payment-is-reversed/).
 
 ## Can Nike Refund a Purchase to a Virtual Card?
 
@@ -155,7 +155,7 @@ If your order qualifies for a refund, the refund is generally processed through 
 
 Refund timing can vary. If the virtual card has expired, been replaced, or is no longer displayed in your account, contact the issuer to confirm how incoming refunds are handled.
 
-Keep the order number, return confirmation, and refund records until the funds appear. You can also read [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+Keep the order number, return confirmation, and refund records until the funds appear. You can also read [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Are Virtual Cards Useful for Online Shopping?
 
@@ -163,7 +163,7 @@ Virtual cards can be useful for eligible purchases because they let you use digi
 
 However, a virtual card does not guarantee approval, eliminate every security risk, or override merchant and issuer restrictions. You should still use trusted websites, protect your card details, and monitor transactions.
 
-If you regularly use virtual cards for online shopping, see [how to shop online more safely with virtual cards](/posts/virtual-cards-for-online-shopping-safely/) for additional precautions.
+If you regularly use virtual cards for online shopping, see [how to shop online more safely with virtual cards](/posts/英文/virtual-cards-for-online-shopping-safely/) for additional precautions.
 
 ## Frequently Asked Questions
 

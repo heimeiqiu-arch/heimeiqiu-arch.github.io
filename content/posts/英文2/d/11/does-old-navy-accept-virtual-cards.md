@@ -72,7 +72,7 @@ Some online payment systems compare the billing information entered at checkout 
 
 Use the billing address and postal code associated with your virtual card according to your provider's instructions. Your shipping address may be different, so do not automatically use it as the billing address unless your issuer allows that.
 
-For more details, read [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more details, read [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 5. Complete Any Required Verification
 
@@ -122,7 +122,7 @@ A declined payment can occur for several reasons.
 
 Start by checking the exact error message and reviewing your card's transaction history. If the reason is unclear, contact your issuer rather than repeatedly submitting the same payment.
 
-You can also read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+You can also read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What to Do When a Payment Fails
 
@@ -154,7 +154,7 @@ Check your Old Navy order status and card activity before trying again. If the o
 
 If the status remains unresolved, contact Old Navy or your card issuer. The time required to complete or release an authorization depends on the payment process and issuer.
 
-For more information, read [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information, read [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## How Do Refunds to Virtual Cards Work?
 
@@ -166,7 +166,7 @@ If the virtual card has expired or is no longer displayed in your account, conta
 
 If the expected refund does not appear, check the return status with the retailer and ask your issuer whether the refund has been received or is still being processed.
 
-For additional guidance, read [how virtual card refunds work for online purchases](/posts/virtual-card-refunds-how-online-refunds-work/).
+For additional guidance, read [how virtual card refunds work for online purchases](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## A Practical Checklist Before You Pay
 

@@ -219,4 +219,4 @@ A virtual card may work for Notion if it is compatible with the available checko
 
 If payment fails, identify the cause before retrying. Checking both the workspace's subscription status and the issuer's transaction history can help prevent unnecessary duplicate attempts.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Slack accepts virtual cards](/posts/does-slack-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Slack accepts virtual cards](/posts/英文/does-slack-accept-virtual-cards/).

@@ -57,7 +57,7 @@ Compare the full order total with your card's available balance and spending lim
 
 If the balance seems sufficient but the transaction fails, check whether pending authorizations have reduced the amount available to spend.
 
-For more information, read [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information, read [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ### 3. Enter the Correct Billing Information
 
@@ -67,7 +67,7 @@ The billing address and delivery address are not necessarily the same. Follow yo
 
 If you are unsure which billing address is registered with the card, check your provider's account dashboard or contact official support.
 
-You can also read [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/).
+You can also read [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Confirm the Delivery Destination
 
@@ -140,7 +140,7 @@ A temporary problem with the merchant's checkout, payment processor, or issuer m
 
 Check your order history and card activity before retrying. If you cannot determine whether the payment succeeded, contact Wayfair or your card issuer through an official support channel.
 
-For a broader checklist, see [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader checklist, see [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What Happens if You Cancel or Return a Wayfair Order?
 
@@ -154,7 +154,7 @@ If an item is returned, the merchant's return process and refund timeline may de
 
 If your virtual card has expired, been frozen, or been replaced, ask the issuer how refunds associated with the original card are handled. Do not assume that a refund will automatically be transferred to a different card.
 
-Read [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/) for additional guidance.
+Read [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/) for additional guidance.
 
 ## Is a Virtual Card Suitable for Furniture Shopping?
 

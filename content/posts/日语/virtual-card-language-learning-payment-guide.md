@@ -81,7 +81,7 @@ draft: false
 - 海外取引や通貨換算に関する手数料
 - 保留中の取引と確定済みの取引
 
-外貨決済の費用について詳しく知りたい場合は、[海外決済の手数料と為替レート](/posts/virtual-card-international-fees-and-exchange-rates/)も参考になります。
+外貨決済の費用について詳しく知りたい場合は、[海外決済の手数料と為替レート](/posts/日语/virtual-card-international-fees-and-exchange-rates/)も参考になります。
 
 ## 6. 決済エラーが起きたときの対処法
 

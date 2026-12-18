@@ -161,7 +161,7 @@ If the portal redirects you to a verification page, follow the official instruct
 
 The government agency can clarify which payment methods it accepts. The payment processor may be able to explain a portal-specific error, while the card issuer may be able to identify a card restriction or decline reason.
 
-For more troubleshooting steps, see [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting steps, see [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## 7. Avoid Duplicate Payments
 
@@ -181,7 +181,7 @@ If a second payment is necessary, follow the agency's instructions rather than a
 
 If you discover an actual duplicate charge, retain both transaction records and contact the responsible payment provider. Ask how duplicate payments are reviewed and whether a refund or reversal is appropriate.
 
-You can also read [How to Avoid Duplicate Card Charges After a Checkout Timeout](/posts/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
+You can also read [How to Avoid Duplicate Card Charges After a Checkout Timeout](/posts/英文/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
 
 ## 8. Understand Receipts, Pending Transactions, and Refunds
 

@@ -65,7 +65,7 @@ Use the billing information provided by your card issuer or virtual card provide
 
 Do not automatically use your delivery address as your billing address unless that matches the issuer's requirements.
 
-For further guidance, see [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For further guidance, see [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Make Sure the Balance Covers the Total
 
@@ -110,7 +110,7 @@ A declined transaction can have several possible causes.
 
 Start with the exact error message and your card transaction history. If the message does not explain the reason, contact the issuer rather than repeatedly attempting the same payment.
 
-For additional troubleshooting steps, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For additional troubleshooting steps, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If You Need to Return an Item?
 
@@ -120,7 +120,7 @@ When a retailer processes a refund, it may send the funds back through the origi
 
 If the virtual card has expired, been frozen, or is no longer available in your account, do not assume that the refund will automatically fail. Contact the card provider for instructions and keep your order receipt and transaction records.
 
-For a more detailed explanation, see [how virtual card refunds work for online purchases](/posts/virtual-card-refunds-how-online-refunds-work/).
+For a more detailed explanation, see [how virtual card refunds work for online purchases](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Are Virtual Cards Useful for Online Shopping?
 

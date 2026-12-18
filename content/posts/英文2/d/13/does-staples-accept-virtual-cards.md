@@ -30,7 +30,7 @@ Before assuming that your card will be accepted, check the payment methods displ
 
 Your card issuer must also authorize the payment. The card may be declined because of insufficient available balance, an incorrect billing address, a security check, or a restriction on the transaction.
 
-For a broader explanation of acceptance issues, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader explanation of acceptance issues, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What to Check Before Paying at Staples
 
@@ -65,7 +65,7 @@ Use the billing address and postal code registered with your card issuer or card
 
 If your virtual card provider supplies a specific billing address, follow its instructions. Incorrect address information can lead to a failed verification even when the card has sufficient funds.
 
-Read our guide to [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/) for more details.
+Read our guide to [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/) for more details.
 
 ### 4. Check the Available Balance
 
@@ -108,7 +108,7 @@ Several factors can cause a virtual card transaction to fail.
 
 **Temporary technical problems:** A network interruption or checkout error may prevent the payment from completing.
 
-If the payment fails, review the exact error message before taking further action. Our guide to [troubleshooting declined virtual card payments](/posts/why-virtual-card-payments-get-declined-at-checkout/) explains how to narrow down the cause.
+If the payment fails, review the exact error message before taking further action. Our guide to [troubleshooting declined virtual card payments](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/) explains how to narrow down the cause.
 
 ## Can You Use a Virtual Card for Business Purchases?
 
@@ -128,7 +128,7 @@ Check both your Staples order status and your card transaction history. If the o
 
 Contact the retailer or card issuer if the pending status does not resolve within the expected period. The time required for an authorization to disappear or be finalized depends on the merchant and issuer.
 
-For more information, see [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information, see [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## Frequently Asked Questions
 

@@ -31,7 +31,7 @@ Sign in to the Google account that manages your Workspace subscription, open the
 Payment options can differ between countries and regions. Check the country associated with your Workspace billing account and ensure your details are accurate.
 
 ### Enter accurate billing information
-Make sure card details and the billing address match the information required by the issuer. Inconsistent details can trigger verification checks. See [Why Online Card Payments Ask for a Billing Address](/posts/why-online-card-payments-ask-for-billing-address/).
+Make sure card details and the billing address match the information required by the issuer. Inconsistent details can trigger verification checks. See [Why Online Card Payments Ask for a Billing Address](/posts/英文/why-online-card-payments-ask-for-billing-address/).
 
 ### Check available balance and limits
 A payment can fail if the available balance is insufficient or the transaction exceeds a card limit. Check the available balance, per-transaction limits, daily or monthly limits, and any taxes or additional charges shown at checkout.

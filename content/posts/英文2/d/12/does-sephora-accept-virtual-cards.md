@@ -144,7 +144,7 @@ A virtual card may be useful for managing online purchases, but repeat-payment e
 
 For an ordinary one-time retail order, the payment is generally submitted as a purchase authorization. A recurring charge or subscription follows a different payment pattern and may require the card to remain valid for future charges.
 
-If you use a virtual card for recurring payments elsewhere, see [how virtual cards work with subscription services](/posts/can-you-use-a-virtual-card-for-subscription-services/) and [how to choose a virtual card for online subscriptions](/posts/how-to-choose-a-virtual-card-for-online-subscriptions/).
+If you use a virtual card for recurring payments elsewhere, see [how virtual cards work with subscription services](/posts/英文/can-you-use-a-virtual-card-for-subscription-services/) and [how to choose a virtual card for online subscriptions](/posts/英文/how-to-choose-a-virtual-card-for-online-subscriptions/).
 
 ## What Happens if Sephora Refunds an Order Paid With a Virtual Card?
 
@@ -154,7 +154,7 @@ A refund to a virtual card can take time to appear. If the card number has expir
 
 Keep the order confirmation, refund confirmation, and relevant transaction records until the refund is complete.
 
-For more information, read [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For more information, read [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Should You Use a Virtual Card at Sephora?
 

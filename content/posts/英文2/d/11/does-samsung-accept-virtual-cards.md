@@ -144,7 +144,7 @@ If you return a product, keep your order confirmation and return reference. Chec
 
 If your virtual card has expired or been replaced, contact the issuer before assuming that the refund cannot be received. The issuer can explain how refunds are handled for the underlying account.
 
-For additional guidance, read [what happens when a virtual card payment is reversed](/posts/what-happens-when-a-virtual-card-payment-is-reversed/) and [why a virtual card payment stays pending](/posts/why-does-a-virtual-card-payment-stay-pending/).
+For additional guidance, read [what happens when a virtual card payment is reversed](/posts/英文/what-happens-when-a-virtual-card-payment-is-reversed/) and [why a virtual card payment stays pending](/posts/英文/why-does-a-virtual-card-payment-stay-pending/).
 
 ## How to Troubleshoot a Samsung Virtual Card Payment
 

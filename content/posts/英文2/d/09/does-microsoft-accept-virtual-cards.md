@@ -76,7 +76,7 @@ Before adding a virtual card to a subscription, check:
 
 A card that supports one-time online purchases may not support every recurring payment arrangement. If a renewal fails, review the subscription's billing page and the issuer's decline information before repeatedly retrying the payment.
 
-For more background, read our guide to [using a virtual card for subscription services](/posts/can-you-use-a-virtual-card-for-subscription-services/).
+For more background, read our guide to [using a virtual card for subscription services](/posts/英文/can-you-use-a-virtual-card-for-subscription-services/).
 
 ## Why Does Microsoft Decline a Virtual Card?
 
@@ -157,7 +157,7 @@ Avoid making several additional purchases while the original transaction is unre
 
 **Step 8: Contact support.** Ask the issuer why the payment was declined. If the issuer confirms that the transaction was approved but Microsoft has not updated the order, contact Microsoft Support.
 
-For related troubleshooting, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/) and [virtual card payment limits: transaction, daily, and monthly limits](/posts/virtual-card-payment-limits-transaction-daily-monthly/).
+For related troubleshooting, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/) and [virtual card payment limits: transaction, daily, and monthly limits](/posts/英文/virtual-card-payment-limits-transaction-daily-monthly/).
 
 ## Virtual Cards vs Physical Cards for Microsoft Purchases
 

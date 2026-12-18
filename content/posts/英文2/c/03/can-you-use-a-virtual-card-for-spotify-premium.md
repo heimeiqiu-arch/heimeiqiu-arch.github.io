@@ -52,7 +52,7 @@ For Spotify Premium, check whether your card supports:
 
 If your virtual card has a short validity period, a limited balance, or controls that change frequently, plan how you will handle future renewals. A card that works today may not necessarily be available or funded on the next billing date.
 
-For more background, read our guide to [how virtual cards work with recurring payments](/posts/virtual-cards-for-recurring-payments/).
+For more background, read our guide to [how virtual cards work with recurring payments](/posts/英文/virtual-cards-for-recurring-payments/).
 
 ## How to Try a Virtual Card for Spotify Premium
 
@@ -120,7 +120,7 @@ Virtual cards can have expiration dates or may be replaced by the issuer. If the
 
 **What to do:** Check the card's current status and expiration date. If the details have changed, follow Spotify's official instructions to update the payment method.
 
-Read our guide to [what happens when a virtual card expires](/posts/virtual-card-expiration-what-happens-when-card-expires/) for more information.
+Read our guide to [what happens when a virtual card expires](/posts/英文/virtual-card-expiration-what-happens-when-card-expires/) for more information.
 
 ### 4. International Payments Are Restricted
 
@@ -170,7 +170,7 @@ If your card expires, is replaced, or becomes inactive, update your payment meth
 
 If a payment fails, first identify the likely cause. Repeatedly submitting the same details without changing anything may not solve the issue and can make it harder to understand the transaction history.
 
-For a broader explanation, see our guide to [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader explanation, see our guide to [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## Is a Virtual Card a Good Choice for Spotify Premium?
 

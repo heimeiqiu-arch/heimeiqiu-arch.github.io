@@ -35,7 +35,7 @@ Confirm the country or region associated with your billing profile. Payment meth
 
 ### Use accurate billing details
 
-Enter the billing name and address as required by the issuer. Do not substitute random details when a checkout asks for a billing address. Inconsistent information can trigger verification failures. See [billing addresses for online card payments](/posts/why-online-card-payments-ask-for-billing-address/).
+Enter the billing name and address as required by the issuer. Do not substitute random details when a checkout asks for a billing address. Inconsistent information can trigger verification failures. See [billing addresses for online card payments](/posts/英文/why-online-card-payments-ask-for-billing-address/).
 
 ### Review balance and transaction limits
 

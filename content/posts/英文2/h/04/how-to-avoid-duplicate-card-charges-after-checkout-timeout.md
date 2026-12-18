@@ -71,7 +71,7 @@ Look for the transaction status, if one is available:
 
 Status labels differ by provider. If you are unsure what a label means, consult the issuer's help information rather than relying on the wording alone.
 
-For more detail on pending entries, see [Why Does a Virtual Card Payment Stay Pending?](/posts/why-does-a-virtual-card-payment-stay-pending/).
+For more detail on pending entries, see [Why Does a Virtual Card Payment Stay Pending?](/posts/英文/why-does-a-virtual-card-payment-stay-pending/).
 
 ## How to decide whether it is safe to retry
 

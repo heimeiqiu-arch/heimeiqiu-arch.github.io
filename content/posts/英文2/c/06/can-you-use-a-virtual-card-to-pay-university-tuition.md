@@ -158,7 +158,7 @@ A card issued in another country may be restricted from making the transaction, 
 
 Check both the university's policy and the issuer's international-payment rules before trying again.
 
-For general troubleshooting advice, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For general troubleshooting advice, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If Your Card Is Charged but Tuition Is Not Marked as Paid?
 

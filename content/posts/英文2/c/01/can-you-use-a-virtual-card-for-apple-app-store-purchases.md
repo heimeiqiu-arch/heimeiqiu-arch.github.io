@@ -107,7 +107,7 @@ The available balance may be lower than expected because of other purchases, pen
 
 Some transactions require verification through the card issuer. If the authentication process fails or is not completed, the payment may not go through.
 
-**What to do:** Follow the verification instructions shown on your device or provided by your issuer. For more background, read our guide to [3D Secure authentication](/posts/what-is-3d-secure-authentication/).
+**What to do:** Follow the verification instructions shown on your device or provided by your issuer. For more background, read our guide to [3D Secure authentication](/posts/英文/what-is-3d-secure-authentication/).
 
 ## What if your Apple subscription payment fails?
 

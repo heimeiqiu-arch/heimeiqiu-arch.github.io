@@ -198,4 +198,4 @@ A virtual card may work for GitHub when the relevant billing interface supports 
 
 If a payment fails, review the exact error and issuer transaction status before trying again. This approach can help you avoid duplicate attempts and identify whether the issue is related to the card, account permissions, or billing configuration.
 
-For more information, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Atlassian accepts virtual cards](/posts/does-atlassian-accept-virtual-cards/).
+For more information, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Atlassian accepts virtual cards](/posts/英文/does-atlassian-accept-virtual-cards/).

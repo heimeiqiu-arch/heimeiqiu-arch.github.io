@@ -197,4 +197,4 @@ A virtual card may be suitable for Dropbox if the payment method is available fo
 
 If a payment fails, check both the subscription status and the issuer's transaction history before retrying. This can help you identify the cause and avoid unnecessary duplicate transactions.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Google Workspace accepts virtual cards](/posts/does-google-workspace-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Google Workspace accepts virtual cards](/posts/英文/does-google-workspace-accept-virtual-cards/).

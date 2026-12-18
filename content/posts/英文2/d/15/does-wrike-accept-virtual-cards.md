@@ -13,7 +13,7 @@ description: "Find out how to check virtual-card eligibility for Wrike, prepare 
 
 A virtual card may be usable for a Wrike subscription, but no single answer applies to every card, plan, region, or billing arrangement. Whether a transaction succeeds depends on the payment methods Wrike currently offers to your account, the card issuer's rules, the billing details entered, and the checks performed during authorization.
 
-A virtual card is a digital payment-card credential. Depending on the issuer, it may support online purchases, recurring billing, spending controls, and replacement without issuing a physical card. Those features are not identical across providers. Review [what a virtual card is](/posts/what-is-a-virtual-card/) before choosing one for a recurring software subscription.
+A virtual card is a digital payment-card credential. Depending on the issuer, it may support online purchases, recurring billing, spending controls, and replacement without issuing a physical card. Those features are not identical across providers. Review [what a virtual card is](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) before choosing one for a recurring software subscription.
 
 ## The short answer
 

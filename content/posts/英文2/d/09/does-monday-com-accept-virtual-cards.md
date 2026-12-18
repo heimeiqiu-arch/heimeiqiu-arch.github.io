@@ -116,7 +116,7 @@ For teams, assign a billing owner and document who can update payment settings. 
 
 A virtual card can also help teams separate software costs by project or department, depending on the issuer's features. However, card controls do not replace monday.com's own user permissions, invoice records, or your company's expense policy.
 
-For a broader introduction, read [what a virtual card is](/posts/what-is-a-virtual-card/). If your team uses other collaboration tools, the guide to [paying for Slack with a virtual card](/posts/does-slack-accept-virtual-cards/) covers similar recurring-billing checks.
+For a broader introduction, read [what a virtual card is](/posts/英文/virtual-card-vs-bank-card-for-online-payments/). If your team uses other collaboration tools, the guide to [paying for Slack with a virtual card](/posts/英文/does-slack-accept-virtual-cards/) covers similar recurring-billing checks.
 
 ## Frequently asked questions
 

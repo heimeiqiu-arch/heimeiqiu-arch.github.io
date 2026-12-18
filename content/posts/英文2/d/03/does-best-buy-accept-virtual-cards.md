@@ -78,7 +78,7 @@ Check the following before submitting:
 
 Incorrect information can cause a payment to fail even when sufficient funds are available.
 
-For additional guidance, see our article on [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For additional guidance, see our article on [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 5. Check International Payment Restrictions
 
@@ -156,7 +156,7 @@ Some transactions require issuer verification. If the process is interrupted, th
 
 A pending authorization does not necessarily mean that a purchase has been completed. The payment authorization and the order confirmation are separate parts of the process.
 
-**What to do:** Review your Best Buy order status and card transaction history. Our guide to [virtual card authorization holds and available balance](/posts/virtual-card-authorization-holds-available-balance/) explains why an authorization can temporarily affect the amount available to spend.
+**What to do:** Review your Best Buy order status and card transaction history. Our guide to [virtual card authorization holds and available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) explains why an authorization can temporarily affect the amount available to spend.
 
 If the order remains unconfirmed, contact Best Buy through its official support channels and ask the issuer about the transaction.
 

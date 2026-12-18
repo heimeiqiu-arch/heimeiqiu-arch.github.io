@@ -38,7 +38,7 @@ draft: false
 
 カード名義や住所については、カード発行会社から案内された情報を使用してください。実際と異なる情報を入力すると、決済エラーや追加確認につながる可能性があります。
 
-海外サービスへのカード登録方法は、[海外サービスにバーチャルカードを登録する方法](/posts/how-to-register-a-virtual-card-with-international-services/)でも確認できます。
+海外サービスへのカード登録方法は、[海外サービスにバーチャルカードを登録する方法](/posts/日语/how-to-register-a-virtual-card-with-international-services/)でも確認できます。
 
 ## 3. 素材サイトの支出を用途別に管理する
 
@@ -61,7 +61,7 @@ draft: false
 
 年額プランは月額換算で安く見えても、契約時にまとまった金額が請求されることがあります。契約期間、返金条件、更新後の価格を確認し、予算に合うか判断しましょう。
 
-請求通貨や海外取引の費用について詳しく知りたい場合は、[海外決済の手数料と為替レート](/posts/virtual-card-international-fees-and-exchange-rates/)を参考にしてください。
+請求通貨や海外取引の費用について詳しく知りたい場合は、[海外決済の手数料と為替レート](/posts/日语/virtual-card-international-fees-and-exchange-rates/)を参考にしてください。
 
 ## 5. 無料トライアルや自動更新を管理する
 

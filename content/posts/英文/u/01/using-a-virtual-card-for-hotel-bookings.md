@@ -65,7 +65,7 @@ An authorization hold temporarily reduces the funds available for other transact
 
 A virtual card may not be accepted for this purpose, particularly if the hotel's policy requires a physical card or a card presented by the guest. Ask before arrival rather than discovering the restriction at the front desk.
 
-For more information about the difference between an authorization hold and a completed payment, see [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more information about the difference between an authorization hold and a completed payment, see [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## What to Check Before Booking
 
@@ -126,7 +126,7 @@ Do not cancel a prepaid reservation until you understand the cancellation terms 
 
 If the hotel says the card was declined, check the card issuer's transaction details and ask the property whether the problem was a card restriction, a payment-processing issue, or a policy requirement. These are different problems and may require different solutions.
 
-For broader troubleshooting, see [Why Virtual Cards Fail at Certain Merchants](/posts/why-virtual-cards-fail-at-certain-merchants/).
+For broader troubleshooting, see [Why Virtual Cards Fail at Certain Merchants](/posts/英文/why-virtual-cards-fail-at-certain-merchants/).
 
 ## What to Do About a Hotel Deposit or Hold
 

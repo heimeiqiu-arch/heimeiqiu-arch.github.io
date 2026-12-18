@@ -96,7 +96,7 @@ Do not leave the computer unattended while signed in to a payment account. If yo
 
 A slow or unresponsive checkout does not necessarily mean the payment failed. Repeated submissions can create duplicate orders or authorizations.
 
-If the page times out, check the merchant's order history and your card activity before trying again. See [How to Avoid Duplicate Card Charges After a Checkout Timeout](/posts/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
+If the page times out, check the merchant's order history and your card activity before trying again. See [How to Avoid Duplicate Card Charges After a Checkout Timeout](/posts/英文/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
 
 ## After the Payment
 
@@ -138,7 +138,7 @@ Before using one on a shared computer, understand the actual controls your provi
 
 The same basic rules still apply: use a trusted device when possible, avoid saving credentials, verify the checkout, sign out afterward, and monitor activity.
 
-For a broader overview of good payment practices, see [Virtual Card Security: 10 Mistakes That Can Put Your Payments at Risk](/posts/virtual-card-security-mistakes/).
+For a broader overview of good payment practices, see [Virtual Card Security: 10 Mistakes That Can Put Your Payments at Risk](/posts/英文/virtual-card-security-mistakes/).
 
 ## If You Think the Computer Was Unsafe
 

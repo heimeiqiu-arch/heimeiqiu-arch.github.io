@@ -122,7 +122,7 @@ A frozen, expired, or otherwise inactive card may not be usable. Check the card 
 
 If the issuer requires authentication, an interrupted or unsuccessful verification process can prevent the transaction from completing. Follow the official prompts and check whether the issuer has sent a security notification.
 
-For general troubleshooting, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For general troubleshooting, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If Uber Shows a Payment Problem After a Ride?
 
@@ -134,7 +134,7 @@ If Uber reports that a payment is outstanding, follow the payment instructions i
 
 Keep the trip details, amount, transaction date, and any error messages. These details can help Uber support or the card provider investigate the issue.
 
-If you see multiple pending transactions, read [how to avoid duplicate card charges after a checkout timeout](/posts/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
+If you see multiple pending transactions, read [how to avoid duplicate card charges after a checkout timeout](/posts/英文/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
 
 ## Can You Use the Same Virtual Card for Multiple Uber Rides?
 

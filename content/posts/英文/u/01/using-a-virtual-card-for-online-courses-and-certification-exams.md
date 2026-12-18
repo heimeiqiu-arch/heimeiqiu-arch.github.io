@@ -92,7 +92,7 @@ The payment provider may request an additional verification step, such as 3D Sec
 
 Do not immediately submit the same payment again if the page appears to freeze or shows an unclear result. First check the course account, email confirmation, and card transaction history.
 
-If you are unsure whether the first attempt succeeded, review [how to avoid duplicate card charges after a checkout timeout](/posts/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
+If you are unsure whether the first attempt succeeded, review [how to avoid duplicate card charges after a checkout timeout](/posts/英文/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
 
 ## 4. Paying for Professional Certification Exams
 
@@ -143,7 +143,7 @@ A required authentication step may fail because the verification page was closed
 
 A provider may restrict payments based on the card's issuing region, billing country, or supported currency.
 
-For a more detailed troubleshooting process, see [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a more detailed troubleshooting process, see [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## 6. How to Troubleshoot a Declined Education Payment
 

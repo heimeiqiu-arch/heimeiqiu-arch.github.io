@@ -141,7 +141,7 @@ If you have no confirmation:
 
 Pending authorizations can temporarily reduce your available balance. The release time depends on the merchant and issuer.
 
-For more detail, read [how virtual card authorization holds affect available balance](/posts/virtual-card-authorization-holds-available-balance/) and [why a virtual card payment may stay pending](/posts/why-does-a-virtual-card-payment-stay-pending/).
+For more detail, read [how virtual card authorization holds affect available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) and [why a virtual card payment may stay pending](/posts/英文/why-does-a-virtual-card-payment-stay-pending/).
 
 ## How Do Zara Refunds Work With a Virtual Card?
 
@@ -151,7 +151,7 @@ Refund timing depends on the merchant, the issuer, and the transaction status. R
 
 Keep your order number, return confirmation, and refund records until the funds appear. If the virtual card has expired or been replaced, contact the issuer to confirm how the refund will be handled.
 
-For additional guidance, see [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For additional guidance, see [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Are Virtual Cards a Good Option for Fashion Purchases?
 

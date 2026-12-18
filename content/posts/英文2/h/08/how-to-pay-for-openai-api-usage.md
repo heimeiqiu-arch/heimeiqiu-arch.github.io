@@ -89,7 +89,7 @@ A working payment method does not replace cost management. Consider monitoring u
 
 A dedicated card can help separate project spending from unrelated purchases if the provider supplies useful transaction records and controls. Card statements alone may not explain which application or project caused a charge, so track usage at the platform level as well.
 
-For general advice on choosing a payment method for AI tools, see [how to pay for AI tools and online subscriptions](/posts/how-to-pay-for-ai-tools-and-online-subscriptions/).
+For general advice on choosing a payment method for AI tools, see [how to pay for AI tools and online subscriptions](/posts/英文/how-to-pay-for-ai-tools-and-online-subscriptions/).
 
 ## Frequently Asked Questions
 

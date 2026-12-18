@@ -150,7 +150,7 @@ For teams, assign a clear billing owner and record renewal dates. Review the wor
 
 Virtual cards may help separate software expenses or provide transaction-level controls, depending on the issuer. However, they do not replace ClickUp's account permissions, invoice records, or your organization's expense policies.
 
-For a broader explanation of card types and limitations, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/). If you use other collaboration software, you can also review [whether Slack accepts virtual cards](/posts/does-slack-accept-virtual-cards/).
+For a broader explanation of card types and limitations, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/). If you use other collaboration software, you can also review [whether Slack accepts virtual cards](/posts/英文/does-slack-accept-virtual-cards/).
 
 ## Frequently asked questions
 

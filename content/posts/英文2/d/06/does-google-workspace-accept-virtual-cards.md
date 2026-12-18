@@ -192,4 +192,4 @@ A virtual card may be a workable payment method for Google Workspace when it is 
 
 Before adding a card, check recurring-payment support, available funds, card status, billing permissions, and whether a reseller manages your subscription. If a payment fails, identify the cause before retrying to avoid unnecessary duplicate transactions.
 
-For more background, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Slack accepts virtual cards](/posts/does-slack-accept-virtual-cards/).
+For more background, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Slack accepts virtual cards](/posts/英文/does-slack-accept-virtual-cards/).

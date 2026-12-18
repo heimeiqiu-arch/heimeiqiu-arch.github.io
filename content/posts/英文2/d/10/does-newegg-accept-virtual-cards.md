@@ -51,7 +51,7 @@ Electronics purchases can involve more than the product's displayed price. Taxes
 
 Make sure your card's available balance and transaction limit can cover the full amount requested at checkout. Do not rely only on the product's listed price.
 
-Pending authorizations from earlier purchases may also reduce your available balance temporarily. For a closer explanation, read [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+Pending authorizations from earlier purchases may also reduce your available balance temporarily. For a closer explanation, read [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ### 3. Match Your Billing Information
 
@@ -61,7 +61,7 @@ Do not automatically enter your shipping address as your billing address unless 
 
 If you are unsure which billing address is associated with the card, check your provider's account information. Repeatedly changing address details at random may make troubleshooting more difficult.
 
-Learn more in [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/).
+Learn more in [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Review Shipping and Order Details
 
@@ -119,7 +119,7 @@ A merchant's payment processor and a card issuer may apply different authorizati
 
 If you cannot identify the cause, contact the card provider through its official support channel and ask whether the payment reached its system.
 
-For a broader troubleshooting checklist, see [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a broader troubleshooting checklist, see [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What About Refunds and Cancelled Newegg Orders?
 
@@ -131,7 +131,7 @@ If the original purchase was completed and later refunded, check your order stat
 
 Do not assume that a refund will appear instantly or that creating a replacement virtual card will automatically redirect an existing refund. Ask the card provider how refunds to the original card are handled, especially if the card has expired, been frozen, or been replaced.
 
-Read [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/) for more information.
+Read [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/) for more information.
 
 ## Virtual Card vs. Physical Card for Electronics Purchases
 

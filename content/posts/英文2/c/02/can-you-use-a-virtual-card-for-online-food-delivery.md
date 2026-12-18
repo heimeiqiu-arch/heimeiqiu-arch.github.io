@@ -129,7 +129,7 @@ If the platform requests authentication, follow the official process. If the ver
 
 The delivery platform can explain its payment requirements and order status. Your card issuer may be able to provide more information about a decline or restriction.
 
-For a more general checklist, see [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For a more general checklist, see [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## 6. Be Careful When Switching Payment Methods
 
@@ -166,7 +166,7 @@ If the refund is approved but does not appear in your card account, check the pl
 
 If the virtual card has expired or is no longer accessible, ask the issuer how refunds to that card are handled. Do not assume that a refund will automatically move to a different card.
 
-For more detail, see [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+For more detail, see [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## 8. Can You Save a Virtual Card for Future Orders?
 

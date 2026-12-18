@@ -72,7 +72,7 @@ Some online payment systems use address verification to help assess a card trans
 
 Use the billing details provided by your card issuer. Do not automatically substitute your shipping address unless your provider's instructions allow it.
 
-For more guidance, read [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more guidance, read [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 5. Complete Any Required Verification
 
@@ -124,7 +124,7 @@ A declined payment does not always mean that the card itself is invalid. Several
 
 Start by reading the exact error message and checking your card activity. If the reason is unclear, contact your card issuer rather than repeatedly submitting the same payment.
 
-You can also read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+You can also read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If Your Payment Is Pending?
 
@@ -136,7 +136,7 @@ If the order is confirmed, save the confirmation details and monitor the transac
 
 The time required to finalize or release an authorization varies by payment process and issuer.
 
-For more details, see [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more details, see [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ## How Do Refunds to Virtual Cards Work?
 
@@ -148,7 +148,7 @@ If the virtual card has expired or is no longer visible in your account, contact
 
 Refund processing times depend on the retailer, payment processor, and issuer.
 
-See [how virtual card refunds work for online purchases](/posts/virtual-card-refunds-how-online-refunds-work/) for more information.
+See [how virtual card refunds work for online purchases](/posts/英文/virtual-card-refunds-how-online-refunds-work/) for more information.
 
 ## A Practical Checklist Before You Pay
 

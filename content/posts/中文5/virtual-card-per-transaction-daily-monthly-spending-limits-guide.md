@@ -42,7 +42,7 @@ Stripe Issuing 文档说明其系统能够配置某些商户类别和国家控�
 
 虚拟卡平台展示的“余额”“卡片限额”和“可用额度”可能是不同指标。账户里有资金，不一定代表当前卡片的单笔或周期限制允许这笔交易；反过来，卡片限额较高，也不代表资金账户余额足够支付。
 
-待处理授权也可能暂时占用可用资金或额度。商户取消订单后，授权记录仍可能在银行或卡片页面显示一段时间；在该记录更新前，账户剩余可用空间可能与直觉计算不同。可参阅[海外银行卡待处理授权与额度占用说明](/posts/中文5/card-pending-authorization-hold-overseas-payment-guide/)。若预算是按团队、供应商或项目分配，按用途拆分管理有助于核对额度消耗，见[虚拟卡按供应商与项目分配的管理思路](/posts/中文5/virtual-card-allocation-per-vendor-project-transaction-guide/)。
+待处理授权也可能暂时占用可用资金或额度。商户取消订单后，授权记录仍可能在银行或卡片页面显示一段时间；在该记录更新前，账户剩余可用空间可能与直觉计算不同。可参阅[海外银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)。若预算是按团队、供应商或项目分配，按用途拆分管理有助于核对额度消耗，见[虚拟卡按供应商与项目分配的管理思路](/posts/中文5/virtual-card-allocation-per-vendor-project-transaction-guide/)。
 
 ## 被拒后按顺序排查
 

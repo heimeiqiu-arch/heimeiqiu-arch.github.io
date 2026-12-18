@@ -70,7 +70,7 @@ The amount required at checkout may include taxes, delivery charges, and other d
 
 Pending authorizations from previous transactions can temporarily reduce available funds. A purchase may therefore fail even when the balance appears close to the order total.
 
-For more detail, read [Virtual Card Authorization Holds and Available Balance](/posts/virtual-card-authorization-holds-available-balance/).
+For more detail, read [Virtual Card Authorization Holds and Available Balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 ### 4. Enter Accurate Billing Information
 
@@ -78,7 +78,7 @@ Enter the billing details associated with your card as instructed by the provide
 
 If you do not know which billing address is associated with the card, check your provider's account information.
 
-See [Virtual Card Billing Address for Online Payments](/posts/virtual-card-billing-address-online-payments/) for a more detailed explanation.
+See [Virtual Card Billing Address for Online Payments](/posts/英文/virtual-card-billing-address-online-payments/) for a more detailed explanation.
 
 ## What About Using a Virtual Card at a Costco Warehouse?
 
@@ -145,7 +145,7 @@ A transaction can sometimes fail because of a temporary issue with the checkout,
 
 Review the order status and card transaction history. If the result is unclear, contact Costco or the card issuer through an official support channel before trying again.
 
-For more troubleshooting advice, read [Why Virtual Card Payments Get Declined at Checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting advice, read [Why Virtual Card Payments Get Declined at Checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What Happens if a Costco Order Is Cancelled or Refunded?
 
@@ -157,7 +157,7 @@ If a completed purchase is refunded, monitor the order status and the transactio
 
 If the virtual card has expired, been frozen, or been replaced, do not assume that an existing refund will automatically move to a different card. Ask the issuer how refunds linked to the original card are handled.
 
-Learn more in [Virtual Card Refunds: How Online Refunds Work](/posts/virtual-card-refunds-how-online-refunds-work/).
+Learn more in [Virtual Card Refunds: How Online Refunds Work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Frequently Asked Questions
 

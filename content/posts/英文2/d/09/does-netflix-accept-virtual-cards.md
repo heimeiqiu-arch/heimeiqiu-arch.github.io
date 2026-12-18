@@ -215,4 +215,4 @@ A virtual card can be convenient for managing online payments, but its suitabili
 
 Before subscribing, confirm recurring-payment support, card status, available funds, and billing details. If a payment fails, identify the reason before retrying. This is safer and more effective than assuming every virtual card will work the same way.
 
-For more background, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Spotify accepts virtual cards](/posts/does-spotify-accept-virtual-cards/).
+For more background, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Spotify accepts virtual cards](/posts/英文/does-spotify-accept-virtual-cards/).

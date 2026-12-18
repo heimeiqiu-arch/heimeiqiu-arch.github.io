@@ -230,4 +230,4 @@ A virtual card may be usable for Uber or Uber Eats when the payment method is av
 
 If a payment fails, check the error message, balance, card status, and pending authorizations before trying again. For unresolved charges or refunds, use the official support channels and keep the transaction details available.
 
-For more guidance, read [what a virtual card is](/posts/what-is-a-virtual-card/) and [whether Amazon accepts virtual cards](/posts/does-amazon-accept-virtual-cards/).
+For more guidance, read [what a virtual card is](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Amazon accepts virtual cards](/posts/英文/does-amazon-accept-virtual-cards/).

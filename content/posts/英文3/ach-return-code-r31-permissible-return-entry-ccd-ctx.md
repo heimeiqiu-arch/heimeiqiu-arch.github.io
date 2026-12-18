@@ -52,7 +52,7 @@ Nacha's mapping does not state a universal number of days for every R31 case. Do
 R31 and R29 can both involve CCD or CTX entries, but they describe different things:
 
 - **R31 — Permissible Return Entry:** The RDFI is returning a CCD or CTX entry that the ODFI agrees to accept.
-- **R29 — Corporate Customer Advises Not Authorized:** The RDFI has been notified that a specific corporate entry was not authorized. See [ACH Return Code R29: Corporate Customer Advises Not Authorized](/posts/英文3/ach-return-code-r29-corporate-customer-not-authorized/).
+- **R29 — Corporate Customer Advises Not Authorized:** The RDFI has been notified that a specific corporate entry was not authorized. See [ACH Return Code R29: Corporate Customer Advises Not Authorized](/posts/英文/ach-return-code-r29-corporate-customer-not-authorized/).
 - **R30 — RDFI Not Participant in Check Truncation Program:** This code concerns participation in a check-truncation program, a separate issue from ODFI agreement to accept a return. See [ACH Return Code R30: RDFI Not in Check Truncation Program](/posts/英文3/ach-return-code-r30-rdfi-not-in-check-truncation-program/).
 
 Do not substitute one code for another because the same bank account or business relationship is involved. The return code, SEC code, original entry, and the ODFI's explanation should align.
@@ -61,7 +61,7 @@ Do not substitute one code for another because the same bank account or business
 
 ### 1. Match it to the original corporate entry
 
-Use the original trace number, amount, effective entry date, company ID, batch details, and SEC code to locate the entry. Compare the return to the original file rather than relying only on a status label in a dashboard. For help locating a transaction by trace number, see [What Is an ACH Trace Number? How to Find and Use It](/posts/英文3/what-is-an-ach-trace-number-how-to-find-it/).
+Use the original trace number, amount, effective entry date, company ID, batch details, and SEC code to locate the entry. Compare the return to the original file rather than relying only on a status label in a dashboard. For help locating a transaction by trace number, see [What Is an ACH Trace Number? How to Find and Use It](/posts/英文/what-is-an-ach-trace-number-how-to-find-it/).
 
 ### 2. Verify the SEC code
 

@@ -123,7 +123,7 @@ A payment may require an extra verification step. If the authentication page fai
 
 Technical issues can affect checkout or payment processing. If the card appears to have been charged but eBay has not confirmed the order, check your order history and transaction status before taking further action.
 
-For more troubleshooting ideas, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting ideas, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What If Your Card Shows a Charge but eBay Shows No Order?
 
@@ -135,7 +135,7 @@ If no order appears, record the transaction amount, date, status, and any checko
 
 Avoid making repeated attempts while the first transaction is unresolved. This helps reduce the risk of duplicate orders or confusing payment records.
 
-If you do see duplicate pending transactions, read [how to avoid duplicate card charges after a checkout timeout](/posts/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
+If you do see duplicate pending transactions, read [how to avoid duplicate card charges after a checkout timeout](/posts/英文/how-to-avoid-duplicate-card-charges-after-checkout-timeout/).
 
 ## Can You Get an eBay Refund to a Virtual Card?
 
@@ -143,7 +143,7 @@ Refund handling depends on the original payment method, eBay's process, and the 
 
 If a purchase is refunded, monitor the order's refund status and the relevant card account. If the virtual card has expired, been frozen, or been replaced, ask the provider how refunds to that card are handled rather than assuming the funds are lost.
 
-Keep your original transaction details and refund confirmation until the issue is resolved. For additional information, see [how virtual card refunds work](/posts/virtual-card-refunds-how-online-refunds-work/).
+Keep your original transaction details and refund confirmation until the issue is resolved. For additional information, see [how virtual card refunds work](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## Is It Safe to Use a Virtual Card on eBay?
 

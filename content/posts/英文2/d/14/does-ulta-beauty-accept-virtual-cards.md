@@ -72,7 +72,7 @@ Some online payments involve address verification. If the billing address or pos
 
 Use the billing details supplied by your card provider. Your shipping address may be different, so do not assume that the two addresses must always match.
 
-For more guidance, read [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more guidance, read [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Make Sure the Balance Covers the Full Order
 
@@ -112,7 +112,7 @@ A declined transaction can have several possible causes.
 
 Start by reviewing the error message and checking your card transaction history. If the reason is not clear, contact the issuer instead of repeatedly trying the same payment.
 
-For more troubleshooting steps, read [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/).
+For more troubleshooting steps, read [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/).
 
 ## What Should You Do if Your Payment Fails?
 
@@ -144,7 +144,7 @@ Check your order history and card activity before attempting payment again. If t
 
 If the status remains unresolved, contact Ulta Beauty or your card issuer. The time required to complete or release an authorization varies according to the payment process.
 
-See [how virtual card authorization holds affect your available balance](/posts/virtual-card-authorization-holds-available-balance/) for more information.
+See [how virtual card authorization holds affect your available balance](/posts/英文/virtual-card-authorization-holds-available-balance/) for more information.
 
 ## How Do Refunds to Virtual Cards Work?
 
@@ -156,7 +156,7 @@ If your virtual card has expired or is no longer displayed in your account, cont
 
 Refund processing times depend on the retailer, payment processor, and issuer.
 
-For additional guidance, read [how virtual card refunds work for online purchases](/posts/virtual-card-refunds-how-online-refunds-work/).
+For additional guidance, read [how virtual card refunds work for online purchases](/posts/英文/virtual-card-refunds-how-online-refunds-work/).
 
 ## A Quick Checklist Before Checkout
 

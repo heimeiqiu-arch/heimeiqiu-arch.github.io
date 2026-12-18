@@ -114,7 +114,7 @@ A pending authorisation and a completed charge are not the same thing. If the tr
 
 **Step 7: Contact the correct party.** Ask the issuer about authorisation declines. Contact Apple Support if the issuer confirms that the payment was authorised but the order remains unresolved.
 
-For more background, see our guides to [why virtual card payments get declined at checkout](/posts/why-virtual-card-payments-get-declined-at-checkout/) and [how to keep virtual card payments secure online](/posts/how-to-keep-virtual-card-payments-secure-online/).
+For more background, see our guides to [why virtual card payments get declined at checkout](/posts/英文/why-virtual-card-payments-get-declined-at-checkout/) and [how to keep virtual card payments secure online](/posts/英文/how-to-keep-virtual-card-payments-secure-online/).
 
 ## Virtual Cards vs Physical Cards for Apple Purchases
 

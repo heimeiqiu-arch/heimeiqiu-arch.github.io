@@ -1,6 +1,7 @@
 ---
 title: バーチャルカードでパスワード管理サービスを支払える？セキュリティツールの料金と注意点
-slug: virtual-card-password-manager-payment-guide
+slug: virtual-card-password-manager-security-payment-guide
+description: "パスワード管理サービスの個人・チーム向けプランをバーチャルカードで支払う際の自動更新対応、請求先情報、継続課金管理のポイントを紹介。"
 date: 2026-10-08
 draft: false
 categories:

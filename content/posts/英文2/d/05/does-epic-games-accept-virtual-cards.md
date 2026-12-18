@@ -193,4 +193,4 @@ A virtual card may work on Epic Games Store when the relevant checkout supports 
 
 If a transaction fails, investigate the error before retrying. Confirming the order and payment status can help you avoid unnecessary duplicate attempts.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Sony accepts virtual cards](/posts/does-sony-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Sony accepts virtual cards](/posts/英文/does-sony-accept-virtual-cards/).

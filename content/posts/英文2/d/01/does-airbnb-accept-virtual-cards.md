@@ -74,7 +74,7 @@ Check the following before submitting:
 
 An incorrect billing address can cause a transaction to fail even if the card number and available balance are correct.
 
-For more detail, see our guide to [virtual card billing addresses for online payments](/posts/virtual-card-billing-address-online-payments/).
+For more detail, see our guide to [virtual card billing addresses for online payments](/posts/英文/virtual-card-billing-address-online-payments/).
 
 ### 4. Understand the Booking's Payment Schedule
 
@@ -156,7 +156,7 @@ A payment may require an authentication step or issuer approval. Closing the che
 
 A payment authorization and a completed reservation are not necessarily the same thing. A pending transaction may appear while the payment is being processed or checked.
 
-**What to do:** Check Airbnb's reservation status and your card transaction details. For background, read our guide to [virtual card authorization holds and available balance](/posts/virtual-card-authorization-holds-available-balance/).
+**What to do:** Check Airbnb's reservation status and your card transaction details. For background, read our guide to [virtual card authorization holds and available balance](/posts/英文/virtual-card-authorization-holds-available-balance/).
 
 If the transaction remains unclear, contact Airbnb through its official Help Centre and ask your card provider about the authorization. Do not make repeated attempts without checking the status first.
 

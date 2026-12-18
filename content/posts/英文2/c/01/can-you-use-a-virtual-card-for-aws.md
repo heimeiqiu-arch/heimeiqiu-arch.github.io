@@ -35,7 +35,7 @@ Payment options can differ across countries and billing entities. Check the coun
 
 ### 2. Match the billing information
 
-Enter the cardholder name and billing address as required by the issuer. Incomplete or inconsistent details can cause verification failures. See [why online card payments ask for a billing address](/posts/why-online-card-payments-ask-for-billing-address/).
+Enter the cardholder name and billing address as required by the issuer. Incomplete or inconsistent details can cause verification failures. See [why online card payments ask for a billing address](/posts/英文/why-online-card-payments-ask-for-billing-address/).
 
 ### 3. Check available balance and limits
 

@@ -217,4 +217,4 @@ A virtual card may be a practical payment option for Slack if it is compatible w
 
 Before upgrading, confirm recurring-payment support, available funds, card status, billing permissions, and the provider responsible for charges. If a payment fails, investigate the cause before retrying to reduce unnecessary duplicate attempts.
 
-For related guidance, read [what a virtual card is and how it works](/posts/what-is-a-virtual-card/) and [whether Zoom accepts virtual cards](/posts/does-zoom-accept-virtual-cards/).
+For related guidance, read [what a virtual card is and how it works](/posts/英文/virtual-card-vs-bank-card-for-online-payments/) and [whether Zoom accepts virtual cards](/posts/英文/does-zoom-accept-virtual-cards/).

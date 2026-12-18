@@ -1,17 +1,17 @@
 ---
-title: 跨境电商旺季营销计划怎么做？备货、广告与现金流协同指南
-slug: cross-border-ecommerce-peak-season-planning-guide
+title: "跨境电商如何处理海外客户投诉？建立高效售后服务流程"
+slug: cross-border-ecommerce-customer-complaints-after-sales-guide
+description: "梳理跨境电商常见的五类海外客户投诉场景，提供从核对订单物流、沟通模板到退款争议预防的标准化售后服务流程。"
 date: 2026-10-09
 draft: false
 categories:
   - 跨境电商运营
 tags:
   - 跨境电商
-  - 旺季营销
-  - 营销计划
-  - 库存管理
-  - 广告预算
-  - 现金流管理
+  - 客户投诉
+  - 售后服务
+  - 退换货管理
+  - 退款处理
   - 海外支付
   - 跨境电商运营
 ---
