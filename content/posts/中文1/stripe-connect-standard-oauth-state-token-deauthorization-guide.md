@@ -7,8 +7,6 @@ tags: ["Stripe Connect", "OAuth", "Standard Account", "Webhook", "授权管理"]
 keywords: ["Stripe Connect OAuth", "Stripe Standard OAuth", "Stripe OAuth state 参数", "account.application.deauthorized", "Stripe OAuth token deauthorize"]
 ---
 
-# Stripe Connect Standard OAuth 集成：state 校验、Token 保存与账户解绑
-
 Stripe Connect Standard OAuth 让商户在 Stripe 页面登录并授权平台连接其 Standard account。商户确认后，Stripe 将用户带回平台预先登记的 redirect URI，平台再将授权码换成账户凭证并保存关联。完整实现不只是生成一个 Stripe 登录按钮，还需要保护 OAuth 回调、防止跨站请求伪造、加密保存 token，并在商户撤销授权时停止访问。
 
 Stripe 官方 OAuth reference 提供 authorize、token 和 deauthorize 等接口说明，并强调 Standard account 上由平台创建的部分数据会显示在商户自己的 Stripe 账户中；商户再连接其他平台时，这些数据也可能被其他平台访问。因此，在收集权限和同步数据前，要向商户说明哪些数据会写入其 Stripe account。[Stripe Connect OAuth Reference](https://docs.stripe.com/connect/oauth-reference)。

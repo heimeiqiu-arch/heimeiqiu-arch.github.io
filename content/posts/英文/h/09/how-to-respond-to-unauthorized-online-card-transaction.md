@@ -14,8 +14,6 @@ tags:
   - Fraud Prevention
 ---
 
-# How to Respond to an Unauthorized Online Card Transaction
-
 Discovering a card transaction you do not recognize can be stressful. The first step is to establish whether the charge is genuinely unauthorized, then act quickly if you believe someone else used your card.
 
 ## Check the transaction details

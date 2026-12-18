@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["card payment amount", "final transaction amount", "pending card payment", "currency conversion"]
 ---
 
-# Why Is My Final Card Charge Different From the Checkout Total?
-
 You check out online, confirm the total, and expect your card to be charged that exact amount. Later, however, the transaction appears with a different value.
 
 This can happen for several reasons. The amount shown when you place an order may be an estimate, an authorisation amount, or a total that changes when the merchant completes the transaction.

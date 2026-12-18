@@ -9,8 +9,6 @@ tags: ["Todoist", "Virtual Cards", "Productivity Apps", "SaaS Subscriptions"]
 description: "Learn how to check whether a virtual card can pay for Todoist, identify the right billing provider, troubleshoot declined payments, and manage renewals."
 ---
 
-# Does Todoist Accept Virtual Cards?
-
 A virtual card may work for a Todoist subscription, but acceptance depends on the payment method offered for your purchase and the rules applied by your card issuer and payment processor. The important first step is to identify where your subscription is billed: directly through Todoist or through an app store or another provider.
 
 A virtual card is a digital version of a payment-card credential. Depending on the issuer, it may be suitable for online purchases and recurring subscriptions, but some cards have restrictions on renewal payments, international transactions, merchant categories, or spending limits. For an introduction, see [what a virtual card is](/posts/英文/virtual-card-vs-bank-card-for-online-payments/).

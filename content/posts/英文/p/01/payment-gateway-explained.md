@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["payment gateway", "online payments", "payment processing", "card payments"]
 ---
 
-# What Is a Payment Gateway? How Online Card Payments Work
-
 When you pay for a subscription, book a hotel, or purchase something from an online store, you may see a secure checkout page asking for your card details. Behind that simple form, several systems work together to send payment information, request authorisation, and return a result.
 
 One important part of this process is the **payment gateway**. Understanding what it does can help consumers and online businesses make better decisions about payment security and checkout options.

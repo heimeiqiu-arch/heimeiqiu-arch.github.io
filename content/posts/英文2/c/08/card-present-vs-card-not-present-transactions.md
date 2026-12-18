@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["card-present", "card-not-present", "online payments", "payment security"]
 ---
 
-# Card-Present vs Card-Not-Present Transactions: Key Differences
-
 A card payment at a supermarket checkout is different from paying for a streaming subscription online, even when both transactions use the same Visa or Mastercard.
 
 Payment professionals commonly describe these as **card-present (CP)** and **card-not-present (CNP)** transactions. The distinction affects how payment information is collected, how the transaction is authenticated, and how merchants manage fraud risk.

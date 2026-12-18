@@ -14,8 +14,6 @@ tags:
 description: "Learn how to check whether a virtual card can pay for ClickUp, prepare for recurring billing, and troubleshoot failed subscription payments."
 ---
 
-# Does ClickUp Accept Virtual Cards? A Complete Payment Guide
-
 ClickUp brings tasks, documents, project planning, and team collaboration into one workspace. If you pay for a paid plan, you may want to use a virtual card to manage software expenses, separate business purchases, or control subscription spending.
 
 Whether a virtual card works for ClickUp depends on the payment methods offered to your account and the rules applied by your card issuer. Some virtual cards support recurring online payments, while others are designed for one-time purchases or have merchant and spending restrictions.

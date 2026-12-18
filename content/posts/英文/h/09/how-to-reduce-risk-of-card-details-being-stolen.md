@@ -14,8 +14,6 @@ tags:
   - Payment Protection
 ---
 
-# How to Reduce the Risk of Card Details Being Stolen
-
 Card details can be exposed through compromised merchant websites, phishing messages, infected devices, or careless handling of payment information. No single measure prevents every form of card fraud. A better approach is to reduce exposure at several points in the payment process.
 
 ## Use verified websites

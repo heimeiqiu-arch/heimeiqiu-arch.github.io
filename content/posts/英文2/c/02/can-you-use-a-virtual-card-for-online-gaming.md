@@ -18,7 +18,6 @@ tags:
   - virtual debit card
   - online transactions
 ---
-# Can You Use a Virtual Card for Online Gaming? What You Need to Know
 
 Online gaming involves more than buying a game. Players may need to purchase downloadable content, in-game items, game subscriptions, battle passes, virtual currency, or recurring memberships. Because many of these purchases happen online, a virtual card can sometimes be a convenient payment option.
 

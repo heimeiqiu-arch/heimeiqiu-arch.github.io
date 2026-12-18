@@ -14,8 +14,6 @@ tags:
   - Fraud Prevention
 ---
 
-# What Is Payment Account Takeover and How Can You Prevent It?
-
 Payment account takeover occurs when an unauthorized person gains control of another person's payment-related account. The attacker may use the account to make purchases, change personal details, access saved payment methods, or carry out other unauthorized actions.
 
 Unlike a single stolen-card transaction, account takeover can give criminals continuing access. Early detection and a coordinated response are therefore important.

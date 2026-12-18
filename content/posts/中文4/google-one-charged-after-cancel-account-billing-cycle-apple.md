@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Google One", "Google账户", "云存储", "订阅续费", "退款"]
 ---
 
-# Google One取消后仍扣费怎么办？先核对账号和账单周期
-
 Google One会员已经取消，银行卡仍出现Google相关扣款时，先确认这笔费用对应哪个Google账号、存储计划和付款平台。Google One官方说明，取消后存储和会员权益通常会持续到当前计费周期结束；在周期结束前继续看到额外存储容量或会员功能，不一定表示下一期仍会续费。
 
 如果你是在iPhone或iPad通过Apple App Store订阅，取消和退款需要由Apple处理；通过Google Play或Google One直接购买，则查看Google账户的订阅和付款记录。还要注意同一人可能登录多个Google账号，扣款可能属于另一个账号的Drive存储计划。把账户计划、收据和银行状态对应起来，再决定联系谁。

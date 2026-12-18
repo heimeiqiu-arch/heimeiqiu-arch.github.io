@@ -8,8 +8,6 @@ tags: ["Patreon", "创作者收款", "提现排障"]
 categories: ["支付指南"]
 ---
 
-# Patreon 创作者提现不到账怎么办？先看 Payouts Dashboard
-
 Patreon 创作者收入没有进入银行或 PayPal 时，先查看 Payouts Dashboard 中这笔提现的状态，而不是只看银行余额。Patreon 官方把提现状态区分为 Complete（已经到达收款钱包）、Sent（平台已发送，到账时间可能不同）、Pending（仍在处理中）、Returned（提现未成功，资金会回到 Patreon 余额）和 Incomplete（处理有问题，可能需要创作者采取行动）。
 
 Patreon 官方帮助中心指出，提现通常需要 1 至 5 个工作日处理到所选收款方式。收款渠道、周末和节假日会影响显示时间。更新收款方式也会触发账户余额的自动 5 天锁定，因此刚换了银行账户或 PayPal 后无法立即提现，不一定是资金丢失。

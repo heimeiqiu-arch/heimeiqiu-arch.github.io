@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# How to Manage Payment Records Across Multiple Freelance Clients
-
 Managing one freelance client is relatively straightforward. A freelancer sends an invoice, receives payment, and records the transaction.
 
 The process becomes more complicated when several clients are involved.

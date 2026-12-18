@@ -8,7 +8,7 @@ tags: ["Stripe Billing", "订阅收款", "支付失败恢复"]
 categories: ["支付指南"]
 ---
 
-# Stripe 订阅扣款失败怎么办？先看交易是否可重试
+## Stripe 订阅扣款失败怎么办？先看交易是否可重试
 
 Stripe Billing 的订阅续费付款失败后，商户需要区分可重试的发卡行拒绝、不可重试的 hard decline（硬拒绝）、没有保存付款方式，以及付款方式不支持自动重试等情形。打开 Stripe Dashboard 查看失败发票、PaymentIntent 和订阅状态，再判断是否开启重试或请求客户更新付款资料。不要对所有失败交易无限重复扣款。
 

@@ -14,8 +14,6 @@ tags:
   - Payment Declines
 ---
 
-# Can You Use a Virtual Card on DoorDash? Payment Guide
-
 A virtual card may work on DoorDash if the payment options available for your account support the card and the issuer approves the transaction. However, not every virtual Visa, Mastercard, prepaid card, or region is guaranteed to be supported.
 
 If you want to pay for a restaurant order or grocery delivery with a virtual card, check the payment methods shown in your DoorDash account and make sure your card supports online transactions.

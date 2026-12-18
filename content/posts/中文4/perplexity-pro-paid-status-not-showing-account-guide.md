@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Perplexity Pro", "订阅状态", "付款核对", "Apple App Store", "Google Play"]
 ---
 
-# Perplexity Pro 已扣款却仍显示免费版怎么办？
-
 如果信用卡或应用商店显示Perplexity Pro订阅扣款成功，但账户仍显示Free，先不要再次购买。先核实付款属于哪个Perplexity账号、订阅是通过网页还是Apple App Store或Google Play购买、付款记录是已完成还是仅待处理。订阅状态没有同步可能与登录邮箱不一致、付款尚未结算、应用缓存或购买渠道有关。
 
 Perplexity官方帮助中心建议，在Pro状态没有显示时检查付款问题、账单资料和登录邮箱，并在必要时清理缓存、重置应用或联系支持。官方订阅说明也提醒，网页订阅应从Perplexity网站管理，应用商店订阅应从对应商店管理；不要在不同渠道重复更新或再次购买，避免生成另一份订阅。

@@ -14,8 +14,6 @@ tags:
 description: "Find out how to check virtual-card payment eligibility for Basecamp, prepare for subscription billing, and troubleshoot declined or pending charges."
 ---
 
-# Does Basecamp Accept Virtual Cards? A Practical Billing Guide
-
 Basecamp is a project-management and team communication tool used to organize projects, discussions, schedules, and shared work. If your team pays for a Basecamp plan, you may be considering a virtual card to separate software spending, simplify online payments, or manage recurring expenses.
 
 A virtual card may be suitable for some subscription payments, but acceptance depends on the payment options available to your account and the rules of the card issuer. Some cards support recurring online purchases, while others are restricted to one-time transactions, specific currencies, or certain merchant categories.

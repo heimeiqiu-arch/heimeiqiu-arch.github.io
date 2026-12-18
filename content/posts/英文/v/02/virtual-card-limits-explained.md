@@ -14,7 +14,6 @@ tags:
   - card spending limits
   - digital payments
 ---
-# Virtual Card Limits Explained: What You Need to Know Before Paying
 
 A virtual card may look like an ordinary payment card, but it can have specific transaction restrictions.
 
@@ -57,7 +56,7 @@ Payment providers may apply limits based on transaction risk, card type, account
 
 Businesses and individuals can use limits to keep particular payment activities within a defined budget.
 
-# Common Types of Virtual Card Limits
+## Common Types of Virtual Card Limits
 
 Not all limits work in the same way.
 
@@ -93,7 +92,7 @@ If multiple cards are connected to the same account, their transactions may cont
 
 This is especially relevant when managing multiple cards for business or organizational expenses.
 
-# Available Balance vs Spending Limit
+## Available Balance vs Spending Limit
 
 These two concepts are easy to confuse.
 
@@ -113,7 +112,7 @@ The payment may be declined even though you have enough money to cover the purch
 
 The problem is the transaction limit, not the available balance.
 
-# Why Was My Payment Declined When I Had Enough Balance?
+## Why Was My Payment Declined When I Had Enough Balance?
 
 Several explanations are possible.
 
@@ -139,7 +138,7 @@ Some merchants place authorization holds before completing a transaction.
 
 This can temporarily reduce the amount available for subsequent payments.
 
-# Do Subscription Payments Count Toward Limits?
+## Do Subscription Payments Count Toward Limits?
 
 Usually, transactions associated with subscriptions can count toward applicable spending limits.
 
@@ -158,7 +157,7 @@ Your recurring monthly expenses would total $140.
 
 If the card's monthly limit is lower than the combined amount, one or more payments could fail.
 
-# Virtual Card Limits and International Payments
+## Virtual Card Limits and International Payments
 
 International transactions can introduce additional considerations.
 
@@ -174,7 +173,7 @@ The final amount charged to the card may therefore differ from the amount initia
 
 For larger international purchases, it is sensible to leave some additional available balance rather than using the entire balance for the advertised price.
 
-# How Limits Affect Business Payments
+## How Limits Affect Business Payments
 
 Businesses often have more complicated payment requirements than individual users.
 
@@ -193,7 +192,7 @@ For example, a business may want a card dedicated to advertising expenses with a
 
 This can help separate expenses and reduce the risk of uncontrolled spending.
 
-# How to Check Your Virtual Card Limits
+## How to Check Your Virtual Card Limits
 
 The exact process depends on the card provider.
 
@@ -209,7 +208,7 @@ Look for sections such as:
 
 If the limit is not clearly displayed, the provider's support documentation or customer service may be able to clarify the applicable restrictions.
 
-# Can Virtual Card Limits Be Increased?
+## Can Virtual Card Limits Be Increased?
 
 Sometimes, but this depends entirely on the provider and card type.
 
@@ -221,7 +220,7 @@ A higher spending limit may also require additional account verification or elig
 
 Therefore, do not assume that every virtual card allows its spending limit to be modified.
 
-# How to Avoid Problems With Card Limits
+## How to Avoid Problems With Card Limits
 
 A few simple habits can reduce payment failures.
 
@@ -245,7 +244,7 @@ Regularly checking previous payments can help you understand how much of your li
 
 For businesses or people with many subscriptions, separating different categories of spending may make limits easier to manage.
 
-# Example: How a Limit Can Affect a Payment
+## Example: How a Limit Can Affect a Payment
 
 Imagine a virtual card has:
 
@@ -263,7 +262,7 @@ Even though the card has $600 available in remaining balance, the daily limit co
 
 This example shows why balance and limits should always be considered separately.
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
 ### Why was my virtual card declined even though I have enough money?
 
@@ -289,7 +288,7 @@ Some providers allow certain limits to be adjusted, while others use fixed limit
 
 The card may have a per-transaction limit even though the total available balance is sufficient.
 
-# Final Thoughts
+## Final Thoughts
 
 Virtual card limits are an important part of understanding how digital payment cards work.
 

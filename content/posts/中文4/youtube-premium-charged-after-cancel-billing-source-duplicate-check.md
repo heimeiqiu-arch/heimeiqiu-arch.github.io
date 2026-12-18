@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["YouTube Premium", "Google Play", "Apple订阅", "会员续费", "退款"]
 ---
 
-# YouTube Premium取消后仍扣费怎么办？先查清账单由谁收取
-
 YouTube Premium已经取消，银行卡或Google付款记录仍出现YouTube相关费用，先确认订阅究竟由YouTube、Google Play还是Apple管理，以及这笔扣款对应哪个账号和计费周期。YouTube官方帮助说明，取消会员后不会再收取下一期费用，但付费权益会持续到当前账单周期结束。如果你在取消后仍看到一笔费用，也可能是另一项Google服务、重复会员或通过Apple续订的计划。
 
 不要只在YouTube App里退出登录或卸载应用，也不要直接删除付款卡。先在会员详情页查看账单方和状态，再到对应收费平台的订阅管理页核实取消是否完成。退款申请同样要按实际收费方的流程提交。

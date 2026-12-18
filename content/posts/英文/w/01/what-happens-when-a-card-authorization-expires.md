@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Happens When a Card Authorization Expires?
-
 A card payment can be approved even though the merchant has not yet collected the money.
 
 This happens when a merchant obtains an authorization and captures the payment later. The authorization remains valid for a limited period.

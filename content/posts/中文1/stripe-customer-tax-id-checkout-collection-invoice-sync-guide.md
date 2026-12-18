@@ -7,8 +7,6 @@ tags: [ "Stripe Tax", "Tax ID", "发票"]
 keywords: ["Stripe Customer Tax ID", "Stripe Checkout 收集税号", "Stripe 税号验证", "Invoice customer_tax_ids", "Stripe Tax ID API"]
 ---
 
-# Stripe Customer Tax ID 管理：Checkout 收集、验证与发票同步
-
 面向企业客户销售时，结账流程可能需要收集增值税号、企业税号或其他地区的税务识别信息。税号既关系到客户发票显示，也可能参与某些 Stripe Tax 场景中的税务处理。实现时，不能只在网页上加一个文本框并把值塞进备注；需要确定税号类型、归属的 Stripe Customer、验证状态、发票使用时点和数据变更流程。
 
 Stripe 支持通过 Checkout、API 或 Dashboard 收集与维护客户税号。Checkout 可在托管结账流程中收集部分支持的税号类型；API 能将支持的 tax ID 类型和值关联到 Customer；Dashboard 也可供授权人员手动维护。并非 Stripe 支持展示或存储的每一种税号都能通过 Checkout 收集，因此需要对照当前国家和类型支持表。税号有效性、减免资格和商家的法定义务也不能只凭格式校验推断。[Stripe 税号收集文档](https://docs.stripe.com/tax/invoicing/tax-ids)；[创建 Tax ID API](https://docs.stripe.com/api/tax_ids/create)。

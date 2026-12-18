@@ -14,8 +14,6 @@ tags:
 description: "Understand merchant category codes, how payment networks classify businesses, and why MCC restrictions can affect virtual card transactions."
 ---
 
-# What Is a Merchant Category Code (MCC)? How It Affects Card Payments
-
 A card payment can fail even when the card is active and has sufficient available funds. One possible reason is a restriction related to the merchant's category.
 
 Payment systems use merchant category codes, commonly known as MCCs, to classify businesses according to the type of goods or services they provide. These codes can influence how certain card programs handle transactions.

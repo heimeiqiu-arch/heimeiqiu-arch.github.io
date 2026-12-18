@@ -14,8 +14,6 @@ tags:
   - Payment Declines
 ---
 
-# Does Walmart Accept Virtual Cards? Online Payment Guide
-
 A virtual card may work for an online Walmart purchase if Walmart's checkout accepts the card type and the card issuer approves the transaction. However, acceptance can depend on the card product, purchase type, account details, and payment options available at checkout.
 
 If you want to use a virtual Visa or Mastercard to buy groceries, household items, electronics, or other products online, check the payment options for your specific order before relying on the card.

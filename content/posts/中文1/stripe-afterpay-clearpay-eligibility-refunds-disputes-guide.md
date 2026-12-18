@@ -7,8 +7,6 @@ tags: [ "Afterpay", "Clearpay", "分期付款"]
 keywords: ["Stripe Afterpay 接入", "Clearpay Stripe", "Afterpay 退款", "Afterpay 争议处理", "Stripe 分期付款"]
 ---
 
-# Stripe Afterpay 与 Clearpay 接入指南：地区资格、退款和争议对账
-
 Afterpay 是一种先买后付支付方式，在英国以 Clearpay 的名称面向消费者。顾客在结账时跳转至 Afterpay 登录或创建账户、选择分期方案并授权，之后由 Afterpay 按其计划向顾客收款。商户侧通过 Stripe 处理支付接入和交易状态，支付完成后仍需处理订单履约、退款和争议。
 
 接入前最容易忽略的是可用地区和产品支持边界。Afterpay 并不适用于所有商户、所有国家或所有 Stripe 产品。即便结账组件可以展示分期选项，具体交易仍可能受顾客国家、币种、金额、商户类别和 Afterpay 授权结果影响。本文围绕资格确认、结账配置、履约确认、退款和争议处理整理一套运营流程。

@@ -13,8 +13,6 @@ tags:
   - card payments
 ---
 
-# What Is a Card Preauthorisation Hold? Why Your Available Balance Changes
-
 Have you ever checked your banking app after booking a hotel, renting a car or paying for a service and noticed that your available balance had decreased, even though the merchant had not completed the final charge?
 
 This may be a card preauthorisation hold. It can look like a payment has gone through, but the transaction may only be reserving funds while the merchant confirms the final amount.

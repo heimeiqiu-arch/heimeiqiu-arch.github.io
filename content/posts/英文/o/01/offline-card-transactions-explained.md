@@ -13,8 +13,6 @@ tags:
   - card payments
 ---
 
-# What Is an Offline Card Transaction? How It Differs from Online Authorisation
-
 Most people expect a card payment to be checked electronically as soon as they tap, insert or swipe a card. Some payment environments, however, support offline processing, where a transaction is accepted or recorded without obtaining immediate online authorisation from the card issuer.
 
 The term can mean different things depending on the payment technology and transaction type. An offline card transaction is not necessarily the same as an online purchase made through a website, and it does not automatically mean the payment is complete.

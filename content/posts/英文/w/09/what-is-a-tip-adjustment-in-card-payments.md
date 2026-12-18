@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is a Tip Adjustment in Card Payments?
-
 A customer pays at a restaurant and adds a tip after the initial card authorization.
 
 The final amount processed may therefore be higher than the amount initially approved.

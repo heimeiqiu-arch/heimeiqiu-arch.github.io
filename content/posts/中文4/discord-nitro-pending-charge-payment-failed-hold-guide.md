@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Discord", "Nitro", "待处理付款", "预授权", "订阅续费"]
 ---
 
-# Discord Nitro 付款显示 Pending 怎么办？先区分失败记录与临时预授权
-
 购买或续订Discord Nitro时，Discord的Billing页面可能显示Pending，银行卡App也可能出现一笔待处理金额。Pending看起来像已经扣款，但它不一定表示付款成功或Nitro订阅已经开通。Discord官方说明，Pending Charge通常代表付款未成功完成，需要银行或发卡机构进一步验证；未解决的待处理付款会在Discord系统中自动取消，之后账单状态会变为Failed。银行端显示的待处理记录通常还要等发卡机构更新。
 
 因此，发现Pending后不要马上连续购买Nitro，也不要只看银行可用余额就认定已经正式扣款。先分别核对Discord账户里的购买状态、订阅状态和银行交易状态。本文讲的是Discord桌面或网页账单中通过银行卡等付款方式购买Nitro时的常见处理路径；如果你是在Apple App Store或Google Play订阅，应同时检查相应应用商店的订阅和付款记录。

@@ -14,8 +14,6 @@ tags:
   - Business Finance
 ---
 
-# How to Secure Business Payment Accounts
-
 Business payment accounts may control card transactions, merchant services, refunds, invoices, settlement details, and financial records. If an unauthorized person gains access, the consequences can extend beyond one fraudulent payment. A compromised account may expose transaction information, enable unauthorized changes, or disrupt normal operations.
 
 ## Give every employee an individual account

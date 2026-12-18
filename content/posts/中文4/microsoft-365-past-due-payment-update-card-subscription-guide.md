@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Microsoft 365", "订阅账单", "付款逾期", "Office", "付款方式"]
 ---
 
-# Microsoft 365订阅付款逾期怎么办？先在正确账户补缴
-
 Microsoft 365订阅续费失败后，账户可能显示Past due或逾期付款，Word、Excel等应用也可能出现续费、购买或重新激活提示。常见原因包括信用卡过期、银行拒绝周期扣款、付款资料更新不完整，或当前登录的微软账户并非购买订阅时使用的账户。先进入Microsoft账户Services & subscriptions查看具体订阅，再从该订阅页面支付未结余额。
 
 Microsoft官方说明，过去到期的个人订阅需要通过Services & subscriptions页面找到对应计划并选择Pay now。礼品卡、订阅卡或Microsoft账户余额不能用于支付过去到期的订阅。付款方式设置成功后，才继续提交补缴。不同地区、个人账户和企业账户的账单管理方式不同，本文主要讲个人微软账户中的Microsoft 365订阅；企业许可应由Microsoft 365管理员中心处理。

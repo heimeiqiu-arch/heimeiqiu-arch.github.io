@@ -14,8 +14,6 @@ tags:
 description: "Learn whether Dropbox may accept virtual cards, how to update payment details, and how to troubleshoot failed subscription charges and renewals."
 ---
 
-# Does Dropbox Accept Virtual Cards?
-
 Dropbox is used to store files, synchronize folders, share documents, and collaborate with other people. If you pay for a Dropbox plan, you may be wondering whether you can use a virtual card instead of a traditional physical card.
 
 **A virtual card may work for Dropbox when the payment method is supported for your account and the card issuer approves the transaction.** The result depends on the billing arrangement, region, card restrictions, and whether your plan renews automatically.

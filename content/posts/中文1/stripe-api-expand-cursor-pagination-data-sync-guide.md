@@ -7,8 +7,6 @@ tags: ["Stripe API", "expand", "Pagination", "数据同步", "性能"]
 keywords: ["Stripe expand 参数", "Stripe API 游标分页", "starting_after", "Stripe auto pagination", "Stripe 数据同步"]
 ---
 
-# Stripe API expand 与游标分页：减少重复请求并稳定同步数据
-
 调用 Stripe API 查询订单、发票或付款时，响应通常会返回关联资源的 ID，而不是完整对象。应用随后逐条调用 Customer、PaymentIntent 或 Charge 接口补全信息，容易形成 N+1 请求，增加延迟并让同步任务更复杂。Stripe 的 `expand` 参数可以在支持的字段上把关联 ID 展开为对象；当列表数据很多时，则应使用游标分页而不是一次性取回全部资源。[Stripe Expanding Responses](https://docs.stripe.com/api/expanding_objects)；[Stripe Pagination](https://docs.stripe.com/api/pagination)。
 
 这两个功能分别解决响应结构和数据遍历问题。合理组合它们，可以让后台报表和对账任务减少重复请求，同时控制每次响应的大小。错误地对大量列表进行深度展开，反而可能降低接口响应速度；分页任务若只读取第一页，则可能导致账务数据不完整。

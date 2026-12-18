@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# Why International Client Payments Arrive Later Than Expected
-
 A freelancer finishes a project, sends an invoice, and receives confirmation that the client has made the payment. Yet the money does not appear in the receiving account.
 
 This situation can be frustrating, especially when the freelancer needs the funds for business expenses or personal cash flow.

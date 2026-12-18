@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# Card Issuer vs. Card Programme Manager: What's the Difference?
-
 When a customer receives a payment card, the company whose name appears in the app or on the product may not be the financial institution responsible for issuing it.
 
 Modern card programmes often involve several organisations, each with a different role.

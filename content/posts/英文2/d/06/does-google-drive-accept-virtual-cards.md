@@ -14,8 +14,6 @@ tags:
 description: "Learn whether virtual cards may work for Google Drive and Google One, how to update billing details, and how to troubleshoot failed renewals."
 ---
 
-# Does Google Drive Accept Virtual Cards?
-
 Google Drive lets you store, organize, and share files online. If you need more storage than your account's free allowance provides, you may consider a paid storage plan. A virtual card can be convenient for online subscriptions, but whether it works depends on the billing option available to your account and whether the card issuer approves the transaction.
 
 **A virtual card may work for a Google storage subscription, but acceptance is not guaranteed for every card, country, or billing arrangement.** Check the payment methods shown in your official Google account before relying on a particular card.

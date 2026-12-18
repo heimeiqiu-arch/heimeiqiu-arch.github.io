@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is a Delayed Charge in Card Payments?
-
 A customer checks out of a hotel and later sees an additional charge for an expense discovered after departure.
 
 A rental customer returns a vehicle and later receives a charge for an eligible additional cost.

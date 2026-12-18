@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Guides
 ---
-# What Is Payment Reconciliation? A Guide for Businesses
 
 A business may record a sale in its order system, see a different amount in its payment provider's dashboard, and receive a bank deposit that differs from both figures. These differences do not always mean money is missing. Fees, refunds, settlement timing, currency conversion, and adjustments can all affect the final amount.
 

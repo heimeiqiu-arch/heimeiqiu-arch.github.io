@@ -14,8 +14,6 @@ tags:
 description: "Learn how to review Jira subscription billing, track invoices and renewals, and troubleshoot common payment problems."
 ---
 
-# Jira Subscription Billing: Plans, Invoices, and Payment Checks
-
 Jira is widely used to plan work, track issues, and coordinate software development or business projects. For teams paying for Jira or related Atlassian products, a clear billing routine can help avoid renewal problems and keep software expenses accurate.
 
 ## Confirm which product and subscription are billed

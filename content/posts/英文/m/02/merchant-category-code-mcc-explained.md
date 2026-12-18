@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Guides
 ---
-# What Is a Merchant Category Code (MCC)? How Card Transactions Are Classified
 
 When you review a card statement, you may see a transaction categorised as travel, retail, entertainment, or another type of spending. These categories can be useful for budgeting, expense reporting, rewards programmes, and payment controls.
 

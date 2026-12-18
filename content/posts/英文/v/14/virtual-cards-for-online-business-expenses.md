@@ -19,7 +19,6 @@ tags:
   - recurring payments
   - expense management
 ---
-# Virtual Cards for Online Business Expenses: A Smarter Way to Manage Digital Payments
 
 Online businesses often have many different expenses to manage. Software subscriptions, cloud services, advertising platforms, communication tools, design software, AI services, website services, and other digital products may all require online payments.
 

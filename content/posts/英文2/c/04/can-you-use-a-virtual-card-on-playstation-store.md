@@ -14,8 +14,6 @@ tags:
   - Payment Declines
 ---
 
-# Can You Use a Virtual Card on PlayStation Store?
-
 If you want to buy a game, download add-on content, or add funds to your PlayStation Store wallet with a virtual card, the key question is whether PlayStation accepts your card for your account's country or region.
 
 **A virtual card may work if it is eligible as a supported payment card and the issuer approves the transaction, but acceptance is not guaranteed.** PlayStation lists supported card networks and other payment methods by region. A Visa or Mastercard logo alone does not guarantee that every virtual card product can be added or used successfully.

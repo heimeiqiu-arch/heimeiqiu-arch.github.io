@@ -7,8 +7,6 @@ tags: ["Stripe Sigma", "SQL", "数据分析", "支付对账", "订阅"]
 keywords: ["Stripe Sigma SQL", "Stripe Sigma 报表", "Stripe 交易数据分析", "Stripe 订阅收入查询", "Stripe Sigma scheduled query"]
 ---
 
-# Stripe Sigma 数据分析入门：SQL 报表、支付对账与订阅指标
-
 支付和订阅业务的数据分散在付款、退款、客户、发票、余额交易和订阅等不同对象中。只在 Dashboard 逐个搜索交易，适合排查单笔问题，却很难稳定回答“本月退款率是否变化”“哪些付款方式的失败增多”“订阅续费收入和实际到账有什么差异”等运营问题。Stripe Sigma 提供 Dashboard 内的 SQL 查询环境，团队可以从 Stripe 数据中构建自定义报告，并保存查询重复使用。[Stripe Sigma 产品介绍](https://stripe.com/sigma)；[Dashboard 搜索与 Sigma 说明](https://docs.stripe.com/dashboard/search)。
 
 Sigma 适合探索与分析 Stripe 账户数据，但不能自动替代财务总账、订单数据库或应用事件日志。查询结果是否准确，取决于业务定义、表之间的关联方式、时间窗口、退款和争议的处理口径，以及 Stripe 账户是否涵盖所有销售渠道。建立报表前先明确指标要回答的问题，再选择数据对象和验证方式。

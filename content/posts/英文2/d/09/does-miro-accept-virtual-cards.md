@@ -9,8 +9,6 @@ tags: ["Miro", "Virtual Cards", "Collaboration Software", "SaaS Subscriptions"]
 description: "Learn how to check whether a virtual card can pay for Miro, what affects acceptance, how to update billing details, and how to troubleshoot subscription payment failures."
 ---
 
-# Does Miro Accept Virtual Cards?
-
 A virtual card may work for a Miro subscription, but acceptance is not guaranteed for every card or account. The outcome can depend on the card issuer, card network, billing country, currency, available balance, online-payment settings, and the checks performed by Miro or its payment processor.
 
 The safest approach is to check the payment options shown in your own Miro billing flow and confirm that your card supports the type of transaction being attempted. A virtual card is a payment-card credential issued digitally rather than as a physical plastic card; it can still have an expiration date, security code, spending limit, and other controls. For a basic explanation, see [what a virtual card is](/posts/英文/virtual-card-vs-bank-card-for-online-payments/).

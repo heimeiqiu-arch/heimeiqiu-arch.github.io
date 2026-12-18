@@ -19,7 +19,6 @@ tags:
   - business software
   - expense management
 ---
-# Virtual Cards for Managing SaaS Subscriptions: A Guide to Better Business Expense Control
 
 SaaS subscriptions have become a standard part of modern business operations. Companies use online software for communication, customer management, accounting, marketing, project management, cloud services, development, and many other activities.
 

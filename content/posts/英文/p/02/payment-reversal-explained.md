@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["payment reversal", "card payment", "refund vs reversal", "pending transactions"]
 ---
 
-# What Is a Payment Reversal? How Card Payment Reversals Work
-
 You may see a card payment appear as pending and then disappear, or notice that a merchant says a transaction was reversed. This can be confusing, especially when your available balance changes before the final transaction status becomes clear.
 
 A **payment reversal** generally refers to a process that cancels or undoes a payment or an earlier payment instruction. In card transactions, the term may describe different events, including an authorisation reversal or the correction of a processed transaction.

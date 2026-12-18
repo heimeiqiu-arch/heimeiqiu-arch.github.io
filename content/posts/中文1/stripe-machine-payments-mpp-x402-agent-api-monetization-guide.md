@@ -7,8 +7,6 @@ tags: [ "AI Agent", "Machine Payments", "x402"]
 keywords: ["Stripe Machine Payments", "MPP 支付协议", "x402 Stripe", "AI 代理 API 计费", "稳定币 API 支付"]
 ---
 
-# Stripe Machine Payments 入门：MPP 与 x402 的按调用计费流程
-
 传统 API 收费通常要求用户先注册账户、选订阅方案、填写付款资料，再创建 API 密钥。对于自动执行任务的软件代理，这些步骤需要人工介入。Stripe Machine Payments 提供另一种模式：客户请求付费 API 时，服务端返回 HTTP 402 和付款要求；代理取得付款凭证后重试请求，服务端验证付款，再返回受保护的资源。
 
 这类方式适合按次收费的数据接口、内容服务、计算任务和自动化工具。它并不意味着任何网站只需返回 402 就能安全收钱。商户还要确定协议、钱包或卡片来源、付款验证、资源交付、退款处理、价格单位和滥用控制。Stripe 当前文档支持 Machine Payments Protocol（MPP）和 x402 两种协议，并支持银行卡凭证与稳定币支付的不同组合。

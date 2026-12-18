@@ -9,7 +9,6 @@ draft: false
 categories:
   - Card Payments
 ---
-# What Is a Card-on-File Transaction? How Saved Card Payments Work
 
 Many online services let customers save a payment card for faster checkout. Once the card has been stored through a supported payment system, the customer may be able to make another purchase without entering the full card details again.
 

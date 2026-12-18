@@ -13,8 +13,6 @@ tags:
   - Payment Methods
 ---
 
-# Can You Use a Virtual Card for Buy Now, Pay Later?
-
 You may be able to use a virtual card when making a buy now, pay later (BNPL) purchase, but it depends on which service you are using and how the payment is arranged. A normal virtual debit or credit card is not the same as a virtual card issued by a BNPL provider.
 
 That distinction is important. Some BNPL services require you to select their payment option directly at checkout. Others may provide an eligible virtual card for specific purchases or supported merchants. A regular virtual card does not automatically give you access to instalment payments.

@@ -16,7 +16,6 @@ tags:
   - payment verification
   - international payments
 ---
-# Virtual Card Billing Address: Why It Matters for Online Payments
 
 When paying online with a virtual card, entering the card number and CVV is not always enough. Some merchants also ask for a billing address before processing the transaction.
 

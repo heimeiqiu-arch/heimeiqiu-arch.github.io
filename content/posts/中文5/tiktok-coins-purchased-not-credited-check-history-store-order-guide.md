@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["TikTok Coins", "虚拟币", "应用内购买", "余额"]
 ---
 
-# TikTok Coins购买成功但余额没到账怎么办：按购买渠道逐步核对
-
 购买TikTok Coins后，银行卡或应用商店显示扣款，但TikTok余额没有增加，是一个容易让人误以为需要再买一次的问题。先不要重复充值。TikTok Coins可以通过TikTok App内的Apple App Store或Google Play购买；在部分支持地区也可以直接从TikTok网站购买，某些地区还提供礼品卡。因此，交易记录、退款入口和订单编号会根据购买渠道不同而变化。
 
 TikTok官方帮助中心说明，可以从个人资料的菜单进入Balance，再查看Coins；其Virtual Items Policy也说明，账户中的Coin History会记录购买Coins和使用Coins的历史。把TikTok余额和实际购买渠道的订单记录对照，才能判断是账户显示延迟、买错账号、购买没有完成，还是需要官方客服查询。

@@ -16,8 +16,6 @@ tags:
   - Payment Element
 ---
 
-# Stripe 欧盟联名银行卡指南：网络选择和集成合规
-
 在欧洲，消费者可能持有同时带有多个支付网络标识的银行卡，例如法国本地 Cartes Bancaires 与 Visa 或 Mastercard 联名的卡片。付款时，交易可能可以通过不同网络处理。Stripe 的 co-badged cards 文档说明，相关欧盟规则要求在使用联名卡付款时，让消费者能够选择偏好的卡网络。具体要做什么取决于商家采用的 Stripe 集成方式。
 
 这项要求很容易被误读为“所有商家都必须手工开发一个卡网络下拉菜单”。Stripe 当前说明指出，Checkout、Payment Links 和 Payment Element 等托管界面符合文档所列要求，一般无需商家另外操作；如果使用 Card Element 或直接 API 集成，则可能要迁移到推荐的托管组件或自行实现相应的展示与选择。第一步应准确识别线上、移动端和线下每条支付路径，而不是只看网站主结账页。

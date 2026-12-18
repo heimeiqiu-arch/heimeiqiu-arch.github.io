@@ -7,8 +7,6 @@ tags: ["Stripe Checkout", "Checkout Session", "Metadata", "Webhook", "订单关�
 keywords: ["Stripe Checkout client_reference_id", "Stripe Checkout metadata", "PaymentIntent metadata", "subscription_data metadata", "Stripe webhook 订单关联"]
 ---
 
-# Stripe Checkout Session 订单关联：client_reference_id 与多对象 Metadata
-
 Stripe Checkout 帮助商家托管支付页面，但一笔 Checkout 可能同时关联 Checkout Session、PaymentIntent、Customer、Invoice 和 Subscription 等不同对象。支付完成后，如果应用只拿 Checkout Session ID 去查询本地订单，却没有建立可靠映射，就会出现成功付款无法归属、订阅权限开错用户或退款找不到内部订单等问题。
 
 Checkout Session 的 `client_reference_id` 适合关联平台内部订单或购物车标识；Session 本身也有 `metadata`；若希望将 metadata 写到 Checkout 创建的 PaymentIntent 或 Subscription，需要通过相应的 `payment_intent_data.metadata` 或 `subscription_data.metadata` 参数传入。它们属于不同 Stripe 对象，不能假设 Session 上的数据会自动出现在所有后续对象中。[Create a Checkout Session API](https://docs.stripe.com/api/checkout/sessions/create)；[Stripe Metadata Guide](https://docs.stripe.com/metadata)。

@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Troubleshooting
 ---
-# What Is a Card Payment Reversal? How Reversed Transactions Work
 
 A card payment reversal happens when a card transaction or authorisation is cancelled or undone through the relevant payment process. You might encounter a reversal after a failed checkout, a cancelled purchase, or a merchant deciding not to complete a transaction.
 

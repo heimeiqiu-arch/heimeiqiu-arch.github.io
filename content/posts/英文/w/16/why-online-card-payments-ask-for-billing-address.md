@@ -13,8 +13,6 @@ tags:
   - online card payments
 ---
 
-# Why Do Online Card Payments Ask for a Billing Address?
-
 When paying online, you may be asked to enter a billing address even when the merchant only needs to deliver a digital product or subscription. This can seem unnecessary, especially if you are not providing a shipping address.
 
 The billing address can help a merchant or payment provider verify transaction details and assess payment risk. However, entering an address does not guarantee that a transaction will be approved, and not every merchant uses address verification in the same way.

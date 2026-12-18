@@ -14,8 +14,6 @@ tags:
 description: "Find out how to check virtual card compatibility at Chewy, what to review before ordering pet supplies, and how to troubleshoot payment issues."
 ---
 
-# Does Chewy Accept Virtual Cards? Online Payment Guide
-
 If you order pet food, treats, toys, medication, or other supplies from Chewy, you may want to know whether a virtual card can be used at checkout.
 
 Virtual cards offer digital payment details that can be convenient for online purchases. However, whether a specific virtual card works at Chewy depends on the payment methods available for your order, the card's restrictions, and the issuer's authorization decision.

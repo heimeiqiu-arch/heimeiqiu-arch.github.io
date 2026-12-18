@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["card-on-file transactions", "saved card details", "online payments", "recurring payments"]
 ---
 
-# Card-on-File Transactions Explained: How Saved Card Payments Work
-
 When you save your card details on a shopping website, subscription service, or digital platform, you are allowing the merchant to use those details for eligible future payments. These payments are commonly known as **card-on-file transactions**.
 
 They make online checkout faster, but they can also create confusion when a saved card is charged later. Understanding how card-on-file payments work can help you manage subscriptions, recognise legitimate transactions, and reduce unwanted charges.

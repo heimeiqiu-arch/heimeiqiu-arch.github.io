@@ -17,7 +17,6 @@ tags:
   - cash access
   - card transactions
 ---
-# Can You Withdraw Cash With a Virtual Card? What You Should Know
 
 Virtual cards are primarily designed for digital payments, so many users wonder whether they can also be used to withdraw cash from an ATM.
 

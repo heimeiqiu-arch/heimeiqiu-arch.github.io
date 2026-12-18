@@ -14,8 +14,6 @@ tags:
   - Fraud Prevention
 ---
 
-# Why Should You Never Share a Card One-Time Password?
-
 A one-time password (OTP) is a temporary verification code used to confirm certain online card transactions or account activities. It may arrive by SMS, email, an authentication application, or another approved channel.
 
 Because an OTP is temporary, some people assume it is harmless to share. That assumption can be costly. A fraudster who obtains a verification code may be able to complete a payment or approve an account action that would otherwise require your participation.

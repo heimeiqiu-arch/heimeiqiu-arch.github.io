@@ -14,8 +14,6 @@ tags:
 description: "Learn whether virtual cards can be used with Uber and Uber Eats, how to add a card, and how to troubleshoot payment declines, authorization holds, and billing issues."
 ---
 
-# Does Uber Accept Virtual Cards?
-
 If you use Uber for rides or Uber Eats for food delivery, you may want to pay with a virtual card rather than a physical debit or credit card. Whether that works depends on the card, your location, the payment options available in the app, and the issuer's transaction rules.
 
 **A virtual card may work with Uber when it is supported by the app and approved by the card issuer, but acceptance is not guaranteed.** A card can be valid for online purchases and still fail if it is restricted, incompatible with the transaction, or unable to cover a temporary authorization.

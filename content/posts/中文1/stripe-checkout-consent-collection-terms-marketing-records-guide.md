@@ -7,8 +7,6 @@ tags: [ "Checkout", "Consent Collection", "合规"]
 keywords: ["Stripe Checkout 条款同意", "consent_collection terms_of_service", "Stripe promotions consent", "Checkout Session consent 记录", "客户授权留档"]
 ---
 
-# Stripe Checkout 条款同意配置：Consent Collection 与客户授权记录
-
 在线收款页面除了展示金额和付款方式，有时还需要客户主动接受服务条款，或选择是否接收营销信息。Stripe Checkout 提供 consent_collection 配置，能够在托管结账流程中收集特定类型的同意。实现时要区分“完成购买所需的条款接受”和“可选的营销订阅”，并把 Stripe 返回的会话记录与商家自己的条款版本、客户身份和订单关联起来。仅仅在页面上放一段文字或勾选框，并不等于已建立可审计的授权记录。
 
 Checkout Session 的 consent_collection 可以配置条款服务接受和促销沟通同意等行为。条款同意可配置为 required，使客户在付款前接受条款；promotions 配置为 auto 时，可在适用的 Checkout 流程中收集促销沟通同意。会话完成后，服务端应读取 Session 中的 consent 信息，并依据自己的隐私和营销系统更新相应记录。API 字段和行为可能依 Checkout 模式和账户配置不同，上线时请核对当前文档。[Checkout Session API](https://docs.stripe.com/api/checkout/sessions/create)；[Payment Link consent_collection 字段参考](https://docs.stripe.com/api/payment-link/object)。

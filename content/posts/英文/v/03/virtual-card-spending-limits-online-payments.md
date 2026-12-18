@@ -14,7 +14,6 @@ tags:
   - card payment limits
   - virtual card payments
 ---
-# Virtual Card Spending Limits: How They Affect Online Payments
 
 Virtual cards can make online payments more convenient, but they are often subject to spending limits. These limits can affect whether a transaction is approved, especially when making larger purchases, paying for subscriptions, or completing international transactions.
 

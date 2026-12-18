@@ -19,7 +19,6 @@ tags:
   - recurring payments
   - digital payments
 ---
-# Virtual Cards for Online Business Services: A Practical Payment Management Guide
 
 Running an online business often means paying for many different digital services.
 

@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# What Is Stand-In Processing (STIP) in Card Payments?
-
 Card authorization systems need to respond to payment requests quickly. But what happens if an issuer's authorization system is temporarily unavailable?
 
 Some card-network arrangements provide a fallback capability known as **stand-in processing**, commonly abbreviated as STIP.

@@ -14,7 +14,6 @@ tags:
   - online payments
   - remote work
 ---
-# Virtual Cards for Digital Nomads: Managing Payments While Traveling
 
 Working remotely from different countries sounds flexible, but managing payments while traveling can be surprisingly complicated.
 

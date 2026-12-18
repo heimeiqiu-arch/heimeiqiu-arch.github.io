@@ -14,8 +14,6 @@ tags:
   - payment troubleshooting
 ---
 
-# Does Wayfair Accept Virtual Cards? Online Payment Guide
-
 If you are buying furniture, lighting, rugs, storage products, or home accessories from Wayfair, you may be wondering whether you can pay with a virtual card. Whether it works depends on the payment options offered for your order, the restrictions attached to your card, and the issuer's authorization decision.
 
 A virtual card provides payment details digitally and may be suitable for eligible online purchases. However, not every virtual card is accepted by every merchant or for every transaction.

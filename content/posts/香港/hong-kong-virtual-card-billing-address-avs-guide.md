@@ -17,7 +17,6 @@ tags:
   - 虛擬卡使用教學
   - 付款資料填寫
 ---
-# 香港虛擬卡帳單地址點填？Billing Address、郵政編碼及 AVS 驗證指南
 
 使用虛擬卡在海外網站購物、訂閱 AI 工具或支付軟件服務時，除了輸入卡號、有效日期及 CVV，部分商戶還會要求填寫 Billing Address（帳單地址）、Postal Code（郵政編碼）或 ZIP Code。
 

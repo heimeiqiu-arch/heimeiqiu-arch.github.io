@@ -9,7 +9,6 @@ draft: false
 categories:
   - Online Payments
 ---
-# How Do Recurring Card Payments Work? A Practical Guide
 
 Recurring card payments make it possible to pay for subscriptions, memberships, software, and other ongoing services without entering your card details every time.
 

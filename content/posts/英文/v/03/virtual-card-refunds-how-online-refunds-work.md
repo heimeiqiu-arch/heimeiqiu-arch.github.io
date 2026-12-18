@@ -17,7 +17,6 @@ tags:
   - digital payments
   - card transactions
 ---
-# Virtual Card Refunds: How Online Refunds Work and What to Expect
 
 Getting a refund for an online purchase is usually straightforward, but refunds made to a virtual card can sometimes be confusing. A merchant may confirm that a refund has been issued, while the money does not immediately appear in the available balance.
 

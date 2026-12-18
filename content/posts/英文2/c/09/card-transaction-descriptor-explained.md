@@ -13,8 +13,6 @@ tags:
   - merchant payments
 ---
 
-# What Is a Card Transaction Descriptor? A Guide to Statement Details
-
 When you check a card statement, each transaction usually includes a short description. This text may show a business name, a location, a website address or a combination of letters and numbers.
 
 That description is commonly called a **card transaction descriptor** or **billing descriptor**. It helps identify the merchant or payment associated with a transaction.

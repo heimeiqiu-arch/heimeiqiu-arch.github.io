@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Guides
 ---
-# Clearing vs. Settlement in Card Payments: What's the Difference?
 
 When you pay with a card, the transaction may appear approved within seconds. However, the payment process does not necessarily finish at that moment.
 

@@ -14,7 +14,6 @@ tags:
   - online payments
   - subscription payments
 ---
-# One-Time Virtual Cards vs Reusable Virtual Cards: Which Should You Choose?
 
 Not all virtual cards are designed to work in the same way.
 

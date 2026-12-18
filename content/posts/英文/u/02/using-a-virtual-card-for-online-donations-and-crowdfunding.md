@@ -13,8 +13,6 @@ tags:
   - payment security
 ---
 
-# Using a Virtual Card for Online Donations and Crowdfunding
-
 Online donations and crowdfunding platforms make it possible to support charities, community projects, creative work, and individuals across different regions. Before contributing, however, it is important to understand who receives the money, how the platform processes payments, and whether your chosen payment method is accepted.
 
 A virtual card may be suitable for some online donations and crowdfunding contributions. It can also help separate certain online purchases from everyday card activity. But acceptance varies by platform, and a virtual card does not guarantee that a contribution is legitimate, refundable, or protected against every type of fraud.

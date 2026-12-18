@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# What Does a Card Programme Manager Do?
-
 A payment card programme usually involves several organisations working together. A financial institution may provide the issuing relationship, a processor may handle transaction technology, and a card network may provide the payment infrastructure.
 
 Someone also needs to coordinate the programme's day-to-day operation. This is often the role of a **card programme manager**.

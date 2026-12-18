@@ -14,8 +14,6 @@ tags:
 description: "Learn whether Slack may accept virtual cards, how to pay for a paid workspace plan, and how to troubleshoot declined payments and subscription billing problems."
 ---
 
-# Does Slack Accept Virtual Cards?
-
 If your team uses Slack for workplace communication, project coordination, or collaboration, you may be wondering whether a virtual card can pay for a paid Slack plan.
 
 **A virtual card may work for Slack if a compatible payment method is available for your workspace and the card issuer approves the transaction.** Acceptance depends on the billing arrangement, region, card restrictions, and subscription requirements.

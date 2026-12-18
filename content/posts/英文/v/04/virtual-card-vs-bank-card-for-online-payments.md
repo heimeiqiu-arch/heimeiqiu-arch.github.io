@@ -16,7 +16,6 @@ tags:
   - online transactions
   - digital payments
 ---
-# Virtual Card vs Bank Card for Online Payments: Which Should You Use?
 
 Online payments can be made with many different types of payment methods, including virtual cards, debit cards, credit cards, and other digital payment solutions.
 

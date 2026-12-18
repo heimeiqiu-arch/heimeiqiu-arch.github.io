@@ -14,8 +14,6 @@ tags:
 description: "Learn how to use a virtual card for Asana billing, what to check before subscribing, and how to troubleshoot declined payments and renewal issues."
 ---
 
-# Does Asana Accept Virtual Cards? A Complete Billing Guide
-
 A virtual card may be a convenient way to pay for an Asana subscription, but whether a particular card works depends on the card issuer, the payment options shown to your account, your billing region, and the transaction checks applied at checkout. Asana's available payment methods can change, so the safest approach is to check the current billing page and confirm that your card is eligible for online and recurring payments.
 
 This guide explains how to approach an Asana subscription with a virtual card, what to check before entering payment details, and how to investigate a declined charge without repeatedly submitting the same transaction.

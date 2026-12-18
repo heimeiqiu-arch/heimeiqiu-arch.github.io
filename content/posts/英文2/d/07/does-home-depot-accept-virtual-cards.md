@@ -14,8 +14,6 @@ tags:
   - payment troubleshooting
 ---
 
-# Does Home Depot Accept Virtual Cards? Online Payment Guide
-
 If you are buying tools, building materials, appliances, or home improvement supplies online, you may want to pay with a virtual card instead of using your everyday payment card. Whether that works at Home Depot depends on the checkout method, the card's features, and the issuer's authorization decision.
 
 Virtual cards provide payment details digitally. Depending on the provider, they may be designed for online purchases, recurring payments, or other eligible transactions. However, they do not automatically work at every retailer or for every type of order.

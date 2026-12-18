@@ -14,8 +14,6 @@ tags:
   - payment troubleshooting
 ---
 
-# Does Costco Accept Virtual Cards? Online Payment Guide
-
 If you want to buy groceries, household essentials, electronics, or other products from Costco, you may be wondering whether a virtual card can be used at checkout. The answer depends on the payment methods available for your specific purchase, the type of card you have, and the issuer's authorization rules.
 
 Virtual cards provide payment details digitally and can be convenient for eligible online transactions. However, a virtual card is not automatically accepted by every retailer, and online payment options may differ from those available in a warehouse.

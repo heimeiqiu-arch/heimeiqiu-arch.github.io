@@ -18,7 +18,6 @@ tags:
   - subscription payments
   - digital payments
 ---
-# Virtual Cards for Online Courses and Learning Platforms: What to Know
 
 Online learning has become an important part of professional development, education, and personal skill building. People can now purchase courses, memberships, certifications, training programs, and educational software from platforms around the world.
 

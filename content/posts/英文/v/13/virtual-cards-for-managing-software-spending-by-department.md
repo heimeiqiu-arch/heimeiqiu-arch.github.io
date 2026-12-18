@@ -18,7 +18,6 @@ tags:
   - team payments
   - digital payments
 ---
-# Virtual Cards for Managing Software Spending by Department
 
 As businesses grow, software spending often becomes distributed across multiple departments. Marketing teams may pay for advertising and analytics platforms, developers may use cloud and development services, while finance and operations teams may rely on accounting and workflow software.
 

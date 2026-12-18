@@ -14,8 +14,6 @@ tags:
 description: "Learn whether Figma may accept virtual cards, how to pay for a paid plan, and how to troubleshoot declined subscription charges, billing permissions, and renewal problems."
 ---
 
-# Does Figma Accept Virtual Cards?
-
 If you use Figma for interface design, prototyping, collaboration, or product development, you may be wondering whether a virtual card can pay for a paid Figma plan.
 
 **A virtual card may work for Figma if a compatible payment method is available for your account and the issuer approves the transaction.** Acceptance depends on your region, billing setup, card restrictions, and the type of subscription.

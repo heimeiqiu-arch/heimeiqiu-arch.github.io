@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# What Is a Payment Switch and How Does It Work?
-
 A card payment can involve a merchant, an acquirer, a card network, an issuer, and several technology providers. These participants need to exchange transaction messages in a reliable and structured way. A **payment switch** is a system designed to receive, interpret, and forward payment messages between connected systems according to configured rules.
 
 ## What Is a Payment Switch?

@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# What Is a Payment Aggregator?
-
 A small business may want to accept online card payments without negotiating every part of the payment infrastructure independently. A **payment aggregator** can provide a shared service arrangement that allows multiple merchants to access payment acceptance through one provider's platform or acquiring relationships.
 
 ## What Is a Payment Aggregator?

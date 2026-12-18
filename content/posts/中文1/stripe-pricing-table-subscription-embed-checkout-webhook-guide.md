@@ -7,8 +7,6 @@ tags: [ "Pricing Table", "Checkout", "Subscription", "Webhook"]
 keywords: ["Stripe Pricing Table", "Stripe 嵌入式价格表", "stripe-pricing-table", "Stripe 订阅套餐展示", "checkout.session.completed"]
 ---
 
-# Stripe Pricing Table 嵌入式订阅价格表：配置、发布与成交回调
-
 Stripe Pricing Table 可以将订阅套餐比较和购买入口嵌入现有网站。商家在 Dashboard 选择产品、价格、展示语言和付款设置，Stripe 生成由 JavaScript 脚本和 `<stripe-pricing-table>` Web Component 组成的代码。客户浏览价格表后点击订阅，进入 Stripe Checkout 完成付款，再根据配置看到确认页面或返回商家网站。[Stripe Pricing Table 官方指南](https://docs.stripe.com/payments/checkout/pricing-table)。
 
 它适合需要快速展示几种标准套餐、试用或按席位价格的业务，不要求自己从零实现套餐选择界面。与此同时，Pricing Table 只解决前端展示和 Checkout 导流，并不意味着商家无需处理 webhook、订阅权益、客户账户绑定和退款。若系统收到浏览器返回就直接给客户开通所有服务，用户可以伪造返回页面，或因网络中断导致实际付款成功但商家后台没有更新。

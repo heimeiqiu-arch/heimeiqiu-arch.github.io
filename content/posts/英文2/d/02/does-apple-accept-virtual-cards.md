@@ -15,8 +15,6 @@ tags:
   - Payment Troubleshooting
 ---
 
-# Does Apple Accept Virtual Cards? What to Know Before Checkout
-
 If you want to buy an iPhone, MacBook, iPad, accessories, or another product from Apple, you may be wondering whether you can pay with a virtual card instead of a physical bank card.
 
 **The short answer is that a virtual card may work at Apple checkout if it is supported by the relevant Apple online store, uses an accepted card network, and passes the issuer's payment and verification checks.** Apple does not guarantee that every virtual card will be accepted. Your country or region, billing details, card issuer, order value, and transaction type can all affect the result.

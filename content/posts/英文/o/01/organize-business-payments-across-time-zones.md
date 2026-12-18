@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# How to Keep Business Payments Organized When Working Across Time Zones
-
 International businesses and remote teams often work with clients, contractors, suppliers, and service providers in different time zones.
 
 A payment request may arrive when the finance team is offline. An approval may be delayed because the responsible manager is asleep. A bank transfer may miss its processing cut-off because the sender and recipient are working on different business schedules.

@@ -7,8 +7,6 @@ tags: [ "Subscription Schedules", "Billing", "订阅"]
 keywords: ["Stripe Subscription Schedules", "订阅 phases 分阶段计费", "Stripe 订阅未来套餐变更", "Subscription Schedule end_behavior", "Stripe proration 预览"]
 ---
 
-# Stripe Subscription Schedules 分阶段订阅：未来套餐变更与计费编排
-
 当订阅需要在未来按计划变化时，例如企业合同先按优惠价格试运行，之后切换到标准价格，或按合同约定逐期增加席位，立即修改 Subscription 往往不合适。Stripe Subscription Schedules 可以预先定义订阅生命周期和分阶段配置，让价格、数量、折扣、税务或其他订阅参数在计划的阶段边界调整。它适合固定合同与分期商业安排，但不能替商家决定客户何时收到通知、如何履约或是否需要重新同意合同。
 
 Subscription Schedule 是管理订阅生命周期的资源。一个 Schedule 可以包含多个 phase，每个阶段有自己的起止边界和订阅配置；Schedule 到达阶段切换时间时，Stripe 按定义更新底层订阅。结束时的行为也需要明确设置，例如完成预设阶段后释放 Schedule 保留 Subscription，或根据计划结束订阅。具体字段与行为应以 API 版本为准。[Subscription Schedules 指南](https://docs.stripe.com/billing/subscriptions/subscription-schedules)；[Schedule API 参考](https://docs.stripe.com/api/subscription_schedules)。

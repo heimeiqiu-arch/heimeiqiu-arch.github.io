@@ -13,8 +13,6 @@ tags:
   - "Subscription Payments"
 ---
 
-# Can You Use a Virtual Card for Google Workspace? Payment Guide
-
 Google Workspace provides business email, cloud storage, document collaboration, video meetings, and other productivity tools. Businesses and freelancers may want to separate software expenses from everyday spending, but can a virtual card pay for Google Workspace?
 
 **A virtual card may work if Google offers a compatible payment method for your account and the issuer approves the transaction.** Acceptance is not guaranteed for every country, billing account, or card. The payment options shown in your Google billing account are the best place to start.

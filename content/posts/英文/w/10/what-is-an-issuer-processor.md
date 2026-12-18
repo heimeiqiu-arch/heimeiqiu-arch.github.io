@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# What Is an Issuer Processor?
-
 When someone uses a debit, credit, prepaid, or virtual card, the transaction needs to be checked against the card's status, available balance or credit, and applicable spending rules. Behind the scenes, an issuer processor helps the card-issuing organisation manage these operations.
 
 An issuer processor is an important part of modern card infrastructure. It connects card programmes to payment networks and supports the systems responsible for card records and transaction processing.

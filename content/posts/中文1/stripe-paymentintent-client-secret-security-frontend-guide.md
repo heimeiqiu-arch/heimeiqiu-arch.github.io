@@ -16,8 +16,6 @@ keywords:
   - Stripe client_secret 泄露处理
 ---
 
-# Stripe PaymentIntent client_secret 安全指南：前端传递、日志与订单权限
-
 在 Stripe 支付集成中，浏览器或移动端需要使用 PaymentIntent 的 client_secret 完成支付确认。它的名称里有“secret”，容易让开发者产生两种相反误解：有人把它当成服务端 API 密钥，完全不敢下发到前端；也有人把它当普通订单编号，放进日志、分析事件或可公开访问的网页源码中。
 
 正确做法是理解它的用途和权限边界。client_secret 是面向某个 PaymentIntent 的客户端凭据，Stripe 允许它参与客户端确认流程，但要求只暴露给对应客户，不能像公开标识一样任意分享。它不应被当成完整 API 密钥，也不应成为服务端订单授权的替代品。本文介绍密钥区别、服务器下发方式、日志与 URL 风险，以及发现异常后的处理步骤。

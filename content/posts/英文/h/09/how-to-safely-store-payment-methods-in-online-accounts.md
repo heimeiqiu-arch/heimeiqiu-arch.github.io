@@ -14,8 +14,6 @@ tags:
   - Payment Safety
 ---
 
-# How to Safely Store Payment Methods in Online Accounts
-
 Saving a payment method in an online account makes repeat purchases faster and recurring payments easier. It also means that someone who gains access to the account may be able to use the payment capabilities connected to it.
 
 The goal is not necessarily to avoid saving payment methods. It is to decide where saving them is appropriate and protect the accounts that contain them.

@@ -13,8 +13,6 @@ tags:
   - Card Payments
 ---
 
-# Can You Use a Virtual Card for Uber Rides?
-
 You may be able to use a virtual card to pay for Uber rides if the card is eligible for the payment options available in your Uber account. However, acceptance is not guaranteed for every card, country, or transaction.
 
 The important distinction is that Uber's app must accept the card as a payment method, and the card issuer must also approve the transaction. A card that works for an online purchase elsewhere may still fail when added to a ride-hailing account.

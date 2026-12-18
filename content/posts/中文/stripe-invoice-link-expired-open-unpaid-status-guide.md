@@ -8,8 +8,6 @@ categories: ["支付问题"]
 draft: false
 ---
 
-# Stripe 发票链接过期或账单未支付怎么办？状态与重发操作指南
-
 客户打开 Stripe 发票邮件时，可能发现付款链接已经失效；商家也可能看到发票仍显示 Open、Past Due 或 Retrying，不确定该继续提醒客户、重新发送账单还是创建新发票。处理前要先区分发票状态和发票页面链接状态。链接失效不一定代表发票已经作废，发票显示逾期也不一定代表支付已经失败到无法补救。
 
 Stripe 发票有 Draft、Open、Paid、Uncollectible 和 Void 等状态。官方说明中，Past Due 或 Retrying 这类 Dashboard 徽标不是独立的发票状态，发票本身仍可能处于 Open。每个状态允许的操作不同，因此商家应先看 Invoice 对象当前状态、到期日、付款尝试和客户付款记录，再决定是否重发链接。

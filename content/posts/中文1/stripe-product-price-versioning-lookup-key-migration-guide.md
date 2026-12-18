@@ -7,8 +7,6 @@ tags: ["Stripe Products", "Price", "lookup_key", "订阅迁移", "价格管理"]
 keywords: ["Stripe Price 不可修改", "Stripe lookup_key", "Stripe 价格版本管理", "停用 Stripe Price", "Stripe Product Price migration"]
 ---
 
-# Stripe Product 与 Price 价格版本管理：lookup_key、旧价停用和订阅迁移
-
 Stripe 的 Product 表示商家销售的商品或服务，Price 描述金额、币种、计费周期和定价方式。一个 Product 可以关联多个 Price，用来保存月付、年付、不同货币、旧价格和新价格。管理价格目录时，商家常犯的错误是试图直接把现有 Price 金额改成新价格，或者删除旧 Price 后再想办法恢复历史发票。
 
 Stripe 官方文档说明，Price 创建后只有 metadata、nickname 和 active 字段可更新；核心计价参数不适合在原对象上直接改写。需要调整金额、周期或计费方式时，通常创建新的 Price，将新价格用于之后的销售，再根据策略迁移现有订阅。[Manage Products and Prices](https://docs.stripe.com/products-prices/manage-prices)。

@@ -17,8 +17,6 @@ tags:
   - 数字钱包
 ---
 
-# Stripe Issuing 数字钱包指南：手动添加、Push Provisioning 与资格检查
-
 Stripe Issuing 卡片可以加入 Apple Pay、Google Pay 等数字钱包。持卡人可以自己在手机钱包应用中输入卡片资料，也可以从发卡企业的 App 或网站点击“添加到钱包”，由应用启动 Push Provisioning 流程。两种方式都需要正确的卡片、持卡人信息和钱包平台批准，但工程工作量和用户体验不同。
 
 一个特别重要的限制是：Stripe 官方说明 Issuing 数字钱包 token 只能在 Live 模式使用，无法在 Sandbox 中完整测试。要测试钱包 token，项目必须获准用于 Live 场景并使用真实卡片。因此，不能把普通 Sandbox 付款通过当成 Wallet Provisioning 已可上线的证明；应提前规划项目审批、真实设备验证和内部风险控制。

@@ -13,8 +13,6 @@ tags:
   - Card Payments
 ---
 
-# Does Etsy Accept Virtual Cards? A Payment Guide
-
 A virtual card may work for an Etsy purchase if it is accepted as an eligible card by Etsy's checkout system and approved by the card issuer. However, not every virtual card is guaranteed to work for every buyer, seller, or transaction.
 
 If you want to buy handmade products, vintage items, craft supplies, or digital downloads on Etsy, you should check the available payment methods, the card's restrictions, and the billing information required at checkout.

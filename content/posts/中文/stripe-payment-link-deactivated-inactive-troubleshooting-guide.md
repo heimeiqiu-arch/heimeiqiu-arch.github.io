@@ -8,8 +8,6 @@ categories: ["支付问题"]
 draft: false
 ---
 
-# Stripe Payment Link 显示已停用怎么办？链接失效排查与重新发布
-
 打开商家发来的 Stripe Payment Link 后，如果页面显示链接已停用、无法付款或商品不可用，买家通常不知道是链接写错、订单过期，还是商家已经停止销售。商家也可能在更新价格、结束活动或清理旧页面后，发现原来的二维码和社交媒体链接全部失效。排查时要先确认具体对象：Stripe Payment Link 是一个可分享的付款页面链接，不等同于发票链接、Checkout Session 或网站上的自建订单页。
 
 Stripe 的 Payment Link 对象包含 active 状态。官方 API 参考指出，如果 active 为 false，访问其 URL 的客户会看到该链接已停用的页面。Stripe 帮助资料也说明，Payment Links 通常不会因时间经过自动失效，除非商家将其停用。因此，遇到“链接过期”字样时，不要直接假定所有 Payment Links 都有统一到期时间，也不要把停用链接和尚未付款的发票混为一谈。

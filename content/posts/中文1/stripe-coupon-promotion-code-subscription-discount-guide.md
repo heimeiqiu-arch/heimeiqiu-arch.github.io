@@ -16,8 +16,6 @@ keywords:
   - promotion_code限制
 ---
 
-# Stripe Coupon 与 Promotion Code 怎么配置？订阅折扣、限制与结账验证
-
 在 Stripe 订阅和 Checkout 场景中，Coupon 与 Promotion Code 经常被统称为“优惠码”，但两者承担的角色不同：Coupon 定义优惠规则，Promotion Code 提供客户可以输入或使用的代码，并可以附加兑换限制。理解这一层关系后，商家更容易配置折扣持续时间、限定客户、设置兑换上限，也能排查客户输入代码后为什么看不到预期价格。
 
 本文介绍 Stripe 优惠对象的基本关系、适用于一次性付款和订阅的策略、Dashboard/API 核对方法、常见兑换限制和上线测试。优惠规则可能影响退款、税费、收入确认和客户合同，正式上线前应让财务与产品团队确认宣传口径和实际账单行为。

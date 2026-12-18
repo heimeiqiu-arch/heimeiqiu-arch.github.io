@@ -14,8 +14,6 @@ tags:
 description: "Find out what to check before using a virtual card at GameStop, including online checkout, digital purchases, billing details, gift cards, declined payments, and refunds."
 ---
 
-# Does GameStop Accept Virtual Cards? Payment and Troubleshooting Guide
-
 If you are buying a video game, controller, console accessory, or another gaming product from GameStop, you may want to pay with a virtual card.
 
 **A virtual card may be accepted for an eligible GameStop transaction, but acceptance depends on the card issuer, the payment options available at checkout, and the type of product being purchased.** A card that works for one online retailer—or even one kind of purchase—may not work for every GameStop transaction.

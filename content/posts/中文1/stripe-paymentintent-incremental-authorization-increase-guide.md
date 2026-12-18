@@ -16,8 +16,6 @@ keywords:
   - Stripe 延长预授权金额
 ---
 
-# Stripe PaymentIntent 增额授权怎么用：incremental authorization 与失败回退
-
 酒店押金、租车、餐饮消费或其他先估算、后确认金额的场景中，商户可能在最初授权后发现最终账单会更高。常见想法是直接把 PaymentIntent.amount 改大，但已经授权的卡交易并不能按普通数据库字段那样任意修改。对于满足条件的 PaymentIntent，Stripe 提供增额授权流程，让商户尝试提高卡上的授权金额，再根据实际履约捕获资金。
 
 增额授权不是保证成功的“补差额扣款”，也不是多次捕获。发卡行可能拒绝新的增额授权；可用性还取决于账户、卡片、网络和交易流程。本文讲解 eligibility 字段、increment_authorization 的基本含义、失败后如何避免误捕获，以及怎样区分增额授权和 multicapture。

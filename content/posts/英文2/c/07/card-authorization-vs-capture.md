@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Guides
 ---
-# Card Authorization vs. Capture: What Is the Difference?
 
 When you pay by card online, the payment may be approved immediately, but the merchant might not collect the funds at that exact moment. This happens because card payments can involve two separate stages: **authorization** and **capture**.
 

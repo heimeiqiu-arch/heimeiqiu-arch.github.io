@@ -7,8 +7,6 @@ categories: ["Thanh toán quốc tế"]
 tags: [ "vận chuyển quốc tế", "thuế nhập khẩu", "phí hải quan", "thanh toán trực tuyến"]
 ---
 
-# Cách thanh toán phí vận chuyển quốc tế và thuế nhập khẩu khi mua hàng từ nước ngoài
-
 Mua hàng từ nước ngoài ngày càng phổ biến nhờ sự phát triển của thương mại điện tử và dịch vụ vận chuyển quốc tế. Người mua có thể đặt sản phẩm từ nhiều quốc gia khác nhau và nhận hàng tại địa chỉ của mình mà không cần trực tiếp đến cửa hàng.
 
 Tuy nhiên, chi phí thực tế không phải lúc nào cũng chỉ bao gồm giá sản phẩm và phí giao hàng ban đầu. Trong một số trường hợp, người nhận còn phải thanh toán thêm thuế nhập khẩu, thuế giá trị gia tăng, phí xử lý hải quan hoặc các khoản phí dịch vụ khác.

@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# How to Handle Currency Differences When Invoicing Overseas Clients
-
 Freelancers who work with international clients often need to decide which currency to use when quoting prices and issuing invoices.
 
 A designer may price projects in USD, receive payments in EUR, and maintain personal or business accounts in another currency. A consultant may agree on a fixed project fee but discover that the final amount received is different because of exchange-rate movements and transfer fees.

@@ -17,7 +17,6 @@ tags:
   - currency exchange
   - international transactions
 ---
-# How Currency Conversion Works With Virtual Cards for International Payments
 
 Using a virtual card for an international purchase can be convenient, but currency conversion can sometimes make the final amount different from the price shown by the merchant.
 

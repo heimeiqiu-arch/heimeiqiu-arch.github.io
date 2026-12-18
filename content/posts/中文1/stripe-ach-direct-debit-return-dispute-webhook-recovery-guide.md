@@ -16,8 +16,6 @@ keywords:
   - ACH PaymentIntent webhook
 ---
 
-# Stripe ACH Direct Debit 退回与争议：异步失败、Webhook 和补款对账
-
 ACH Direct Debit 和银行卡付款的状态节奏不同。客户提交银行账户付款后，银行网络仍需要时间处理；PaymentIntent 可能先处于 processing，再转为成功或失败。之后如果银行退回款项，或客户提出与扣款相关的争议，商户又会收到后续状态变化。若系统在客户刚提交付款时就发货，或者把所有失败都叫作“银行争议”，订单、余额和客服信息就容易互相矛盾。
 
 正确做法是把付款的异步处理、银行退回和正式争议分开管理。每一种状态都要能追溯到 PaymentIntent、Charge、Dispute、订单和 webhook 事件。本文提供状态设计和补款流程建议，不替代具体 NACHA 规则或 Stripe 账户条款；退回原因、截止时间和可采取的动作，应以 Stripe 当前对象记录和官方地区规则为准。

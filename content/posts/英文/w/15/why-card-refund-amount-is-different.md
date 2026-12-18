@@ -13,8 +13,6 @@ tags:
   - payment fees
 ---
 
-# Why Is My Card Refund Amount Different from the Original Payment?
-
 You return an item, cancel a service or receive confirmation that a merchant has issued a refund. But when the money appears in your account, the amount is different from what you originally paid.
 
 This can be confusing, particularly when the merchant says the refund has been processed. There are several possible explanations, including partial refunds, adjustments to the order, currency conversion and differences in how the original payment and refund are displayed.

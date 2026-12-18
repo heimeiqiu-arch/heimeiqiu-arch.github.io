@@ -7,8 +7,6 @@ tags: [ "iDEAL", "SEPA Direct Debit", "SetupIntent"]
 keywords: ["Stripe iDEAL 保存银行账户", "iDEAL SEPA Direct Debit", "Stripe SetupIntent mandate", "SEPA 扣款授权", "generated_sepa_debit"]
 ---
 
-# Stripe 用 iDEAL 保存银行账户并开通 SEPA Direct Debit：SetupIntent 流程
-
 iDEAL 适合顾客逐笔在银行或钱包界面确认付款，但它本身是一次性支付方式，顾客每次付款都需要再次认证。如果业务需要在顾客授权后通过 SEPA Direct Debit 收取后续款项，可以使用 Stripe 提供的 iDEAL 账户设置流程：顾客先通过 iDEAL 验证银行账户并同意 SEPA 扣款授权，Stripe 再生成可用于 SEPA Direct Debit 的 PaymentMethod。
 
 这个流程不能简化成“保存一次 iDEAL”。需要使用 SetupIntent 跟踪银行跳转和授权状态，向客户展示合规的 mandate 文案，并等待服务器端事件确认设置成功。本文介绍流程设计、授权信息、后续扣款和测试排查。

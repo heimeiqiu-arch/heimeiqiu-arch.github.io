@@ -8,8 +8,6 @@ categories: ["支付开发"]
 draft: false
 ---
 
-# Stripe 测试付款在正式 Dashboard 看不到怎么办？Sandbox 与 Live 排查
-
 开发者完成一笔 Stripe 测试付款后，进入正式 Dashboard 却找不到交易，容易以为 Stripe 没有记录付款。实际常见情况是测试和实时数据本来就相互隔离；测试环境中创建的 PaymentIntent、Customer、Subscription 或 Checkout Session 不会自动出现在正式环境。反过来，正式交易也不会出现在测试环境中。
 
 Stripe 目前提供多种测试环境，包括现有账户中可能仍显示的 Test mode sandbox，以及一般 Sandboxes。Stripe 官方帮助中心说明，Sandbox 可用于在不移动真实资金、不影响实时数据的情况下测试集成；一般 Sandbox 有各自独立的数据、API 密钥、设置和权限。旧 Test mode sandbox 与实时模式共享部分设置和访问行为，具体账户界面会因 Stripe 账户情况而不同。

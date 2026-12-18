@@ -14,8 +14,6 @@ tags:
 description: "Learn how to use a virtual card at Sephora, what can cause a payment decline, how billing addresses and refunds work, and what to check before placing an order."
 ---
 
-# Does Sephora Accept Virtual Cards? Online Checkout Guide
-
 If you want to buy skincare, makeup, fragrance, or beauty gifts from Sephora, you may be wondering whether you can pay with a virtual card instead of a physical card.
 
 **A virtual card may work at Sephora when it is supported by the card issuer and accepted by the checkout system. However, acceptance is not guaranteed for every virtual card or transaction.** The result can depend on the card network, issuing country, billing details, available balance, and Sephora's current payment rules.

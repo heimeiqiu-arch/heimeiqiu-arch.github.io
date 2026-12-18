@@ -18,7 +18,6 @@ tags:
   - expense management
   - online business payments
 ---
-# Virtual Cards for Managing Business Software Costs: A Practical Guide
 
 Business software has become a major part of modern operating expenses. Companies use online tools for communication, project management, customer relationship management, accounting, marketing, design, cloud computing, and automation.
 

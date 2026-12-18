@@ -15,8 +15,6 @@ tags:
   - Payment Troubleshooting
 ---
 
-# Does Sony Accept Virtual Cards? Online Store Payment Guide
-
 If you are shopping for Sony headphones, cameras, televisions, audio equipment, or other electronics, you may want to use a virtual card at checkout. Virtual cards can make it easier to manage online spending, but whether one works depends on the merchant's payment options and the issuer's rules.
 
 **A virtual card may work for an eligible Sony Store purchase if the local store accepts its card network and the issuer approves the transaction. However, acceptance is not guaranteed for every virtual card, country, or order.**

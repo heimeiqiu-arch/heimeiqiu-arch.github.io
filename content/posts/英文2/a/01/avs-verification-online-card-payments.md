@@ -15,7 +15,6 @@ tags:
   - billing address
   - card security
 ---
-# AVS Verification Explained: Why Your Online Card Payment May Be Declined
 
 You enter your card details, click the payment button, and suddenly the transaction is declined.
 

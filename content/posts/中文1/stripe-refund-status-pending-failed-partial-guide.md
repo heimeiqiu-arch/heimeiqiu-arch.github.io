@@ -16,8 +16,6 @@ keywords:
   - refund.updated webhook
 ---
 
-# Stripe Refund 状态怎么看？Pending、Failed、部分退款与客户通知
-
 客户提交退款申请后，商家通常会先在 Stripe Dashboard 或 API 中创建 Refund。创建成功并不等于客户银行已经显示退款，也不一定意味着整笔付款都已退款。不同支付方式的退款处理速度和状态变化不同，退款对象还可能经历 pending、成功或失败。若商家把“退款请求已提交”直接显示成“退款已到账”，容易引发客户投诉和财务差异。
 
 本文说明 Stripe Refund 的基本对象关系、常见状态、部分退款、Webhook 同步与对账策略。银行入账时间取决于支付方式和金融机构；Stripe 对退款的处理方式也可能随国家和支付渠道不同。请以 Refund 对象当前状态、Dashboard 显示和相关支付方式的官方文档为准。

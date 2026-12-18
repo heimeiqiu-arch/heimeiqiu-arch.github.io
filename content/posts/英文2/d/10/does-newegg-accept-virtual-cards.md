@@ -14,8 +14,6 @@ tags:
   - payment troubleshooting
 ---
 
-# Does Newegg Accept Virtual Cards? Online Payment Guide
-
 If you want to buy a laptop, computer component, monitor, storage device, or other electronics from Newegg, you may be wondering whether you can pay with a virtual card. The answer depends on the payment options available for your order, the type of card you have, and the issuer's authorization rules.
 
 A virtual card gives you payment details digitally, which can be useful for online purchases. However, having a Visa or Mastercard logo does not guarantee that every merchant or transaction will accept the card.

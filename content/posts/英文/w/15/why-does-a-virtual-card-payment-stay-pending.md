@@ -16,7 +16,6 @@ tags:
   - payment processing
   - payment status
 ---
-# Why Does a Virtual Card Payment Stay Pending? Common Causes and Solutions
 
 When using a virtual card for an online purchase, subscription, or digital service, the transaction may sometimes appear as **pending** instead of completed or declined.
 

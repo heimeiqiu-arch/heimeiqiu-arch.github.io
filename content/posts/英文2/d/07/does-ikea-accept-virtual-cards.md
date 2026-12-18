@@ -14,8 +14,6 @@ tags:
   - payment troubleshooting
 ---
 
-# Does IKEA Accept Virtual Cards? Online Payment Guide
-
 If you are buying furniture, lighting, kitchen accessories, storage products, or home decorations from IKEA, you may be wondering whether you can pay with a virtual card.
 
 The answer depends on the IKEA website or store you use, the payment methods offered for your purchase, and the rules attached to your card. A virtual card may work for an eligible online order, but acceptance is not guaranteed for every card, country, or purchase method.

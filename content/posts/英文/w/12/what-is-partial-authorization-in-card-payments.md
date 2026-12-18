@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is Partial Authorization in Card Payments?
-
 A customer makes a purchase, but the available balance on their payment card is lower than the purchase amount. Instead of simply approving or declining the full transaction, a payment system may return an approval for only part of the requested amount.
 
 This is known as **partial authorization**.

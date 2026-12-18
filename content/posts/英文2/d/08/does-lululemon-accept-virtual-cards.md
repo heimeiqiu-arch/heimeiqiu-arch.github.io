@@ -13,8 +13,6 @@ tags:
 description: "Learn what affects virtual card acceptance at Lululemon, how to check payment compatibility, and what to do when an order is declined."
 ---
 
-# Does Lululemon Accept Virtual Cards? What Shoppers Should Know
-
 If you are ordering leggings, yoga clothing, running gear, or accessories from Lululemon, you may prefer to pay with a virtual card instead of entering the details of a physical card.
 
 **A virtual card may work for a Lululemon purchase when the relevant checkout supports its card network and the issuer permits the transaction. Acceptance is not guaranteed for every card, region, or order.** Payment options can differ between markets and checkout channels. Check the payment methods displayed on the official Lululemon website or app for your region.

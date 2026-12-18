@@ -19,7 +19,6 @@ tags:
   - digital payments
   - expense management
 ---
-# Virtual Cards for Business Software Subscriptions: How to Manage Recurring Costs
 
 Business software has become an essential part of daily operations. Companies use online services for communication, project management, accounting, marketing, customer management, cloud computing, design, and many other functions.
 

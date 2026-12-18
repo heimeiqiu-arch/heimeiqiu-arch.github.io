@@ -15,8 +15,6 @@ tags:
   - Payment Troubleshooting
 ---
 
-# Does Lenovo Accept Virtual Cards? Online Payment and Troubleshooting
-
 If you are planning to buy a Lenovo ThinkPad, Yoga laptop, desktop computer, monitor, or accessory, you may be wondering whether a virtual card can be used at checkout.
 
 **A virtual card may work for an eligible Lenovo online-store purchase if the regional store accepts its card network and the issuer authorises the transaction. Acceptance is not guaranteed for every virtual card, country, or order type.**

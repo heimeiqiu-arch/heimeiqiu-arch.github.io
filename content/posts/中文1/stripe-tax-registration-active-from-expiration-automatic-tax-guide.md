@@ -7,8 +7,6 @@ tags: [ "Stripe Tax", "Tax Registration", "自动计税"]
 keywords: ["Stripe Tax Registration", "Stripe 税务登记 expires_at", "active_from Stripe Tax", "Stripe 自动计税登记地区", "Stripe Tax Registration 管理"]
 ---
 
-# Stripe Tax Registration 地区注册管理：active_from、expires_at 与自动计税
-
 Stripe Tax 能根据交易和客户地点计算税款，但自动计算并不意味着商家在所有地区都已经登记收税。税务 Registration 用来记录商家在哪些司法辖区有收税登记，以及该登记从何时开始生效、何时结束。对于使用自动计税的结账、订阅和发票流程，登记信息会影响 Stripe Tax 是否在相应地区计算并收取税款。实现时应把“法律上的注册决定”“Stripe 中的登记配置”和“每笔交易的计算结果”分开管理。
 
 Stripe Tax Registration 对象支持 active_from 和 expires_at 等字段。注册创建后不能简单删除；若要结束登记，需要更新其 expires_at。没有设置到期时间的注册会持续有效。Dashboard 添加登记后，Stripe Tax 才能依据相应配置在该司法辖区进行计算；是否需要登记和何时开始收税仍取决于商家的实际义务，Stripe Tax 阈值提示不能取代专业判断。[Tax Registration 更新 API](https://docs.stripe.com/api/tax/registrations/update)；[Stripe Tax 注册与计算说明](https://docs.stripe.com/tax)。

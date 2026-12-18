@@ -13,8 +13,6 @@ tags:
   - "Developer Tools"
 ---
 
-# Can You Use a Virtual Card for GitHub Copilot?
-
 If you want to pay for GitHub Copilot without using your main bank card, a virtual card may be worth considering. It can help separate developer-tool spending from other purchases, but whether it works depends on GitHub's available payment methods, your account's billing setup, and the card issuer's restrictions.
 
 Start by checking the payment options in your GitHub billing settings. Payment methods can differ by location, plan, and whether the subscription is managed by an individual or an organization.

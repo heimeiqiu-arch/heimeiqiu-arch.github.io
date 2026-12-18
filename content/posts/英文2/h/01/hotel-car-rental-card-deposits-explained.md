@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["hotel card deposit", "car rental deposit", "card authorisation hold", "available balance"]
 ---
 
-# Hotel and Car Rental Card Deposits: Holds, Charges, and Refunds Explained
-
 When checking into a hotel or collecting a rental car, you may be asked to provide a payment card even if you have already paid for the booking.
 
 The merchant may place a temporary authorisation hold to cover potential additional costs, such as room service, fuel, tolls, damage, or other charges permitted by the agreement.

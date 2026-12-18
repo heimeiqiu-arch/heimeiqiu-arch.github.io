@@ -17,7 +17,6 @@ tags:
   - online payments
   - card security
 ---
-# Virtual Card Payment Verification: Why Some Online Transactions Need Extra Checks
 
 Online card payments are not always completed immediately after entering card details. Some transactions require an additional verification step before the payment can be approved.
 

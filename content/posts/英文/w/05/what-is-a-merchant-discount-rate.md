@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# What Is a Merchant Discount Rate (MDR)?
-
 When a business accepts a card payment, the amount it receives may be lower than the amount the customer paid. The difference can include fees charged for accepting and processing the transaction. One term used to describe this overall cost is the **merchant discount rate**, commonly shortened to MDR.
 
 ## What Does Merchant Discount Rate Mean?

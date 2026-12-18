@@ -14,8 +14,6 @@ tags:
 description: "Find out how to check virtual card compatibility at CVS, what to verify before ordering, and how to troubleshoot online payment issues."
 ---
 
-# Does CVS Accept Virtual Cards? Online Payment Guide
-
 If you shop at CVS for personal-care products, household items, beauty products, or other everyday essentials, you may wonder whether you can pay with a virtual card.
 
 Virtual cards provide digital payment details that can be convenient for eligible online purchases. However, a virtual card is not automatically accepted by every retailer or checkout system. Whether it works at CVS depends on the payment methods available for your order, the card's restrictions, and the issuer's authorization decision.

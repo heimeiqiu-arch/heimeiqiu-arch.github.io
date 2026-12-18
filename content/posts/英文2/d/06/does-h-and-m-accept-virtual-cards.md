@@ -14,8 +14,6 @@ tags:
 description: "Find out what to check before using a virtual card at H&M, including regional checkout rules, billing details, payment declines, pending orders, and refunds."
 ---
 
-# Does H&M Accept Virtual Cards? Online Payment Guide
-
 If you want to shop for clothing, shoes, accessories, or home products from H&M, you may be wondering whether you can pay online with a virtual card.
 
 **A virtual card may work for an eligible H&M purchase when the regional checkout supports its payment network and the card issuer permits the transaction.** However, acceptance is not guaranteed for every card, country, or order.

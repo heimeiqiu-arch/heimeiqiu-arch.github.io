@@ -7,8 +7,6 @@ tags: [ "ACSS", "加拿大预授权借记", "银行付款"]
 keywords: ["Stripe ACSS Direct Debit", "加拿大预授权借记 Stripe", "PAD mandate", "ACSS 付款延迟", "ACSS 退款争议"]
 ---
 
-# Stripe 加拿大预授权借记 ACSS：账户验证、延迟付款和争议退款
-
 Stripe 的 Canadian pre-authorized debit（PAD）通过加拿大的 Automated Clearing Settlement System（ACSS）从客户银行账户扣款，适用于加拿大客户的银行借记付款。它可以用于一次性和定期扣款，但付款确认不是即时的。银行账户验证、mandate 授权、扣款提交和最终成功可能横跨数个工作日。
 
 接入 ACSS 时，商户最需要提前设计三个环节：确认客户银行账户支持的币种、在扣款前取得符合规则的 mandate，以及在支付最终确认前控制履约。退款同样需要小心，因为 Stripe 退款会作为单独的入账发送给客户，并不撤销原始扣款；客户也可能同时向银行提出争议，造成双重返还。

@@ -9,7 +9,6 @@ draft: false
 categories:
   - Card Payments
 ---
-# What Is a Card BIN? Understanding the First Digits of a Card Number
 
 When you enter a payment card online, the merchant may use information from the beginning of the card number to help identify the payment card and route the transaction.
 

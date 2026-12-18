@@ -16,8 +16,6 @@ tags:
   - card compatibility
 ---
 
-# Why Some Virtual Cards Work Online but Fail at Certain Merchants
-
 A virtual card can work successfully on one website and still be declined by another. This can be confusing, especially when the card has enough balance and the card details appear to be correct.
 
 The reason is that online card payments involve more than the card number itself. Merchants, payment processors, card networks, issuers, verification systems, and transaction rules can all influence whether a payment is approved.

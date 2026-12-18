@@ -15,8 +15,6 @@ tags:
   - virtual card acceptance
 ---
 
-# Using a Virtual Card for Hotel Bookings: Deposits, Holds, and Check-In
-
 A virtual card can be convenient when booking a hotel online. It lets you pay without entering the details of your physical card, and it can help separate travel expenses from everyday spending.
 
 However, **a card that works for an online reservation may not be accepted for every payment or deposit at the hotel itself**. The distinction matters when a property requires a security deposit, verifies the original payment method, or asks guests to present a physical card at check-in.

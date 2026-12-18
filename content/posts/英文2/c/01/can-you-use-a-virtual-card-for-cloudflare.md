@@ -13,8 +13,6 @@ tags:
   - "Payment Troubleshooting"
 ---
 
-# Can You Use a Virtual Card for Cloudflare? Payment and Renewal Guide
-
 Cloudflare provides services used for website security, DNS, performance, domain-related products, and developer infrastructure. If you want to pay for a Cloudflare plan without using your everyday bank card, you may be considering a virtual card.
 
 **A virtual card may work if Cloudflare offers a compatible payment option for your account and the issuer approves the charge.** Acceptance is not guaranteed for every country, product, account, or card. Check the payment methods shown in your Cloudflare dashboard and confirm the card's restrictions before relying on it for a renewal.

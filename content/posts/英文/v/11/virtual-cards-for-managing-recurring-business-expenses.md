@@ -18,7 +18,6 @@ tags:
   - digital payments
   - payment tracking
 ---
-# Virtual Cards for Managing Recurring Business Expenses
 
 Recurring expenses are a normal part of running an online business. Software subscriptions, cloud services, advertising platforms, website hosting, communication tools, and other digital services may generate automatic charges every month or year.
 

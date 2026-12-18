@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Guides
 ---
-# What Is a Payment Statement Descriptor?
 
 Have you ever checked your bank statement and found a card transaction with a business name you did not immediately recognize? The purchase may be legitimate, but the name displayed on the statement can look different from the website or brand you remember.
 

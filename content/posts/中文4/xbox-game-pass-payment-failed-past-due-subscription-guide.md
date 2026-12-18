@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Xbox Game Pass", "微软订阅", "付款失败", "逾期账单"]
 ---
 
-# Xbox Game Pass付款失败怎么办：先核对微软账户的订阅账单
-
 Xbox Game Pass续费失败、订阅显示逾期，或玩家无法再次购买套餐时，问题可能出在Microsoft账户的付款方式、尚未支付的订阅余额、账户状态或Xbox服务限制。只换一张卡不一定就能恢复订阅，因此应先进入微软官方账户页面检查具体的订阅和付款提示。
 
 Xbox Game Pass订阅通过Microsoft账户管理。Microsoft官方支持页面建议，对于无法购买的情况，检查Payment options页面中的银行卡资料、Services & subscriptions页面是否有逾期订阅付款，并确认Microsoft账户或Xbox账户没有被暂时限制。不同地区的订阅计划、付款方式、税费和可购买选项可能不同，请以登录账户后的实际页面为准。

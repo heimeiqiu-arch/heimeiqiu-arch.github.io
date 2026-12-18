@@ -14,8 +14,6 @@ tags:
 description: "Find out whether a virtual card may work for Zoom subscriptions, what to check before renewal, and how to troubleshoot declined payments and billing problems."
 ---
 
-# Does Zoom Accept Virtual Cards?
-
 If you use Zoom for online meetings, webinars, remote work, or business communication, you may be wondering whether a virtual card can pay for a paid Zoom plan.
 
 **A virtual card may work for Zoom when a compatible payment method is available for your account and the issuer approves the transaction. However, acceptance depends on your billing arrangement, region, card restrictions, and subscription requirements.**

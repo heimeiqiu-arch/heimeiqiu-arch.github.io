@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["partial capture", "card authorization", "card payments", "payment processing"]
 ---
 
-# What Is a Partial Capture in Card Payments?
-
 Have you ever noticed that a merchant initially authorised one amount but later completed a transaction for a smaller amount? This can happen when the merchant uses a payment process known as **partial capture**.
 
 Partial capture is used in certain payment environments when a merchant wants to complete a charge for less than the amount originally authorised. It is different from splitting a purchase into several separate payments, and it does not always produce the same result across payment providers.

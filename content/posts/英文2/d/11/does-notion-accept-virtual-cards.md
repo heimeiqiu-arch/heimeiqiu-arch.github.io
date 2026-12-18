@@ -14,8 +14,6 @@ tags:
 description: "Learn whether Notion may accept virtual cards, how to update a subscription payment method, and how to troubleshoot declined charges and renewal problems."
 ---
 
-# Does Notion Accept Virtual Cards?
-
 If you use Notion for notes, project management, documentation, or team collaboration, you may want to pay for a paid plan with a virtual card.
 
 **A virtual card may work for Notion when the payment method is available for your account and the issuer approves the transaction.** The result depends on the billing setup, region, card restrictions, and whether the payment is a one-time charge or part of a recurring subscription.

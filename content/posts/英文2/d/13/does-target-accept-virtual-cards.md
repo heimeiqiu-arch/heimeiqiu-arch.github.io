@@ -14,8 +14,6 @@ tags:
   - payment troubleshooting
 ---
 
-# Does Target Accept Virtual Cards? Online Payment Guide
-
 If you want to shop at Target without entering the details of your everyday payment card, you may be wondering whether a virtual card will work. The answer depends on the type of virtual card you have, the checkout method, and the payment options available for your order.
 
 A virtual card is a payment card whose details are provided digitally rather than through a traditional physical card. Depending on the issuer, it may have a card number, expiration date, and security code that can be used for eligible online transactions.

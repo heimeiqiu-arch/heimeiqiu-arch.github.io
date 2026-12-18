@@ -8,7 +8,7 @@ tags: ["Airbnb房东", "民宿收款", "提现排障"]
 categories: ["支付指南"]
 ---
 
-# Airbnb 房东提现不到账怎么办？先看 Earnings Dashboard
+## Airbnb 房东提现不到账怎么办？先看 Earnings Dashboard
 
 Airbnb 房东发现订单已入住但银行没收到款时，首先要区分 Airbnb 尚未释放 payout（房东收款）、收款渠道正在处理，还是银行尚未入账。Airbnb 官方说明，收款时点取决于预订类型、住宿长度、房东收款计划、收款方式处理时间以及是否为新房东。请在 Earnings Dashboard（收入面板）查看具体 payout 状态，不要只依据入住日或客人付款日推断银行到账日。
 

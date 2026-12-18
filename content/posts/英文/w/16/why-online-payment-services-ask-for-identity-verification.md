@@ -14,8 +14,6 @@ tags:
   - KYC
 ---
 
-# Why Do Online Payment Services Ask for Identity Verification?
-
 When registering for a payment service or using certain financial features, you may be asked to verify your identity. The process may involve confirming your name, address, date of birth, or identity documents. Requirements vary by service, country, product, and the activity you want to perform.
 
 ## What is identity verification?

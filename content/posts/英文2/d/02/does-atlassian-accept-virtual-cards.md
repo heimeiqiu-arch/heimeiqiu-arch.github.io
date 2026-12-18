@@ -15,8 +15,6 @@ tags:
 description: "Learn whether Atlassian may accept virtual cards for Jira and Confluence subscriptions, how to review billing settings, and how to troubleshoot declined payments."
 ---
 
-# Does Atlassian Accept Virtual Cards?
-
 Atlassian provides collaboration and project-management products such as Jira and Confluence. If your team pays for one of these products, you may be wondering whether a virtual card can be used for a subscription.
 
 **A virtual card may work for an Atlassian subscription when the payment method is available for the billing account and the issuer approves the transaction.** Acceptance depends on the billing arrangement, region, card restrictions, product plan, and whether recurring payments are supported.

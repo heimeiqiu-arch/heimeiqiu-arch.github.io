@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is a No-Show Transaction in Card Payments?
-
 A customer books a hotel room or another guaranteed reservation but does not arrive.
 
 Depending on the booking terms, the merchant may be entitled to charge a cancellation penalty or no-show fee.

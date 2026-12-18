@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# How to Pay International Contractors Without Losing Track of Expenses
-
 Businesses increasingly work with contractors in different countries. A company may hire a designer in Europe, a developer in Asia, and a marketing specialist in North America.
 
 This arrangement gives businesses access to a wider talent pool, but it also creates payment administration challenges.

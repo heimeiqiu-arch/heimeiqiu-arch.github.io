@@ -18,7 +18,6 @@ tags:
   - virtual card management
   - online spending
 ---
-# Virtual Card Transaction History: How to Track and Understand Your Payments
 
 When a virtual card is used for online purchases, subscriptions, software services, or international transactions, keeping track of payment activity becomes increasingly important.
 

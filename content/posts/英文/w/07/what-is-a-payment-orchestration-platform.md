@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Guides
 ---
-# What Is a Payment Orchestration Platform? A Practical Guide
 
 Businesses that accept online payments may work with several payment providers, card processors, alternative payment methods, and fraud-prevention services. Managing each integration separately can become complicated as transaction volume and geographic reach grow.
 

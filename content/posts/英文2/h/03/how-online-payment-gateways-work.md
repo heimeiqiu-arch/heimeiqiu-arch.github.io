@@ -14,7 +14,6 @@ tags:
   - ecommerce payments
   - virtual card
 ---
-# How Online Payment Gateways Work: A Simple Guide to Card Payments
 
 When you pay for something online, the transaction may appear to happen in just a few seconds.
 

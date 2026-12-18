@@ -13,8 +13,6 @@ tags:
   - "Billing Troubleshooting"
 ---
 
-# Can You Use a Virtual Card for AWS Payments? Billing Guide
-
 Amazon Web Services (AWS) charges customers for cloud infrastructure, storage, databases, developer tools, and other services. If you prefer not to use your everyday bank card for cloud spending, you may wonder whether a virtual card can be used to pay AWS bills.
 
 **A virtual card may work if AWS offers a compatible payment method for your account and the issuer approves the transaction.** Acceptance is not guaranteed for every region or account. Check the payment options in your own AWS Billing console before relying on a particular card.

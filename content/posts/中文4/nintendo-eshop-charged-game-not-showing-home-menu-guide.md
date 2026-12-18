@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Nintendo eShop", "Nintendo Switch", "数字购买", "游戏下载", "购买历史"]
 ---
 
-# Nintendo eShop付款成功但游戏没出现在主菜单怎么办？
-
 Nintendo eShop购买游戏或DLC后，银行账单出现扣款，Nintendo Switch主菜单却看不到游戏，先要确认购买记录是否对应当前Nintendo Account、内容是否已经完成下载，以及商品是不是预购或虚拟游戏卡。Nintendo官方支持建议，先在购买历史中确认该账号是否购买了游戏；如果已购买但没有出现在HOME菜单，再按官方步骤检查下载和主机状态。
 
 “付款渠道显示收费”“Nintendo购买记录存在”和“游戏已下载并显示在主菜单”是不同步骤。先核对订单和账号，再判断需要重新下载、等待预购预载，还是联系Nintendo支持。

@@ -13,8 +13,6 @@ tags:
   - Online Payments
 ---
 
-# Can You Use a Virtual Card to Pay University Tuition?
-
 A virtual card may be usable for university tuition if the university's payment system accepts the card type and the issuer approves the transaction. However, tuition payments are often subject to specific rules, and not every university accepts every card.
 
 Before attempting a payment, check the university's official fee-payment instructions. The institution may limit the accepted card networks, reject certain prepaid or corporate cards, impose transaction limits, or direct international students to a separate payment provider.

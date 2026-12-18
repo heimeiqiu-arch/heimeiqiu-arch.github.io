@@ -14,8 +14,6 @@ tags:
 description: "Learn how to check virtual-card compatibility with Airtable, prepare for recurring subscription charges, and resolve common billing problems."
 ---
 
-# Does Airtable Accept Virtual Cards? Subscription Payment Guide
-
 Airtable combines spreadsheet-style organization with databases, workflows, and collaborative tools. Teams may use it to manage projects, customer information, inventory, content calendars, or internal operations. If you pay for an Airtable plan, you may want to use a virtual card to separate software expenses or control recurring charges.
 
 Whether a virtual card can be used depends on the payment methods available to your Airtable account and the rules applied by the card issuer. Some virtual cards are suitable for recurring subscriptions, while others have restrictions that can prevent an initial payment or a later renewal.

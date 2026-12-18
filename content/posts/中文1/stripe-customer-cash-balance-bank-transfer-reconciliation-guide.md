@@ -7,8 +7,6 @@ tags: [ "Customer Cash Balance", "银行转账", "Invoice"]
 keywords: ["Stripe Customer Cash Balance", "Stripe 银行转账对账", "cash_balance.funds_available", "customer_balance_transaction", "Invoice 自动核销"]
 ---
 
-# Stripe Customer Cash Balance 银行转账对账：资金到账与发票核销
-
 面向企业客户或大额订单时，银行转账可能比银行卡更适合付款。Stripe Customer Cash Balance 可以为 Customer 维护按币种区分的客户现金余额，并在资金到账后根据设置自动或手动与未结发票核销。接入时要区分客户的现金资金余额与一般客户信用余额：前者涉及银行转账资金入账和余额可用情况；后者通常是商家授予的账户 credit，用于抵扣未来发票。两者名称相似、对象和资金来源不同，不应在账务中混为一谈。
 
 Stripe 的 Cash Balance 对象包含客户当前可用余额和余额设置；资金有变动时可以通过相关 webhook 获知，例如 cash_balance.funds_available 表示客户现金余额出现可用资金，customer_cash_balance_transaction.created 则记录一笔客户现金余额交易。余额与发票抵扣情况还应结合 Invoice 的 amount_due、amount_paid、amount_remaining、paid 和 ending_balance 等字段核对。[Cash Balance API 对象](https://docs.stripe.com/api/cash_balance/object)；[Stripe 事件类型](https://docs.stripe.com/api/events/types)；[Customer Cash Balance Transactions](https://docs.stripe.com/api/customer_balance_transactions/list)。

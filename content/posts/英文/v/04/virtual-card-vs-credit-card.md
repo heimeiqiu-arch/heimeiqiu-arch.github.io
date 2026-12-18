@@ -14,7 +14,6 @@ tags:
   - subscription payments
   - digital payments
 ---
-# Virtual Card vs Credit Card: Understanding the Key Differences
 
 Virtual cards and credit cards are often mentioned together when discussing online payments, but they describe different aspects of a payment card.
 

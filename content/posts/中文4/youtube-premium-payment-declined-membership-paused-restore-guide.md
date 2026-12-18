@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["YouTube Premium", "订阅付款", "扣款失败", "会员暂停", "Google Pay"]
 ---
 
-# YouTube Premium续费扣款失败怎么办？先看会员处于哪个阶段
-
 YouTube Premium或YouTube Music Premium自动续费失败后，Google可能会发邮件和应用内提醒，让你修复付款方式。若银行卡过期、账单邮编不匹配、可用余额不足、银行限制线上或国际交易，会员扣款可能无法完成。先登录购买订阅时使用的Google账号，查看YouTube的Purchases and memberships和Google Pay中的付款提醒，再根据会员状态操作。
 
 YouTube官方帮助说明，收到付款失败通知后有3天时间处理付款问题，在此期间系统会定期重试；如果3天后仍未扣款，订阅会进入Paused状态30天，并在暂停期间定期重试，除非你取消订阅。更新付款信息后，会员通常会在下一次扣款尝试成功时恢复。具体状态以账户和所在地区页面为准，不要把暂停会员误认为已取消。

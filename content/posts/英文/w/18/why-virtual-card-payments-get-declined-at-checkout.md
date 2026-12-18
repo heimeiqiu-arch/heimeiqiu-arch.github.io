@@ -17,7 +17,6 @@ tags:
   - payment errors
   - card payment issues
 ---
-# Why Do Virtual Card Payments Get Declined at Checkout? A Practical Guide
 
 A virtual card can make online payments convenient, but sometimes a transaction is declined when you reach the checkout page. The card may appear active, have enough available balance, and still fail when the payment is submitted.
 

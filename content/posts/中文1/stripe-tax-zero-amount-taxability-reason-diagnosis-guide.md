@@ -7,8 +7,6 @@ tags: ["Stripe Tax", "taxability_reason", "Reverse Charge", "税务排查", "发
 keywords: ["Stripe Tax 零税", "taxability_reason", "not_collecting Stripe Tax", "reverse_charge Stripe", "Stripe Tax 注册排查"]
 ---
 
-# Stripe Tax 零税额排查：taxability_reason、未注册与 Reverse Charge
-
 Stripe Tax 计算得到零税额，不一定意味着税务计算失败，也不一定说明该笔交易在法律上完全免税。可能的原因包括商家尚未在该客户所在地完成税务注册、商品税码被设置为不征税、客户符合免税条件、交易适用 reverse charge、所在地或产品不受支持，或者当地确实没有应缴税款。
 
 Stripe Tax 在结果中返回 `taxability_reason`，用来解释某个税额为什么为零或适用了何种税务处理。排查时应读取这一字段，并同时检查产品税码、客户地址、Customer 免税设置和账户注册情况，而不是只看 `amount_tax=0`。官方指南特别指出，`not_collecting` 可能表示未在当地注册，也可能表示商品使用了不征税税码 `txcd_00000000`；必须进一步区分。[Stripe Tax 零税额与 Reverse Charge 指南](https://docs.stripe.com/tax/zero-tax)；[Invoice Line Item taxability_reason](https://docs.stripe.com/api/invoice-line-item/object)。

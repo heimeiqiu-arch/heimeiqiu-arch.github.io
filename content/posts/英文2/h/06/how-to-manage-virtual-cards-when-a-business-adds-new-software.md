@@ -18,7 +18,6 @@ tags:
   - online payments
   - digital expense management
 ---
-# How to Manage Virtual Cards When a Business Adds New Software
 
 Businesses regularly add new software as their teams, projects, and operational requirements grow. A company may introduce a new accounting platform, marketing tool, cloud service, AI application, or project management system within a few weeks.
 

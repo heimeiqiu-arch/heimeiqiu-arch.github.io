@@ -14,8 +14,6 @@ tags:
 description: "Understand what ClickUp does, how to compare its plans, and what to check before paying for a subscription online."
 ---
 
-# What Is ClickUp? Features, Pricing, and Online Payment Options
-
 ClickUp is a work-management platform that brings tasks, project planning, documents, goals, and team collaboration into one workspace. It can help individuals and teams organize projects without spreading every update across separate apps.
 
 ## What can you do with ClickUp?

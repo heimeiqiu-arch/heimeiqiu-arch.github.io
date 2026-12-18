@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# What Is a Card Authorization Response Code?
-
 When a customer pays by card, the checkout system usually receives a response indicating whether the authorization request was approved, declined, or could not be completed.
 
 Behind that result is a structured message that may include a **card authorization response code**.

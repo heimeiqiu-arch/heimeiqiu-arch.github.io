@@ -13,8 +13,6 @@ tags:
   - payment security
 ---
 
-# Why Is the Merchant Name on My Card Statement Different?
-
 Have you ever bought something online and later noticed that the name on your card statement does not match the website you visited? This can be confusing, especially when you are trying to identify a subscription payment.
 
 A different merchant name does not automatically mean that your card has been used fraudulently. There are several legitimate reasons why the name displayed by your bank may differ from the brand you recognise.

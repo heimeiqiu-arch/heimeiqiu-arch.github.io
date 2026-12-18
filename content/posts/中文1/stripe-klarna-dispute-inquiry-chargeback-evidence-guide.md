@@ -7,8 +7,6 @@ tags: [ "Klarna", "争议处理", "退款"]
 keywords: ["Stripe Klarna 争议", "Klarna inquiry 21 天", "Klarna chargeback 证据", "Stripe Klarna 退款", "charge.dispute.funds_withdrawn"]
 ---
 
-# Stripe Klarna 争议处理：21 天询问期、证据提交和退款边界
-
 Klarna 争议的处理方式与银行卡拒付不完全相同。多数 Klarna 争议会先以 inquiry（询问或查询）形式出现，留给商户一段时间直接联系客户、解释订单或处理退货。若问题在规定期间内未解决，才会升级为 chargeback（拒付争议），届时资金可能被暂扣，商户也需要提交证据。最容易造成损失的错误，是把 inquiry 当成已经可以提交证据的拒付，或忽略它直到升级后才开始联系客户。
 
 本文说明 Klarna 争议的阶段、时限、退款边界和证据准备方式，并给出将 Webhook 接入客服工单的做法。不同原因码和例外情况可能有不同流程，处理每个案件时要查看 Stripe Dashboard 中的当前状态、截止日期和争议详情。

@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Instacart Shopper", "零工收入", "周结", "Direct Deposit", "Instant Cashout"]
 ---
 
-# Instacart Shopper周薪没到账，先确认是哪种付款方式
-
 Instacart Shopper完成批次后，如果银行账户没有看到收入，先确认你使用的是每周Direct deposit、Instant Cashout，还是Shopper Rewards Card自动入账。它们的结算时间、金额构成和收款账户并不相同。应用里显示收入，不一定代表这笔钱已经通过银行网络发出；银行也可能在收到付款后需要时间记账。
 
 Instacart官方说明，周度Direct deposit通常在周三至周五之间发放，结算的是前一周周一至周日提供服务的收入。符合条件的Shoppers也可以在配送后使用Instant Cashout，批次收入可较快提取，包含小费的完整收入则要等配送后一定时间。美国部分用户还可以选择Shopper Rewards Card并在每个批次后自动收到款项。实际选项和费用以你所在地区与Shopper应用页面为准。

@@ -13,8 +13,6 @@ tags:
   - Online Payments
 ---
 
-# Using a Virtual Card to Pay for Airline Tickets and Travel Extras
-
 Booking flights online is convenient, but the payment process can involve more than entering a card number. Airlines and travel booking platforms may check billing details, issuing country, authentication status, and eligibility for international transactions. Optional purchases such as baggage, seat selection, and ticket changes can also be processed differently from the original booking.
 
 A virtual card can be useful for eligible online travel purchases, particularly when you want to separate a transaction from your everyday spending. However, not every airline or booking platform accepts every virtual card, and some travel-related transactions have additional requirements.

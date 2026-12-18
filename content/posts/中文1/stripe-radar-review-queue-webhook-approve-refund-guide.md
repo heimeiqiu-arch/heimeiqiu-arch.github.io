@@ -7,8 +7,6 @@ tags: ["Stripe Radar", "Review", "Webhook", "欺诈管理", "支付运营"]
 keywords: ["Stripe Radar Review", "review.opened", "review.closed", "Stripe 人工审核队列", "Radar 退款标记欺诈"]
 ---
 
-# Stripe Radar Review 人工审核队列：状态同步、审批与退款处理
-
 自动风控可以评估大量交易，但有些订单仍需要人工结合业务背景判断。Stripe Radar Review 为支持的付款提供 Dashboard 审核队列，团队可查看交易风险线索和业务上下文，并决定批准、退款或退款并标记欺诈。它适合作为自动化风控之外的一层复核，尤其适用于金额较高、国家异常、客户信息可疑或需要人工确认的订单。[Stripe Review payments 指南](https://docs.stripe.com/radar/transaction-reviews)。
 
 一个重要的集成事实是：进入 Review 的付款通常已经成功处理，除非集成采用授权后稍后 capture 的方式。因此，“订单正在审核”不一定意味着款项仍未扣取；批准、拒绝、退款和后续履约是不同的业务动作。平台若只保存一个 `review_status` 并把它当成支付状态，容易造成已退款订单仍发货、已经收款订单被误当未付款等问题。

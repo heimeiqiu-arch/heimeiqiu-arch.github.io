@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["card account updater", "expired card", "saved card payments", "recurring payments"]
 ---
 
-# What Is a Card Account Updater? How Saved Payments Stay Current
-
 You replace an expired card, update the payment details in a few accounts, and assume every other saved payment will stop working. Later, a subscription you forgot about may still renew successfully.
 
 One possible reason is a **card account updater** service. Depending on the card network, issuer, merchant, and payment setup, these services can help participating merchants receive updated card credentials for eligible stored-card payments.

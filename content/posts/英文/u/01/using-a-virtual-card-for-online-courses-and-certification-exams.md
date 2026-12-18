@@ -13,8 +13,6 @@ tags:
   - international payments
 ---
 
-# Using a Virtual Card to Pay for Online Courses and Certification Exams
-
 Online courses and professional certification exams often require payment through a website, sometimes in a currency different from your own. Whether you are enrolling in a programming course, purchasing a professional training programme, or booking an online certification exam, the payment process can involve more than entering your card details.
 
 A virtual card can be a useful option for eligible online purchases. However, acceptance depends on the course provider, examination platform, payment processor, and card issuer. Understanding these requirements before paying can help you avoid unnecessary declines, duplicate attempts, and unexpected charges.

@@ -9,7 +9,6 @@ draft: false
 categories:
   - International Payments
 ---
-# What Is Dynamic Currency Conversion (DCC)? A Guide for Cardholders
 
 When you pay with a card while travelling abroad, a terminal or website may ask whether you want to pay in the local currency or your home currency.
 

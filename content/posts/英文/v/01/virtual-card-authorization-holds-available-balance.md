@@ -19,8 +19,6 @@ tags:
   - digital payments
 ---
 
-# Virtual Card Authorization Holds: Why Your Available Balance May Change
-
 When you use a virtual card for an online purchase, you may notice that your available balance changes before the payment is fully completed.
 
 In some cases, the amount appears to be deducted temporarily and then becomes available again. In other cases, the transaction remains pending before eventually becoming a completed payment.

@@ -13,8 +13,6 @@ tags:
   - Payment Troubleshooting
 ---
 
-# Why Won't Apple Pay Accept My Virtual Card?
-
 Trying to add a virtual card to Apple Wallet, only to see an error message, can be frustrating. The card may work for online purchases but still fail when you try to set it up for Apple Pay.
 
 **The most important distinction is that a card working online does not automatically mean it is eligible for Apple Pay.** Apple requires a supported card from a participating issuer, and the issuer may need to verify or approve the card before it can be used.

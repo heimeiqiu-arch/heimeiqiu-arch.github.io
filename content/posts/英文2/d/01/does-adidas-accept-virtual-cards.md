@@ -13,8 +13,6 @@ tags:
 description: "Learn what determines virtual card acceptance at Adidas, how to check payment compatibility, and how to troubleshoot declined orders."
 ---
 
-# Does Adidas Accept Virtual Cards? Online Payment Guide
-
 If you want to buy sneakers, running shoes, sportswear, or accessories from Adidas, you may be wondering whether you can pay with a virtual card instead of a physical bank card.
 
 **A virtual card may work for an Adidas online purchase if the checkout supports its card network and the issuer permits the transaction. Acceptance is not guaranteed for every virtual card, region, or order.** Adidas payment options can vary by country and checkout channel, so the most reliable way to confirm compatibility is to review the payment methods shown on the official Adidas store for your region.

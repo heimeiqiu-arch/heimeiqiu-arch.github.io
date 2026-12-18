@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["card verification charge", "small card charge", "temporary authorisation", "online payment verification"]
 ---
 
-# Why Did a Website Charge a Small Amount to Verify My Card?
-
 You add a card to an online account and notice a small transaction on your banking app. The amount may be tiny compared with your usual purchases, and the merchant may describe it as a verification or validation transaction.
 
 This can be a normal part of some payment flows. A merchant or payment provider may use a small authorisation or another verification method to check whether the card details can be used.

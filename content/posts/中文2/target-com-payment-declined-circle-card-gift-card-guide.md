@@ -8,8 +8,6 @@ tags: ["Target", "Target Circle Card", "银行卡", "在线购物"]
 categories: ["支付问题"]
 ---
 
-# Target.com 付款被拒怎么办？银行卡、Circle Card 与礼品卡排查
-
 在 Target.com 结账或处理订单时，如果页面提示付款被拒、银行卡未获授权，或订单突然要求更换付款方式，先确认订单状态和被拒绝的具体付款工具，再联系对应发卡机构。Target 官方说明，若信用卡发卡行拒绝交易，Target 通常不会知道银行拒绝的具体原因，需要持卡人联系发卡银行处理。反复重新提交可能造成多个待处理授权，也可能让你无法判断订单是否已创建。
 
 本文介绍 Target.com 在线订单中信用卡、Target Circle Card、Target Circle Debit Card、Target GiftCard 或 PayPal 付款失败时的核查思路。线下门店交易、Target Circle Card 账单还款与线上商品订单属于不同流程，客服入口也可能不同。具体可用的付款方式和订单处理结果以 Target 账户与帮助中心显示为准。

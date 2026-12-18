@@ -14,8 +14,6 @@ tags:
 description: "Learn how to dispute a card transaction, what evidence to prepare, and how to avoid common mistakes when reporting a payment problem."
 ---
 
-# How to Dispute a Card Transaction: A Practical Guide
-
 Finding an unfamiliar payment on your card statement can be stressful. You may also need to challenge a duplicate charge, a purchase that never arrived, or a payment that does not match what you agreed to buy.
 
 The correct response depends on the type of problem. Some issues can be resolved directly with the merchant, while others require contacting the card issuer and starting a formal transaction dispute.

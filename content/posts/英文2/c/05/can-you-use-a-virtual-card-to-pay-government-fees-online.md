@@ -13,8 +13,6 @@ tags:
   - Payment Verification
 ---
 
-# Can You Use a Virtual Card to Pay Government Fees Online?
-
 Many government departments and public-service organizations now accept online payments for applications, document requests, registrations, and other administrative services. When paying through an official website, you may be able to use a card instead of sending a cheque or visiting an office in person.
 
 But can you use a virtual card for these payments?

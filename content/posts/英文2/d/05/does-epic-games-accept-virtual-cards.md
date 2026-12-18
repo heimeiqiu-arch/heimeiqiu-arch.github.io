@@ -14,8 +14,6 @@ tags:
 description: "Learn whether a virtual card may work on Epic Games Store, how regional payment options affect purchases, and how to troubleshoot declined payments and pending charges."
 ---
 
-# Does Epic Games Store Accept Virtual Cards?
-
 If you want to buy a game, downloadable content, or another digital item from Epic Games Store, you may be wondering whether you can pay with a virtual card.
 
 **A virtual card may work on Epic Games Store if a compatible payment method is available for your region and the card issuer approves the transaction. Acceptance is not guaranteed for every card, account, or purchase.**

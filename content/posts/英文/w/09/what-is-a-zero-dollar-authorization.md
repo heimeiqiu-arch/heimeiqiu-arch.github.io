@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is a Zero-Dollar Authorization?
-
 Have you ever added a payment card to an online account without seeing an actual charge? The merchant may have used a process called a **zero-dollar authorization**.
 
 Instead of requesting approval for a purchase amount, the merchant sends a zero-value authorization request to check certain information about the card account.

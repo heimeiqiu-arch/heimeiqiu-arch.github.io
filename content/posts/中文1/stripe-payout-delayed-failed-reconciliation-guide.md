@@ -16,8 +16,6 @@ keywords:
   - Stripe payout reconciliation
 ---
 
-# Stripe Payout 到账慢或失败怎么办？余额、银行账户与对账排查
-
 Stripe 账户余额中显示有资金，不代表这笔钱已经到达银行账户。Stripe 余额会区分待处理和可用金额，支付交易经过处理后才可能进入可打款状态；自动或手动 Payout 创建后，还要经过银行和清算流程。若商家只看 Dashboard 上的余额总数，就容易误以为打款漏了；若看到 Payout 已创建就当成银行已经入账，也会导致财务记录提前确认。
 
 本文说明 Stripe Payout 的资金状态、Dashboard/API 排查步骤、常见失败原因、Webhook 通知和月末对账方法。银行到账时间、账户资格和可用功能受国家、账户验证、支付方式及银行处理影响。请以账户 Dashboard 的实际预计到账日期、Payout 状态和 Stripe 官方说明为准。

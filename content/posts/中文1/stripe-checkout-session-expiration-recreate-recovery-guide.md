@@ -7,8 +7,6 @@ tags: [ "Checkout Session", "Webhook", "订单恢复"]
 keywords: ["Stripe Checkout Session 过期", "checkout.session.expired 处理", "重新创建 Stripe Checkout Session", "Stripe 购物车恢复", "防止重复支付履约"]
 ---
 
-# Stripe Checkout Session 过期处理：订单保留、重新创建与防重复支付
-
 客户打开 Checkout 页面后暂时离开、关闭浏览器或网络中断，原有 Checkout Session 最终可能过期。过期意味着这条支付会话已不能继续按原状态完成付款，但它不应该让商家丢失订单上下文，也不应该触发错误发货。成熟的处理流程需要把订单生命周期和 Session 生命周期分开：保留购物车或待付款订单，根据当前价格和库存重新校验，再为客户创建新的支付会话，并确保旧会话无法重复履约。
 
 Stripe 会在 Checkout Session 过期时发送 checkout.session.expired 事件。Session 过期、付款完成和延迟支付最终成功是不同状态，应分别处理。通过 webhook 观察 Session 变化，可更新订单状态、释放过期预留或向客户提供重新结账入口；对于异步支付方式，还需要关注相应的异步成功和失败事件。Webhook 处理仍要校验签名、去重，并以 Stripe 对象状态完成最终核对。[Stripe 事件类型参考](https://docs.stripe.com/api/events/types)；[Checkout Session API](https://docs.stripe.com/api/checkout/sessions)。

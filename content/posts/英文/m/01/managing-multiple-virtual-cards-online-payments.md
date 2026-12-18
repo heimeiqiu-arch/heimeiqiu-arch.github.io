@@ -15,7 +15,6 @@ tags:
   - subscription payments
   - business payments
 ---
-# Managing Multiple Virtual Cards: A Practical Guide for Online Payments
 
 As the number of online services people use continues to grow, managing payment methods can become surprisingly complicated.
 

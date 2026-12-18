@@ -14,6 +14,7 @@ tags:
   - business expenses
   - virtual card
 ---
+
 Software-as-a-Service (SaaS) has changed how individuals and businesses use digital tools.
 
 Instead of purchasing software once and installing it locally, users can now access online platforms through monthly or yearly subscription plans.
@@ -256,7 +257,7 @@ Users can manage multiple subscriptions by tracking expenses, reviewing billing 
 
 Yes. Most SaaS platforms use monthly or yearly subscription billing models.
 
-# Conclusion
+## Conclusion
 
 SaaS subscriptions have become an essential part of modern digital work.
 

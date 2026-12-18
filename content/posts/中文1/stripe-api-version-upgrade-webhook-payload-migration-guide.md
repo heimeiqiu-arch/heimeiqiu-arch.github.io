@@ -7,8 +7,6 @@ tags: [ "API", "Webhook", "SDK", "集成维护"]
 keywords: ["Stripe API 版本升级", "Stripe webhook API version", "Stripe-Version 请求头", "Stripe SDK API 版本", "Stripe API changelog"]
 ---
 
-# Stripe API 版本升级指南：请求版本、Webhook 载荷与迁移验证
-
 Stripe 集成上线后，团队通常会升级 SDK、增加新功能或维护 webhook 消费服务。一个容易被忽略的问题是：SDK 版本、API 请求版本和 webhook 事件载荷版本彼此相关，但并不总是自动同步。某个接口在新版本中新增或调整字段，可能影响静态类型、数据库映射、事件解析和业务判断。如果仅仅更新依赖包，却没有核对 Stripe API 版本和 webhook endpoint 配置，开发环境与生产环境就可能处理不同结构的数据。
 
 Stripe 的版本文档说明，主要版本可能包含不向后兼容的变化，月度版本则遵循其版本策略；API 请求版本可通过请求配置确定，而 webhook 事件使用创建 endpoint 时指定的 API 版本，否则使用账户在 Workbench 中设置的默认版本。SDK 也通常按照其发布时对应的 API 版本发送请求。[Stripe API Versioning](https://docs.stripe.com/api/versioning)；[Stripe API Changelog](https://docs.stripe.com/changelog)。

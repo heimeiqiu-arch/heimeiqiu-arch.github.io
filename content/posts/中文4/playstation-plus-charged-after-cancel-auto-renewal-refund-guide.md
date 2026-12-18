@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["PlayStation", "PS Plus", "订阅续费", "退款", "PlayStation Store"]
 ---
 
-# PlayStation Plus取消后仍扣款怎么办？先核对自动续订和退款窗口
-
 关闭PlayStation Plus自动续订后，银行卡或PlayStation钱包仍出现一笔费用，先不要只根据扣款显示日期判断取消失败。你需要核对PlayStation账户的订阅状态、下次续费日期、交易历史和退款政策。PlayStation官方把“阻止未来续费”和“取消已发生的订阅付款并申请退款”列为不同流程；关闭自动续订通常阻止之后的周期性付款，但不等于已经收取的费用自动退回。
 
 也要确认登录的是当初购买PS Plus的同一个PlayStation Network账号。多个主机用户、家庭成员或不同地区账号可能分别订阅，主机上的一个用户关闭续订，不一定影响另一个账号的订阅。若扣款发生在自动续订关闭之后，先查看订单对应的续费时间和银行交易状态，再联系PlayStation支持核实具体会员周期。

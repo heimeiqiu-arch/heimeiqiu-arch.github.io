@@ -14,8 +14,6 @@ tags:
   - Fraud Prevention
 ---
 
-# How to Recognize a Fake Payment Page
-
 A payment page is often the last step before an online purchase. It may request a card number, expiry date, security code, billing details, or an additional verification code. Criminals imitate genuine checkout screens because customers are focused on completing a transaction and may not inspect the destination carefully.
 
 ## Examine the domain, not just the logo

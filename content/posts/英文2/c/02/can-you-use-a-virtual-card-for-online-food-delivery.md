@@ -13,8 +13,6 @@ tags:
   - Payment Security
 ---
 
-# Can You Use a Virtual Card for Online Food Delivery?
-
 Ordering food through an app or website is convenient, but payment problems can interrupt checkout or leave you unsure whether an order has gone through. A card may be declined, an authorization may remain pending, or the order page may stop responding after you submit payment.
 
 A virtual card may be suitable for online food delivery when the platform accepts that card type. It can also help separate certain purchases from other spending. However, acceptance is not universal, and a virtual card does not guarantee that an order will be approved or delivered.

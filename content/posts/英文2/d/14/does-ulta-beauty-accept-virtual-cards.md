@@ -14,8 +14,6 @@ tags:
 description: "Find out how to check whether a virtual card may work at Ulta Beauty, what to review before checkout, and how to troubleshoot declined payments, pending orders, and refunds."
 ---
 
-# Does Ulta Beauty Accept Virtual Cards? Online Payment Guide
-
 If you shop at Ulta Beauty for makeup, skincare, fragrance, or hair-care products, you may want to know whether you can use a virtual card to pay for an online order.
 
 Virtual cards provide digital payment details that can be convenient for eligible online transactions. However, acceptance depends on the retailer's current checkout options and the rules applied by your card issuer. A card that works at one online store may not necessarily work at another.

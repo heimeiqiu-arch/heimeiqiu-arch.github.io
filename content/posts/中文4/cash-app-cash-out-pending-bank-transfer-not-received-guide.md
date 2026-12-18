@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["Cash App", "Cash Out", "银行转账", "提现状态", "Direct Deposit"]
 ---
 
-# Cash App Cash Out提现显示待处理但银行没收到怎么办？
-
 Cash App余额提现到银行账户后，App显示Cash Out已发起或Pending（待处理），但银行余额没有变化，先要确认选的是Standard（标准转账）还是Instant（即时转账），再检查提现目标和交易状态。Cash App官方说明，标准银行转账通常需要1至3个工作日；具体速度和可用方式要以提现时App页面显示为准。工作日不包括周末和银行假日，银行入账也可能有单独处理时间。
 
 还需要区分Cash App余额提现和工资Direct Deposit（直接存款）。前者是你主动把Cash App里的资金转出；后者是雇主或付款人向Cash App账户转入工资。两类资金流向相反，排查入口和责任方不同。

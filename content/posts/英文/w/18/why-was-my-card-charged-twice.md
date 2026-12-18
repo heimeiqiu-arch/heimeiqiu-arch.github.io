@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Troubleshooting
 ---
-# Why Was My Card Charged Twice? Duplicate Payment Causes and Fixes
 
 Seeing the same purchase appear twice on your card can be worrying. You may wonder whether you accidentally paid twice, whether a website retried your payment, or whether one of the entries is only a temporary authorisation.
 

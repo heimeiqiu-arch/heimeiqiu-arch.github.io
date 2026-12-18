@@ -14,8 +14,6 @@ tags:
 description: "Learn how to check whether a virtual card may work at Nordstrom, prepare your card for checkout, and troubleshoot declined payments, pending transactions, and refunds."
 ---
 
-# Does Nordstrom Accept Virtual Cards? Online Payment Guide
-
 If you shop at Nordstrom for clothing, shoes, handbags, beauty products, or accessories, you may be wondering whether you can pay for an online order with a virtual card.
 
 Virtual cards provide digital payment details and can be convenient for eligible online purchases. However, not every virtual card works at every retailer. Whether a payment succeeds depends on the payment methods available at checkout, your card issuer's rules, and the details of the transaction.

@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# How to Build a Monthly Payment Reconciliation Routine for Freelancers
-
 Freelancers often manage their own financial records without a dedicated accounting department.
 
 They may receive payments from several clients, pay for software subscriptions, purchase project-related services, and handle expenses in different currencies.

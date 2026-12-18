@@ -8,8 +8,6 @@ tags: ["Chase", "信用卡还款", "Pending", "账单"]
 categories: ["支付问题"]
 ---
 
-# Chase 信用卡还款显示 Pending 怎么办？Credit Date 与 Posted Date 区别
-
 Chase 信用卡账户提交还款后，页面可能暂时显示 Pending，余额没有马上变化，或银行账户已经扣款但信用卡交易记录尚未显示。先弄清两个日期的含义：credited date（入账生效日）决定 Chase 如何计算付款是否按时，posted date（显示入账日）是付款出现在账户活动并更新余额的时间。两者不一定相同，所以“交易还没显示”不一定等于“没有按时还款”。
 
 本文主要说明通过 Chase.com 登录并使用其信用卡付款功能还款的情况。通过 Chase Bill Pay、其他银行账单支付、第三方平台、电话、邮寄支票、Western Union 或自动付款发起的交易可能采用不同处理时间；不能把 Chase 网站内付款的截止时间表直接套用于其他渠道。最终以 Chase 账户的付款确认和具体页面提示为准。

@@ -14,8 +14,6 @@ tags:
   - payment troubleshooting
 ---
 
-# Does Lowe's Accept Virtual Cards? Online Payment Guide
-
 If you are shopping for tools, appliances, building materials, or home improvement supplies at Lowe's, you may want to pay with a virtual card instead of using your everyday payment card. Whether this works depends on the checkout method, the card's restrictions, and the issuer's authorization decision.
 
 A virtual card provides payment details digitally. Depending on the provider, it may support eligible online purchases without requiring you to enter the details of a physical card. However, a virtual card is not automatically accepted by every retailer or for every transaction.

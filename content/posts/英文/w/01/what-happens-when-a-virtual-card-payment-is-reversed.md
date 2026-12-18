@@ -18,7 +18,6 @@ tags:
   - digital payments
   - card transactions
 ---
-# What Happens When a Virtual Card Payment Is Reversed?
 
 When using a virtual card for online payments, you may occasionally see a transaction marked as **reversed**, **reverted**, or otherwise returned after appearing to have been authorized.
 

@@ -7,8 +7,6 @@ tags: ["Stripe Invoicing", "Invoice PDF", "Hosted Invoice Page", "品牌", "发�
 keywords: ["Stripe Invoice PDF", "Stripe Hosted Invoice Page", "Stripe 发票模板", "invoice_pdf", "hosted_invoice_url"]
 ---
 
-# Stripe Invoice PDF 与 Hosted Invoice Page：发票品牌、展示和客户付款体验
-
 Stripe Invoice 不只是服务端的账单对象。客户可能通过邮件、PDF 或 Hosted Invoice Page（托管发票页）查看账单、下载文件并完成付款。商家可以在 Dashboard 配置品牌和发票展示选项，也可以在 API 中指定某些 PDF rendering 设置。若账单内容、付款期限、税额呈现和品牌信息不清楚，客户会难以核对费用，也可能将正式发票误认为钓鱼邮件。
 
 Invoice 对象包含 `hosted_invoice_url` 和 `invoice_pdf` 等字段。Hosted Invoice Page 用于查看和支付发票；PDF URL 提供发票文件。文档指出，发票未 finalized 时这两个 URL 可能为空；因此应用应在发票最终化后读取可用链接，而不能在 draft 阶段就假设已经有可分享的正式发票页。[Stripe Invoice 对象](https://docs.stripe.com/api/invoices/object)。

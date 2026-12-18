@@ -8,9 +8,6 @@ categories: ["支付问题"]
 tags: ["Patreon", "创作者收款", "提现状态", "Pending余额", "银行转账"]
 ---
 
-
-# Patreon创作者款项没到账怎么办？区分Pending余额与已发送提现
-
 Patreon创作者看到收入增加，却发现提现余额不足或银行、PayPal、Payoneer没有收到款项时，先打开Payouts Dashboard查看状态。Patreon中的Pending收入、Available balance、Withdrawal in progress、Sent和Failed代表不同阶段；只有已经可提现的金额才能发起付款，而已显示Sent的提现才进入所选银行或支付服务商的处理环节。
 
 本文面向Patreon创作者，说明订阅收入从会员付款到创作者收款的主要状态。新创作者、首次设置收款方式、账户验证、iOS应用内购买、付款方式或地区都可能影响可提现时间。Patreon会更新支付流程，具体期限和状态解释应以创作者账户页面与官方帮助中心为准。

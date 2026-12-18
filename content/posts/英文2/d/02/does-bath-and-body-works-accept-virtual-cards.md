@@ -14,8 +14,6 @@ tags:
 description: "Learn what to check before using a virtual card at Bath & Body Works, including checkout requirements, billing addresses, declined payments, gift cards, and refunds."
 ---
 
-# Does Bath & Body Works Accept Virtual Cards? Online Payment Guide
-
 If you are shopping online at Bath & Body Works for candles, body care products, fragrance, or gifts, you may be wondering whether you can pay with a virtual card.
 
 **A virtual card may work for an eligible purchase if the merchant's checkout supports its payment network and the card issuer permits the transaction. Acceptance is not guaranteed for every card, region, or product type.**

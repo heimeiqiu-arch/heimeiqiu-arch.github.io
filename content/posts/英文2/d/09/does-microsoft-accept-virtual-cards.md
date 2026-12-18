@@ -15,8 +15,6 @@ tags:
   - Payment Troubleshooting
 ---
 
-# Does Microsoft Accept Virtual Cards? Payment Guide and Fixes
-
 If you want to buy a Surface laptop, Xbox accessory, digital game, app, or Microsoft subscription, you may be wondering whether you can pay with a virtual card instead of a physical bank card.
 
 **A virtual card may work for eligible Microsoft purchases if the relevant Microsoft Store or checkout accepts its card network and the issuer authorises the transaction. Acceptance is not guaranteed for every virtual card, product, country, or account.**

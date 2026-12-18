@@ -14,8 +14,6 @@ tags:
 description: "Learn whether a virtual card may work on Nintendo eShop, what regional restrictions to check, and how to troubleshoot declined game purchases and payment errors."
 ---
 
-# Does Nintendo eShop Accept Virtual Cards?
-
 If you want to buy a Nintendo Switch game, downloadable content, or another digital item, you may be wondering whether Nintendo eShop accepts virtual cards.
 
 The answer depends on the card, the country or region associated with your Nintendo account and eShop, and the payment methods offered for that store. **A virtual card may work if it is compatible with the payment options available to you and the issuer approves the transaction, but acceptance is not guaranteed.**

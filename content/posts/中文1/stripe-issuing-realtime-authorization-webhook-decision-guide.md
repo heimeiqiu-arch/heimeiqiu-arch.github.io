@@ -7,8 +7,6 @@ tags: ["Stripe Issuing", "Authorization", "Webhook", "实时风控", "发卡"]
 keywords: ["issuing_authorization.request", "Stripe Issuing 实时授权", "Stripe 授权 webhook 2 秒", "Stripe Autopilot", "Stripe Issuing authorization endpoint"]
 ---
 
-# Stripe Issuing 实时授权 Webhook：2 秒决策、超时兜底与审批逻辑
-
 Stripe Issuing 可以在持卡人刷卡或进行其他符合条件的交易时，将实时授权请求发送到平台配置的同步 webhook。平台根据卡片、持卡人、商户、金额和内部预算规则，在限定时间内直接批准或拒绝授权。这种流程适合企业卡、员工支出卡和平台卡业务，需要在消费发生时执行应用自己的资金与权限策略。
 
 这个同步 endpoint 具有严格时限，与一般的异步通知 webhook 不同。Stripe 文档说明，如果 Stripe 没有在 2 秒内收到批准或拒绝响应，授权会根据账户的 timeout 或 Autopilot 设置自动批准或拒绝；如果 Issuing 余额不足，请求可能直接被拒绝，endpoint 不会收到该 `issuing_authorization.request` 事件。因此，系统不能把超时当作“默认拒绝”或“默认批准”的代码路径，必须在 Stripe Dashboard 明确配置兜底行为。[Stripe Issuing 实时授权指南](https://docs.stripe.com/issuing/controls/real-time-authorizations)。

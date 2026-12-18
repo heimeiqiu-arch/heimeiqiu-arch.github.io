@@ -7,8 +7,6 @@ tags: ["Stripe Terminal", "Tipping", "PaymentIntent", "线下收款", "对账"]
 keywords: ["Stripe Terminal 小费", "Stripe Terminal tipping", "on-receipt tipping", "PaymentIntent over-capture", "Stripe Tap to Pay 小费"]
 ---
 
-# Stripe Terminal 小费处理指南：On-Reader、On-Receipt 与 PaymentIntent 捕获
-
 餐饮、出行和个人服务等线下业务，常常需要在结账时让客户选择小费。Stripe Terminal 的小费体验可能由读卡器、商家应用或授权后的收据流程完成。不同方式对应不同的 PaymentIntent 金额和授权时点；不能只在销售系统里单独加一条 gratuity 数字，而不确认 Stripe 最终捕获了多少资金。
 
 Stripe 官方支持文档说明，在美国，符合条件 MCC 的商户可以在确认 PaymentIntent 后通过 over-capture 收取 on-receipt tip：先授权基础消费金额，再按允许范围捕获更高金额。Stripe 列出部分符合类别的商户，并指出 Connect 平台应检查 connected account 的 MCC 是否与真实业务匹配。[Terminal on-receipt tipping 支持说明](https://support.stripe.com/questions/terminal-support-for-on-receipt-tipping)。

@@ -14,8 +14,6 @@ tags:
 description: "Understand how to check virtual-card eligibility for monday.com, manage subscription billing, and troubleshoot declined payments or renewal problems."
 ---
 
-# Does monday.com Accept Virtual Cards? Billing and Payment Guide
-
 A virtual card can help separate software spending from everyday purchases, but a card that works for one online service may not work for every subscription. If you want to pay for monday.com with a virtual card, start by checking the payment methods offered to your account and confirming that your card issuer allows recurring online transactions.
 
 This guide covers the practical checks to make before checkout, common reasons a payment can fail, and ways to keep a monday.com subscription from being interrupted.

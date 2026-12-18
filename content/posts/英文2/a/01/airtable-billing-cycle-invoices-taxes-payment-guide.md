@@ -14,8 +14,6 @@ tags:
 description: "Learn what to review in Airtable billing, including plan changes, billing cycles, invoices, taxes, and recurring payment preparation."
 ---
 
-# Airtable Billing Explained: Billing Cycles, Invoices, and Taxes
-
 Airtable combines spreadsheet-style interfaces with database functionality, making it useful for project tracking, content calendars, operations, and shared team workflows. When an Airtable workspace moves to a paid plan, understanding billing is just as important as choosing the right features.
 
 ## Understand the billing cycle before upgrading

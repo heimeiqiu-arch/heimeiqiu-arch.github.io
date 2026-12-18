@@ -13,8 +13,6 @@ tags:
   - "Online Payments"
 ---
 
-# How to Fix a Virtual Card Declined for International Payments
-
 A virtual card may work for domestic online purchases but fail when you try to pay an overseas merchant. This can be frustrating when paying for software, digital subscriptions, cloud services, or international shopping.
 
 An international payment can fail for several reasons. The merchant may not support the card, the issuer may block the transaction, billing information may be inconsistent, or a security check may not be completed.

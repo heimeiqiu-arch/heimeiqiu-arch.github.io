@@ -18,7 +18,6 @@ tags:
   - software expenses
   - online payment management
 ---
-# Virtual Cards for Managing Software Subscriptions Across Teams
 
 As businesses grow, software subscriptions often become spread across different teams and departments. Marketing may use advertising and analytics platforms, developers may rely on cloud and development tools, while operations teams may use accounting, communication, and workflow software.
 

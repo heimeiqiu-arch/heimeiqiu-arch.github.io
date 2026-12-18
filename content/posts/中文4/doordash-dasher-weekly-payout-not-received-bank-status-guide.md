@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["DoorDash", "Dasher收入", "周结打款", "Fast Pay", "银行直存"]
 ---
 
-# DoorDash Dasher周结收入没到账怎么办？查看Payout状态与银行记录
-
 DoorDash Dasher完成一周配送后，Earnings显示有收入，但预期的银行存款尚未出现，先在Dasher应用中查看这笔payout是否已经由DoorDash发起，再核对收款方式是每周Direct Deposit、Fast Pay、DasherDirect还是DoorDash Crimson。不同收款方式对应的处理路径和入账速度不同；如果把周结存款和即时提现混为一谈，容易联系错支持渠道或重复提现。
 
 本文适用于DoorDash配送员核对已赚取的款项，不是消费者订单退款问题。DoorDash帮助中心将付款状态和付款方式列在Dasher支持资料中；银行的处理时间、周末或假日、资料变更与账户验证可能影响到账。以Earnings中的payout details和官方帮助中心当前提示为准，不要单凭往常到账时间推断这次付款失败。

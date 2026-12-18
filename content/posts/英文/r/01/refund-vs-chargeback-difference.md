@@ -14,8 +14,6 @@ tags:
 description: "Learn the difference between a card refund and a chargeback, when each process applies, and what to do when a card transaction goes wrong."
 ---
 
-# Refund vs Chargeback: What Is the Difference in Card Payments?
-
 When a card payment goes wrong, you may hear two terms: refund and chargeback. They are related, but they are not the same process.
 
 A refund is generally initiated by a merchant to return money to a customer. A chargeback is a dispute process handled through the card payment system when a cardholder challenges a transaction under an applicable reason.

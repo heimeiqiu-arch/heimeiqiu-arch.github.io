@@ -7,8 +7,6 @@ tags: ["Stripe Connect", "Connected Account", "Capability", "Webhook", "账户�
 keywords: ["Stripe Connect requirements", "Stripe account.updated", "capability.updated", "Stripe currently_due past_due", "Connect capability 状态"]
 ---
 
-# Stripe Connect 账户 requirements 与 capability 状态同步实战
-
 Stripe Connect 平台需要持续了解 connected account 是否能继续收款、处理付款或使用其他平台功能。账户 onboarding 页面显示“已提交”并不代表所有能力已经启用；Stripe 也可能在后续审核、信息过期或业务变化时要求补充资料。平台如果只在开户当天检查一次账户状态，可能直到付款失败或转账受限时才发现问题。
 
 实现可靠的 Connect 状态管理，应把“资料要求”“账户整体状态”和“每项 capability 的状态”分开建模。Stripe Account 对象中的 `requirements` 会提供当前和未来需要处理的项目、截止时间、验证错误与禁用原因；Account Capability 对象则描述特定能力的申请状态和要求。Stripe 还提供 `account.updated` 与 `capability.updated` 等事件，用于通知账户状态或能力要求变化。[Stripe Account Capability API](https://docs.stripe.com/api/capabilities/update)；[Stripe Events API](https://docs.stripe.com/api/events/types)。

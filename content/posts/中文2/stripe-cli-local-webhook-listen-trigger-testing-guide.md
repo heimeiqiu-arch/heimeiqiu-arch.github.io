@@ -17,8 +17,6 @@ tags:
   - 测试环境
 ---
 
-# Stripe CLI 本地 Webhook 调试指南：listen 转发、trigger 测试与签名验证
-
 开发 Stripe Webhook 时，常见困难是本地服务运行在电脑上，Stripe 的服务器无法直接访问 localhost。Stripe CLI 可以建立事件转发，让开发者在本地接收测试事件，并用 trigger 命令生成事件进行验证。正确区分两个命令、使用对应的签名密钥，并了解测试事件可能创建对象，是减少开发误判和错误操作的关键。
 
 本文介绍本地 Webhook 的工作方式、事件筛选、Connect 事件、快照与 Thin Event 的处理边界，以及如何测试签名验证和幂等逻辑。Stripe CLI 适合开发与集成测试；生产环境仍应使用正式配置的 Webhook endpoint、密钥管理、监控和可靠的事件处理服务。

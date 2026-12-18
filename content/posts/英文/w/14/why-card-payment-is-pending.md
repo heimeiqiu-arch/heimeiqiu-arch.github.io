@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Troubleshooting
 ---
-# Why Does a Card Payment Show as Pending?
 
 You check your card account after making a purchase and see a transaction marked "pending." The amount may already affect your available balance, yet the transaction does not appear to be fully completed.
 

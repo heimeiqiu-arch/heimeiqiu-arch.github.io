@@ -16,8 +16,6 @@ keywords:
   - Stripe PaymentMethod
 ---
 
-# Stripe SetupIntent 怎么用？不收费保存银行卡与未来付款设置
-
 有些业务需要先让客户添加支付方式，但暂时不收款：例如订阅试用期开始前收集银行卡、客户在个人中心更新默认付款方式，或未来账单需要在客户不在线时自动扣款。此时直接创建一笔 PaymentIntent 再“收零元”通常不是合适的设计。Stripe SetupIntent 专门用于设置和验证未来使用的付款方式，完成时不会创建一笔普通商品付款。
 
 保存付款方式涉及客户同意、未来使用场景、认证要求和付款方式本身的复用能力。SetupIntent 成功也不代表未来每次扣款都会成功或免于验证。本文介绍 SetupIntent 与 PaymentIntent 的区别、`on_session` 与 `off_session` 的用途、客户与 PaymentMethod 关联、Webhook 同步和常见故障排查。集成前应查看 Stripe 对所选支付方式和账户地区的当前要求。

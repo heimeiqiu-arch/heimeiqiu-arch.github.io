@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["TikTok Shop", "卖家结算", "Payout", "Trace ID", "银行收款"]
 ---
 
-# TikTok Shop卖家回款没到账怎么办？结算、处理中与Trace ID排查
-
 TikTok Shop订单已经完成，卖家却没有收到银行回款时，先在Seller Center的Finances页面查看款项处于Pending、Net earnings、Processing、Paid、Returned还是失败状态。订单销售额、已结算余额和已发起的银行转账是不同步骤。若资金仍未结算，改银行账号或提现频率通常不能让它立即入账；若状态显示Processing或Paid，则要进一步核对银行收款与Trace ID。
 
 本文主要参考TikTok Shop美国卖家中心公开帮助资料。TikTok Shop在不同国家、地区和店铺类型的结算周期、银行选项、最低金额、提现频率与到账时限可能不同。你自己的Seller Center、当地卖家大学帮助和结算页面是判断依据，不要将美国站的具体日期直接套用到其他国家。

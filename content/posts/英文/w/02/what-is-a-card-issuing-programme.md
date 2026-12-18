@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# What Is a Card Issuing Programme?
-
 A payment card is the visible part of a much larger system. Behind a debit, prepaid, credit, or virtual card is an arrangement involving financial institutions, card networks, technology providers, and operational teams.
 
 This arrangement is commonly called a **card issuing programme**.

@@ -7,8 +7,6 @@ tags: ["Stripe Billing", "Billing Credits", "Credit Grant", "Meter", "Invoice"]
 keywords: ["Stripe Billing Credits", "Stripe Credit Grant", "Stripe 预付额度", "Stripe 促销额度", "customer invoice balance 区别"]
 ---
 
-# Stripe Billing Credits 与 Credit Grant：预付额度、促销赠额和发票抵扣
-
 按量计费的产品常见两种收费体验：客户先购买一笔额度，再逐步消耗；或者商家赠送一笔试用额度，让新用户体验服务。Stripe Billing Credits 可用于这类预付或促销用量额度，Credit Grant 对象记录分配给客户的 billing credits，并在符合条件时抵扣发票。它与 Customer invoice balance（客户发票余额调整）和 Cash Balance（银行转账资金余额）是不同的机制，不能因为它们都表现为余额就混为一谈。[Stripe Billing Credits 指南](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)。
 
 开始设计之前要确认账户当前能否使用 Billing Credits、适用的业务类型和 API 能力。Stripe 官方说明，Billing Credits 用于客户购买或获赠的用量服务额度，并有明确的允许与禁止使用场景。它不是通用储值钱包，也不用于向第三方付款或兑换礼品卡。实际商业模式、合同和地区规则仍应由业务与合规团队确认。

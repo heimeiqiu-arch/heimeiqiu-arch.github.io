@@ -14,8 +14,6 @@ tags:
 description: "Learn how to review Slack subscription billing, understand renewals and invoices, and prepare a payment method for recurring charges."
 ---
 
-# Slack Subscription Billing: Plans, Renewals, and Invoices
-
 Slack helps teams communicate through channels, direct messages, and integrations. When a workspace uses a paid plan, keeping track of its billing details helps avoid surprises and makes expense reconciliation easier.
 
 ## Review the plan and billing details

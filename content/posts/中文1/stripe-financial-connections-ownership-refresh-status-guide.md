@@ -16,8 +16,6 @@ keywords:
   - financial_connections.account.refreshed_ownership
 ---
 
-# Stripe Financial Connections 所有权数据刷新：权限、异步状态与账户失效
-
 使用 Stripe Financial Connections 获取金融账户信息时，团队可能需要了解关联账户的所有权资料，以支持银行账户核对、欺诈风险判断或其他经客户授权的业务流程。所有权信息并不会因为账户已经完成连接就自动随时可用：集成需要请求相应的数据权限，触发刷新，等待异步处理完成，再读取结果。
 
 把这个过程当成同步 API 调用容易导致页面一直等待、读取到空字段，或在用户没有授权时访问数据。本文聚焦 ownership 数据的授权和刷新生命周期，说明如何区分权限、prefetch 与事后刷新，怎样使用刷新状态和 webhook，以及账户 inactive 时应如何安排恢复流程。生产使用还要确认 Financial Connections 注册状态、数据用途和客户授权要求。

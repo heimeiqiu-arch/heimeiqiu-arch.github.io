@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# How to Read a Payment Processing Statement
-
 A payment processing statement shows how a provider has handled a merchant's transactions and calculated the related fees, adjustments, and payouts. It can be difficult to interpret because providers use different layouts, abbreviations, and reporting periods.
 
 A consistent review process makes it easier to understand the amount deposited, identify unexpected charges, and reconcile payment activity with sales records.

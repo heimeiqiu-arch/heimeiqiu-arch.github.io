@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# What Is a Card Authorization Approval Rate?
-
 When a business accepts card payments, not every authorization request results in an approval.
 
 Some transactions are approved, while others are declined or fail because of technical issues. Measuring the proportion of successful authorizations helps payment teams understand how their card-payment setup is performing.

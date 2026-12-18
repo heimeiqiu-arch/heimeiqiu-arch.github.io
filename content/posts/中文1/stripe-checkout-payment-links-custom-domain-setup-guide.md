@@ -7,8 +7,6 @@ tags: ["Stripe Checkout", "Payment Links", "Custom Domain", "Customer Portal", "
 keywords: ["Stripe Checkout 自定义域名", "Stripe Payment Links 域名", "Stripe Checkout custom domain", "Stripe Customer Portal 自定义域名", "Stripe 托管结账域名"]
 ---
 
-# Stripe Checkout 自定义域名配置：Payment Links 与客户 Portal 品牌体验
-
 Stripe Checkout、Payment Links 和 Customer Portal 都可以使用 Stripe 托管页面完成付款或客户自助操作。使用自定义域名后，客户可以在与商家网站品牌相一致的域名下查看托管流程，减少从商家站点跳转到陌生域名带来的疑虑。Stripe 官方的自定义域名指南覆盖 Stripe-hosted page、完整嵌入页面和 Elements 等不同使用方式；本文聚焦托管式 Checkout、Payment Links 与 Customer Portal 的配置思路。[Stripe Custom Domains 官方指南](https://docs.stripe.com/payments/checkout/custom-domains)。
 
 自定义域名只改变客户看到的页面域名和品牌体验，不改变支付授权逻辑、退款政策、订阅状态或 webhook 履约规则。即使成功页面显示在商家域名下，后端仍必须验证 Stripe 付款对象状态；浏览器返回 URL 不是付款成功凭据。

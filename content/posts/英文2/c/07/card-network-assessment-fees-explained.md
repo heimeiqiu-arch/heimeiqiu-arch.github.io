@@ -9,8 +9,6 @@ draft: false
 categories: ["Card Payments"]
 ---
 
-# What Are Card Network Assessment Fees?
-
 A merchant's card-processing statement may contain several charges that look similar but serve different purposes. One category is **card network assessment fees**—fees associated with the card network and its payment services or programmes.
 
 Understanding these charges helps merchants avoid confusing network fees with interchange, processor markup, or other service costs. The exact fee names and calculation methods vary by network, region, transaction type, and agreement.

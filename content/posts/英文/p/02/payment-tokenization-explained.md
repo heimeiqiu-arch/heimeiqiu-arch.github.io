@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["payment tokenization", "card tokenization", "online payment security", "digital payments"]
 ---
 
-# What Is Payment Tokenization? How It Protects Online Card Payments
-
 When you pay online, your actual card number may not be the only piece of information used to process the transaction. Depending on the payment setup, a token may be used instead of exposing the original card details to every system involved.
 
 This process is called **payment tokenization**. It is an important technology in modern card payments, including digital wallets, saved-card checkout, and some recurring payment arrangements.

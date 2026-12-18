@@ -7,8 +7,6 @@ tags: ["Stripe Tax", "Tax Transaction", "Tax Calculation", "退款", "API"]
 keywords: ["Stripe Tax Transaction", "Stripe Tax Calculation", "Stripe tax reversal", "Stripe 退款税务冲销", "Standalone Tax API"]
 ---
 
-# Stripe Tax Transaction 税务交易记录与退款冲销：Standalone Tax API 实战
-
 应用可以使用 Stripe Tax 的 Standalone Tax APIs 为订单计算税额、记录税务交易，并在退款或订单取消时创建相应的税务冲销。与托管式 Checkout 或 Billing 自动税务流程不同，Standalone API 提供更直接的流程控制，适合自定义 PaymentIntent、站外付款或需要自行组织订单行项目的业务。团队也因此需要负责把税务计算结果和真实收款、退款状态正确关联，不能只计算一次税而忘了将成交和退款反映到税务记录。[Stripe Standalone Tax APIs](https://docs.stripe.com/tax/standalone-tax-api)。
 
 在调用前先确认 Stripe Tax 在客户所在的司法辖区已经有有效税务注册。Stripe 文档指出，未注册的所在地可能返回零税额；零税并不自动说明商品免税或交易永远没有税务义务。销售地区、客户地址来源、税码和注册范围都要按实际业务核实。

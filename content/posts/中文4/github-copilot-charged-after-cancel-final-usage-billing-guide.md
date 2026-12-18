@@ -8,8 +8,6 @@ categories: ["支付问题"]
 tags: ["GitHub Copilot", "GitHub账单", "AI Credits", "用量计费", "订阅"]
 ---
 
-# GitHub Copilot取消后仍收到扣款怎么办？先查最后用量账单
-
 GitHub Copilot个人订阅已经取消，银行卡随后又出现一笔GitHub扣款，先不要直接判断自动续费仍在运行。GitHub官方计费文档指出，取消前最后几天产生的用量，可能不会出现在最后一张订阅账单中，因此取消后仍可能收到单独的用量费用。订阅费和按量计费是两类账单，要分别检查。
 
 另外，Copilot订阅可能已由组织分配的Business或Enterprise席位替代，个人计划与公司计划的账单责任不同。先登录实际扣款的GitHub账户，查看Billing & licensing、Copilot计划、AI Credits使用和发票，再确认扣款对应哪个周期。本文聚焦个人Copilot计划；企业席位和组织预算应由组织管理员查询。

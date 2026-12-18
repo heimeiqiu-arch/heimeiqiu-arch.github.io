@@ -14,8 +14,6 @@ tags:
 description: "Understand foreign transaction fees, currency conversion costs, dynamic currency conversion, and how to compare the total cost of international card payments."
 ---
 
-# Foreign Transaction Fees Explained: What Cardholders Should Know
-
 Paying for an overseas service or shopping on an international website can cost more than the amount displayed at checkout. The final amount may be affected by currency conversion, foreign transaction fees, and the exchange rate used to process the payment.
 
 These costs are not identical across cards or issuers. Understanding them before paying can help you compare payment options and avoid unexpected charges.

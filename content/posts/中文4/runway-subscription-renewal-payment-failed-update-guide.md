@@ -8,7 +8,7 @@ categories: ["支付问题"]
 tags: ["Runway", "AI订阅", "续订失败", "银行卡更新", "Billing"]
 ---
 
-# Runway 续订付款失败怎么办？先打开Billing页面查看计划状态
+## Runway 续订付款失败怎么办？先打开Billing页面查看计划状态
 
 如果Runway订阅续费失败或收到续订付款失败邮件，先登录你购买计划时使用的Runway账号，打开Billing页面查看当前计划、续费状态和付款方式。Runway官方帮助中心说明，若续订付款失败，用户可以在Billing页面选择Cancel plan完成取消，也可以选择Update Payment Details更新卡片并保留订阅。不要反复点击升级或重新购买，先确认原计划是否仍有效以及页面提供的选项。
 

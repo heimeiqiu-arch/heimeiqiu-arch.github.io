@@ -8,8 +8,6 @@ tags: ["Microsoft Advertising", "Bing Ads", "广告付款"]
 categories: ["支付指南"]
 ---
 
-# Microsoft Advertising 付款失败怎么办？先区分预付和后付账户
-
 Microsoft Advertising（常称 Bing Ads）出现付款错误或广告无法投放时，先确认账户使用的是预付余额、后付阈值扣款还是月结发票。不同付款模式对应的处理步骤不同：预付账户可能需要先充值并确认资金入账；后付账户需要核对主付款方式和账单状态；月结客户则应按账单协议处理。不要把所有情况都当成“银行卡被拒”。
 
 Microsoft 官方广告帮助文档说明，只有具备完整权限的 Super Admin（超级管理员）才能添加、编辑或删除付款方式。即使卡片已经添加，也要确认它是否已被设为该账户的 primary（主付款方式），并确认当前用户是不是 bill-to party（账单付款方）。

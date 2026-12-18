@@ -9,8 +9,6 @@ draft: false
 categories: ["Card Payments"]
 ---
 
-# What Is a Settlement Bank in Card Payments?
-
 Card payments involve more than the merchant and the customer's bank. Behind the scenes, financial institutions and payment networks need arrangements for calculating and fulfilling the amounts owed between participants. A **settlement bank** is a term used for a bank that performs a defined role in those funds-transfer or settlement arrangements.
 
 The exact meaning depends on the payment system. It should not be assumed that every settlement bank is the merchant's acquiring bank, the cardholder's issuer, or the bank account where a merchant receives its payout.

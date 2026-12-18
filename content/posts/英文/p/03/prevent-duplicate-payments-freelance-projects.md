@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# How to Prevent Duplicate Payments in Freelance Projects
-
 Duplicate payments can happen even when freelancers and clients are careful.
 
 A client may pay the same invoice twice because the first transfer appears delayed. A freelancer may accidentally send a second invoice for work that has already been billed. An accounting system may import the same transaction more than once.

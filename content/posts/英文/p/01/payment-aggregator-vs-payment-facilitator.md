@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# Payment Aggregator vs Payment Facilitator: Key Differences
-
 Payment aggregators and payment facilitators can both help businesses accept payments through a shared provider relationship. The terms are sometimes used interchangeably in marketing, but they do not always describe the same legal or operational model.
 
 The most reliable way to compare them is to examine the merchant relationship, acquiring structure, onboarding responsibilities, and how funds are handled. This guide focuses on those distinctions rather than repeating a general introduction to PayFac services.

@@ -14,8 +14,6 @@ tags:
 description: "Learn whether virtual cards may work for Linear subscriptions, how to review workspace billing, and how to troubleshoot declined payments and renewals."
 ---
 
-# Does Linear Accept Virtual Cards?
-
 Linear is a project management platform used by product and engineering teams to organize issues, projects, roadmaps, and team workflows. If your team pays for a Linear subscription, you may want to use a virtual card to manage the expense or separate software costs from other purchases.
 
 **A virtual card may work for a Linear subscription if the available checkout supports it and the card issuer authorizes the transaction.** Acceptance is not guaranteed for every card or billing arrangement.

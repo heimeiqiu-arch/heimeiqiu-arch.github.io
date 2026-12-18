@@ -14,8 +14,6 @@ tags:
 description: "Learn how to check whether a virtual card may work at PetSmart, what to review before checkout, and how to troubleshoot a declined payment."
 ---
 
-# Does PetSmart Accept Virtual Cards? Online Payment Guide
-
 If you order pet food, toys, grooming supplies, or other essentials from PetSmart, you may be wondering whether you can pay with a virtual card. A virtual card can be useful for online shopping, but whether a particular transaction succeeds depends on the retailer's checkout options and the card issuer's rules.
 
 This guide explains how to check the available payment methods, prepare your card before placing an order, and respond if a payment is declined or remains pending.

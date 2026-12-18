@@ -15,8 +15,6 @@ categories:
   - Payment Troubleshooting
 ---
 
-# How to Interpret Common Card Decline Response Codes
-
 A card payment can fail for several reasons. Sometimes the issuer rejects the transaction because of an account restriction. In other cases, the payment system cannot reach the issuer or process the request correctly.
 
 A decline message alone may not explain the underlying cause. **Card decline response codes** provide more structured information that can help merchants and payment teams investigate the issue.

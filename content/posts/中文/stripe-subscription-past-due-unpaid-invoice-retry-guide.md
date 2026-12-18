@@ -8,8 +8,6 @@ categories: ["支付开发"]
 draft: false
 ---
 
-# Stripe 订阅显示 past_due 或 unpaid 怎么办？发票重试与服务权限核对
-
 使用 Stripe Billing 收取周期费用时，商家可能在 Dashboard 看到订阅状态为 past_due（逾期）或 unpaid（未付款），客户则收到付款失败邮件，仍然可以访问服务或突然被停用。理解这两个状态需要同时查看订阅、关联 Invoice（发票）、付款尝试和商家的重试设置，而不是只盯着一个标签。
 
 Stripe Billing 的订阅状态会随着发票付款和重试规则变化。Stripe 官方资料说明，订阅发票付款失败后，系统可能继续尝试付款；所有重试仍失败后，订阅可以按商家的设置变为取消或 unpaid。past_due、unpaid 与发票显示的 Open、Retrying 等提示是不同层级的状态。某些 Dashboard 徽标只是对发票当前情况的描述，不是独立的 Invoice status。

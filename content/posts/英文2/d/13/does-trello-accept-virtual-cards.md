@@ -14,8 +14,6 @@ tags:
 description: "Find out how to check whether a virtual card can pay for Trello, prepare for subscription renewals, and troubleshoot declined or pending payments."
 ---
 
-# Does Trello Accept Virtual Cards? A Guide to Payments and Renewals
-
 If you use Trello for personal projects or team collaboration, a virtual card may be a useful way to manage subscription spending. However, virtual cards are not all alike. Some support recurring online payments, while others are restricted to one-time transactions or specific merchant types.
 
 Whether your card works for Trello depends on the payment options available to your account and the card issuer's rules. This guide explains how to check before paying, what to do if a charge fails, and how to reduce the risk of an unexpected subscription interruption.

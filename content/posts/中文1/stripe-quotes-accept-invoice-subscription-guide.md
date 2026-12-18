@@ -16,8 +16,6 @@ keywords:
   - Stripe 报价转 Invoice
 ---
 
-# Stripe Quotes 报价单怎么用？客户接受后创建 Invoice 或订阅的流程
-
 面向企业客户销售时，商家往往需要先提供一份包含产品、价格、折扣、税费和服务周期的报价，等客户确认后再开账单或启动订阅。若报价、邮件和正式 Invoice 分别在不同系统维护，很容易出现客户接受的是旧价格、账单却使用新价格，或者客户已经付款但 CRM 仍显示未成交的情况。
 
 Stripe Quotes（报价单）可以把报价内容和 Stripe 产品、Price、客户及后续 Billing 对象关联起来。客户接受报价后，Stripe 可以创建相应的 Invoice、Subscription 或 Subscription Schedule，具体取决于报价内容。本文介绍报价生命周期、客户接受后的账单行为、API/Webhook 同步和对账要点。Quote 的可用字段、接受流程和 Dashboard 入口会变化，实施时以当前 Stripe 文档为准。

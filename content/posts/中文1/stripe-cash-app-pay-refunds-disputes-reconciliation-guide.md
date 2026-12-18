@@ -7,8 +7,6 @@ tags: [ "Cash App Pay", "退款", "争议处理"]
 keywords: ["Stripe Cash App Pay 退款", "Cash App Pay 争议", "refund.updated", "charge.dispute.created", "Stripe Webhook 对账"]
 ---
 
-# Stripe Cash App Pay 收款后的退款与争议处理：状态、时限和对账
-
 Cash App Pay 是面向美国消费者的移动钱包支付方式。它的结账体验与银行卡不同，售后处理也有自己的时间窗口：退款提交后不会立刻结束，通常需要等待异步结果；遇到争议时，商户需要在较短的期限内准备证据。订单系统若只记录“退款申请已提交”或“客户已反馈”，就可能把处理中误记为完成，或错过争议答复期限。
 
 本文聚焦 Stripe 中 Cash App Pay 的支付后流程，包括退款状态如何跟踪、失败时如何安排替代退款、争议事件如何进入内部工单，以及财务如何把 Stripe 交易与订单状态对齐。不同账户资格、当地支持和支付方式限制可能变化，实际启用前应以 Stripe Dashboard 和官方文档显示为准。

@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# What Is BIN Sponsorship in Card Issuing?
-
 Launching a payment card programme involves more than designing a card and building an application. The programme also needs access to the relevant card network and an eligible issuing arrangement.
 
 One common structure is **BIN sponsorship**. It allows an eligible business or programme operator to issue cards through an arrangement supported by a sponsoring financial institution.

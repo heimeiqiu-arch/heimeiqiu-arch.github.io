@@ -14,7 +14,6 @@ tags:
   - digital payments
   - payment cards
 ---
-# Virtual Card vs Debit Card: Which One Fits Different Online Payments?
 
 Virtual cards and debit cards can both be used for online payments, but they are designed around different use cases.
 

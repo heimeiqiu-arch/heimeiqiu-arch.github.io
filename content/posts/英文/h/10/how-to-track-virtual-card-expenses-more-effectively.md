@@ -18,7 +18,6 @@ tags:
   - payment records
   - online payment management
 ---
-# How to Track Virtual Card Expenses More Effectively
 
 As online payments become part of everyday business and personal spending, keeping track of transactions can become increasingly important.
 

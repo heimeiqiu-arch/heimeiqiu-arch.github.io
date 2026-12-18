@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is an Estimated Authorization in Card Payments?
-
 When a customer checks into a hotel or collects a rental vehicle, the merchant may not know the final amount that will be charged.
 
 The customer may incur additional expenses during the stay or rental period.

@@ -16,7 +16,6 @@ tags:
   - digital payments
   - card authorization
 ---
-# How Virtual Cards Work With Online Payment Gateways
 
 When you pay for something online, the transaction usually passes through several systems before the merchant receives confirmation.
 

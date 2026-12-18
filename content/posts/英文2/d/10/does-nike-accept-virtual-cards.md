@@ -14,8 +14,6 @@ tags:
 description: "Learn how to check whether your virtual card can be used at Nike, how to enter payment details correctly, and how to troubleshoot declined orders, pending charges, and refunds."
 ---
 
-# Does Nike Accept Virtual Cards? Online Checkout Guide
-
 If you are buying running shoes, trainers, sportswear, or accessories from Nike, you may be wondering whether you can pay with a virtual card instead of using your physical bank card.
 
 **A virtual card may work for an eligible Nike purchase, but acceptance depends on the card issuer, the payment methods available in your region, and the details of the transaction.** A virtual card is not guaranteed to work on every Nike website, for every product, or in every country.

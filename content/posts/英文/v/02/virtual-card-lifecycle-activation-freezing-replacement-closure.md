@@ -14,8 +14,6 @@ tags:
 description: "Learn how a virtual card moves from activation to expiration or closure, and what freezing, replacing, or closing a card means for online subscriptions."
 ---
 
-# Virtual Card Lifecycle Explained: Activation, Freezing, Replacement, and Closure
-
 Virtual cards are commonly used for online purchases, subscriptions, and expense management. However, creating a card is only one part of managing it.
 
 A virtual card can pass through several stages during its lifetime: creation, activation, regular use, temporary freezing, replacement, expiration, or closure. Understanding these stages helps you avoid interrupted subscriptions and manage payment access more carefully.

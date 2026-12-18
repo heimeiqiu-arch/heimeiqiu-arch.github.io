@@ -13,8 +13,6 @@ tags:
   - "Developer Tools"
 ---
 
-# Can You Use a Virtual Card for Vercel?
-
 If you deploy websites or applications with Vercel, you may want to use a virtual card to keep hosting expenses separate from everyday spending. A virtual card may work for eligible Vercel billing accounts, but acceptance depends on the payment methods available to your account, your billing region, and the card issuer's rules.
 
 Because hosting charges can include both recurring plan fees and usage-based costs, check the card's limits and payment terms before relying on it.

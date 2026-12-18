@@ -14,8 +14,6 @@ tags:
 description: "Troubleshoot a failed Basecamp subscription payment by checking card limits, billing details, issuer declines, pending charges, and renewal settings."
 ---
 
-# Basecamp Subscription Payment Failed? How to Troubleshoot Billing
-
 A failed subscription payment can interrupt access or create uncertainty about whether a renewal went through. If a Basecamp payment fails, the quickest approach is to identify where the problem occurred before trying another card or submitting the payment again.
 
 ## 1. Check the exact message and transaction status

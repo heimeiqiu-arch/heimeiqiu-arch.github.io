@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# How Do Split-Shipment Card Payments Work?
-
 An online customer orders five products, but only three are available for immediate dispatch.
 
 The merchant ships the available products first and sends the remaining items later.

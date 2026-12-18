@@ -8,8 +8,6 @@ tags: ["LinkedIn Ads", "Campaign Manager", "广告账单"]
 categories: ["支付指南"]
 ---
 
-# LinkedIn Ads 扣款失败怎么办？先确认账单管理员权限
-
 LinkedIn Campaign Manager 广告账户出现扣款失败或账户暂停时，最关键的一步是确认谁有 Billing admin（账单管理员）权限。LinkedIn 官方帮助说明，只有广告账户的账单管理员才能在 Campaign Manager 的 Billing 页面添加或更新信用卡。如果广告账户采用月结发票，账单资料可能要在 Business Manager 的 Ads Billing Center 管理。普通广告运营人员有广告权限，并不代表也有账单权限。
 
 扣款失败后不要连续更换多张卡，也不要先创建新广告账户绕开暂停状态。先核对广告账户、结算方式、失败交易和账单负责人，再与发卡行确认交易拒绝原因。页面里的账户状态和 LinkedIn 支持提示优先于第三方教程。

@@ -14,8 +14,6 @@ tags:
   - Fraud Prevention
 ---
 
-# How to Protect Your Card Details When Shopping Online
-
 Online shopping makes it possible to buy products and services from merchants around the world. It also means sharing payment information with websites, payment processors, and sometimes stored-payment systems. A few deliberate habits can reduce the chance that card details are exposed or misused.
 
 ## Check the merchant before paying

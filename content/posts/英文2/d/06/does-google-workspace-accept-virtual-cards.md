@@ -14,8 +14,6 @@ tags:
 description: "Find out whether Google Workspace may accept virtual cards, how to update billing details, and how to troubleshoot declined payments and subscription renewals."
 ---
 
-# Does Google Workspace Accept Virtual Cards?
-
 Google Workspace provides business tools such as Gmail, Google Drive, Google Meet, and shared productivity features. If you manage a business subscription, you may want to pay for it with a virtual card instead of using a physical company card.
 
 **A virtual card may work for Google Workspace if the payment method is supported for your billing account and the card issuer authorizes the transaction.** Acceptance can depend on your country, billing account, subscription arrangement, card restrictions, and the payment options displayed in the official billing interface.

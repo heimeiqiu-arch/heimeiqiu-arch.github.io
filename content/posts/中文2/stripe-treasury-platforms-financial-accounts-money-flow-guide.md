@@ -17,8 +17,6 @@ tags:
   - 资金管理
 ---
 
-# Stripe Treasury for Platforms 指南：金融账户、余额与资金流
-
 Stripe Treasury for Platforms 面向 Connect 平台，帮助符合资格的连接账户在平台产品中存放资金、支付账单和管理现金流。它由 Stripe 与合作银行提供基础设施。对平台团队而言，Treasury 不只是一个能“显示余额”的 Dashboard 功能，还涉及账户能力、用户入驻、资金来源、不同余额之间的转移以及合规运营。
 
 正式设计前，应先理解 FinancialAccount 与 Stripe 付款账户余额的区别。两者可以发生符合规则的资金移动，但始终是分开的余额和资金流程；有一个账户余额并不表示另一个余额自动可用。Treasury 的产品资格、可用国家和发布状态也因地区不同，必须先确认账户是否获准使用。

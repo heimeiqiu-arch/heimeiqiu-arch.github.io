@@ -16,8 +16,6 @@ tags:
   - Connect
 ---
 
-# Stripe Apps 与 App Marketplace 指南：权限、数据访问和安装前检查
-
 Stripe Apps 可以将应用功能集成到 Stripe Dashboard，帮助商家查看或操作支付、客户、订单、发票等业务数据，也可以将 Stripe 数据同步到其他系统。企业可以从 Stripe App Marketplace 选择应用，开发者则可以构建供自己账户使用或面向其他 Stripe 用户分发的应用。
 
 安装一个 Dashboard 应用并不只是“增加一个按钮”。应用可能需要读取或写入 Stripe 对象，也可能需要访问第三方服务。企业在安装前应检查应用要求的权限、数据流向、连接方式和 Connect 账户边界；安装后要定期复核应用是否仍有必要，以及授权是否与实际功能相符。

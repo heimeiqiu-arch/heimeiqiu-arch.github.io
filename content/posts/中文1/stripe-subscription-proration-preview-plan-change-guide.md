@@ -7,8 +7,6 @@ tags: ["Stripe Billing", "Subscription", "Proration", "Invoice", "升级降级"]
 keywords: ["Stripe proration", "Stripe 订阅升级降级", "proration_behavior", "Stripe invoice preview", "always_invoice"]
 ---
 
-# Stripe 订阅升级降级 Proration：费用预览、立即收费与账期控制
-
 客户在订阅周期中升级套餐、降级、调整席位数量或更换价格时，Stripe Billing 可能按当前周期剩余时间计算 prorations（按比例调整）。升级可能产生补收费用，降级则可能产生用于后续账单的抵扣。若界面只显示新套餐的月费，却没有说明当前周期如何调整，客户容易把一次性调整误认为重复扣费或账单错误。
 
 Stripe 更新 Subscription 时，可使用 `proration_behavior` 控制是否创建比例调整及是否立即开票。常见选项是 `create_prorations`、`always_invoice` 和 `none`；升级前还可以使用 Invoice Preview 预估变更后的账单。[Stripe Update Subscription API](https://docs.stripe.com/api/subscriptions/update)；[Invoice Preview API](https://docs.stripe.com/api/invoices/create_preview)。

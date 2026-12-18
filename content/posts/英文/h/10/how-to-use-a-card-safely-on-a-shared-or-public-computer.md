@@ -15,8 +15,6 @@ tags:
   - payment information
 ---
 
-# How to Use a Card Safely on a Shared or Public Computer
-
 Sometimes you need to make an online payment when your own device is unavailable. You might be using a hotel business centre, a shared office computer, a library workstation, or a computer borrowed from someone else.
 
 The main risk is not simply that the computer is public. You may not know whether it has been configured securely, whether browser data is retained, or whether another person can access the account after you leave.

@@ -14,8 +14,6 @@ tags:
 description: "Learn whether Disney+ may accept virtual cards, what affects subscription payment approval, and how to troubleshoot declined payments and renewal issues."
 ---
 
-# Does Disney+ Accept Virtual Cards?
-
 If you want to subscribe to Disney+ or renew an existing membership, you may be wondering whether you can pay with a virtual card instead of a traditional bank card.
 
 **A virtual card may work for Disney+, but acceptance depends on the payment methods available in your region, the card issuer's restrictions, and the details of your subscription.** A card that works on another streaming platform is not automatically guaranteed to work on Disney+.

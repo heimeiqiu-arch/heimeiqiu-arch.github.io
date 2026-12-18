@@ -14,8 +14,6 @@ tags:
 description: "Understand monday.com billing basics, including plan selection, seat counts, invoices, renewal timing, and recurring payment preparation."
 ---
 
-# monday.com Billing Guide: Plans, Invoices, and Renewals
-
 monday.com provides work-management tools for organizing projects, workflows, tasks, and team processes. When a team pays for a subscription, billing details deserve regular attention: the selected plan, seat count, billing interval, and renewal date all affect the expense.
 
 ## Choose a plan based on actual needs

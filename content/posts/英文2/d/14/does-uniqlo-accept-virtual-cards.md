@@ -13,8 +13,6 @@ tags:
 description: "Find out what affects virtual card acceptance at Uniqlo, how to check payment options, and how to troubleshoot declined clothing orders."
 ---
 
-# Does Uniqlo Accept Virtual Cards? Online Payment Guide
-
 If you want to order basics, jeans, outerwear, or seasonal clothing from Uniqlo, you may be wondering whether a virtual card can be used at checkout.
 
 **A virtual card may work for an eligible Uniqlo online purchase if the local checkout supports its card network and the issuer permits the transaction. Acceptance is not guaranteed for every card, country, or payment channel.** Uniqlo's payment methods can vary by market, so check the official regional website or app before placing an order.

@@ -7,8 +7,6 @@ tags: [ "Invoice", "Webhook", "Billing"]
 keywords: ["Stripe Invoice 自动定稿", "auto_advance Stripe", "invoice.created webhook 时序", "draft invoice finalized open", "Stripe invoice.finalization_failed"]
 ---
 
-# Stripe Invoice 自动定稿与 Webhook 时序：draft 到 open 的处理指南
-
 订阅或手动开票流程中，开发者常在收到 invoice.created 事件后立即把订单标成“未付款”或启动催收。但 Stripe Invoice 创建时可能仍是 draft，而且自动定稿和付款尝试会受 auto_advance、发票设置和 webhook 投递时序影响。理解 draft、open、paid 和失败状态之间的转换，有助于避免提前提醒客户付款、重复发送账单或在发票还可编辑时锁死订单金额。
 
 Invoice 从 draft 定稿后进入 open 状态，之后才成为可以收款或发送给客户的正式账单。auto_advance 控制 Stripe 是否自动推进发票状态，包括自动定稿、收款重试、发送提醒或自动核销等相关流程；设为 false 时需要业务显式执行后续操作。Stripe 文档也指出，发票通常会在 invoice.created webhook 成功交付后等待一段时间，再自动定稿并尝试收款或发送，且 payment attempt 并非在 webhook 到达时立即发生。[Invoice 对象参考](https://docs.stripe.com/api/invoices/object)；[Finalize Invoice API](https://docs.stripe.com/api/invoices/finalize)。

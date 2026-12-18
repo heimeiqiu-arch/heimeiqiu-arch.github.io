@@ -13,8 +13,6 @@ tags:
 
 ---
 
-# Can You Use a Virtual Card on Temu? Payment Guide
-
 A virtual card may work on Temu if the platform offers a compatible card payment option for your order and your card issuer approves the transaction. However, acceptance is not guaranteed for every virtual Visa, Mastercard, prepaid card, country, or purchase.
 
 If you want to use a virtual card for products on Temu, the most useful first step is to check the payment methods displayed at checkout and confirm that your card supports the transaction.

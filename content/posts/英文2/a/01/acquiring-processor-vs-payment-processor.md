@@ -9,8 +9,6 @@ draft: false
 categories: ["Payment Guides"]
 ---
 
-# Acquiring Processor vs Payment Processor: What's the Difference?
-
 Payment industry terminology can be confusing because one company may provide several services under a single product name. The phrase **acquiring processor** is also used differently across markets. To understand what a provider actually does, separate the technical work of processing transaction messages from the financial and contractual role of acquiring.
 
 ## What Is a Payment Processor?

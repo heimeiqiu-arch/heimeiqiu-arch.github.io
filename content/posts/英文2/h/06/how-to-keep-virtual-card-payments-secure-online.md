@@ -16,7 +16,6 @@ tags:
   - online transactions
   - payment protection
 ---
-# How to Keep Virtual Card Payments Secure When Shopping Online
 
 Virtual cards are increasingly used for online shopping, subscriptions, software, digital services, and international payments. They can provide useful separation between online transactions and other payment activity, but they still need to be used carefully.
 

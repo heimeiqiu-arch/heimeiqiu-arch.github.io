@@ -13,8 +13,6 @@ tags:
   - "Online Payments"
 ---
 
-# Can You Use a Virtual Card for DigitalOcean? Billing Guide
-
 DigitalOcean provides cloud infrastructure for developers, startups, and businesses. Customers use its services to run applications, host websites, deploy databases, and manage technical workloads. If you pay for cloud services regularly, you may want to separate infrastructure expenses from everyday spending.
 
 **A virtual card may work if DigitalOcean offers a compatible payment method for your account and the issuer authorizes the transaction.** Acceptance is not guaranteed for every account, region, or card.

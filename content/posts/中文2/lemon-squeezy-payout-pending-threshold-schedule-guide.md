@@ -8,8 +8,6 @@ tags: ["Lemon Squeezy", "创作者收款", "Payout Pending", "数字产品"]
 categories: ["支付问题"]
 ---
 
-# Lemon Squeezy Payout Pending 怎么办？最低金额、13天结算与到账时间
-
 Lemon Squeezy 后台的 payout 显示 Pending，不一定代表付款失败或资金丢失。官方收款说明列出多个会让款项暂时停留的条件：销售款要完成平台持有期、每期付款至少达到最低门槛、 payout 按固定周期生成，银行转账还需要额外处理时间。先打开 Settings > Payout 查看即将发生的付款状态，再对照销售日期、余额、收款方式和身份验证，比重复修改银行账户更容易定位问题。
 
 本文依照 Lemon Squeezy 官方“Getting Paid”说明介绍银行及 PayPal 提现、付款周期、最低金额和 pending 状态。功能、支持国家和账户资格可能调整，应以登录后账户页面及最新官方公告为准。本文不承诺某笔付款何时到账，也不替代 Lemon Squeezy 针对个人账户的审核结果。

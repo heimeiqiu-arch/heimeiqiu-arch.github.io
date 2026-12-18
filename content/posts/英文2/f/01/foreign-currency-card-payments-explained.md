@@ -9,7 +9,6 @@ draft: false
 categories:
   - International Payments
 ---
-# How Do Foreign Currency Card Payments Work? Exchange Rates and Fees
 
 When you pay a merchant in another currency, the amount charged to your card account may differ from the amount shown at checkout. This can happen because the transaction must be converted into the currency used by your card account, and additional fees may apply.
 

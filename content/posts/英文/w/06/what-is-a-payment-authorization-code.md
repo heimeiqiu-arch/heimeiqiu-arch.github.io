@@ -9,7 +9,6 @@ draft: false
 categories:
   - Payment Guides
 ---
-# What Is a Payment Authorization Code?
 
 When a card payment is approved, the payment system may return an authorization code. This code helps identify the authorization decision associated with the transaction.
 

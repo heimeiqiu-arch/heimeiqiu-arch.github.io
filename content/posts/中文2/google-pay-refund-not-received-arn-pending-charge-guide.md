@@ -8,8 +8,6 @@ tags: ["Google Pay", "Google Wallet", "退款追踪"]
 categories: ["支付指南"]
 ---
 
-# Google Pay 退款没到账怎么办？先联系商户而不是 Google
-
 使用 Google Pay 在应用或网站付款后申请退款，很多人会先在 Google Wallet 里找退款记录。Google 官方说明，Google 不持有或处理这笔资金；交易发生在商户与付款方式的发卡金融机构之间，而且退款不会显示在 Google Wallet 交易历史中。因此，退款未到账时，先联系商户确认是否已经发起，再通过原付款银行追踪，而不是等待 Wallet 内出现一条退款流水。
 
 Google 的官方帮助中心指出，退款可能需要最多 2 至 4 周才出现在银行卡或账户账单中，具体预计时间需向商户和银行核实。这个区间是帮助页面给出的参考，并不代表所有商户或银行的到账保证。若商户确认退款已发送，可索取 ARN（Acquirer Reference Number，收单参考编号），交给银行查询。

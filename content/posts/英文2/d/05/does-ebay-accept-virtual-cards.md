@@ -13,8 +13,6 @@ tags:
   - Card Payments
 ---
 
-# Does eBay Accept Virtual Cards? A Checkout Guide
-
 A virtual card may work for an eBay purchase if it is supported by the relevant eBay marketplace and approved by the card issuer. However, not every virtual card is guaranteed to work for every listing, account, or transaction.
 
 If you want to use a virtual card on eBay, the most important things to check are the accepted payment options at checkout, your card's funding type, your billing details, and any restrictions imposed by the issuer.

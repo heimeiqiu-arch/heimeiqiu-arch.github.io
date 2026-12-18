@@ -9,7 +9,6 @@ draft: false
 categories:
   - Card Payments
 ---
-# What Is a Card Network Token? A Guide to Tokenized Payments
 
 When you save a payment card in an online store or subscription service, the merchant may not rely on the original card number for every future transaction. Instead, the payment system may use a token.
 

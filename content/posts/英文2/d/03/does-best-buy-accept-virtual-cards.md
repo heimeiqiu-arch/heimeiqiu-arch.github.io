@@ -14,8 +14,6 @@ tags:
   - Payment Declines
 ---
 
-# Does Best Buy Accept Virtual Cards? Online Payment Guide
-
 A virtual card may work for an online Best Buy purchase if the checkout system accepts the card and the issuer approves the transaction. However, acceptance is not guaranteed for every virtual Visa, Mastercard, prepaid card, product, or order.
 
 If you want to use a virtual card to buy a laptop, monitor, phone, accessory, or another electronic product, check the payment options for your specific order before relying on it.

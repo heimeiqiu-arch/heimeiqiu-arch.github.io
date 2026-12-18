@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is a Forced Capture in Card Payments?
-
 Most card purchases follow a familiar sequence: the merchant requests authorization, receives a response, and later captures the approved transaction.
 
 However, some payment environments can process a transaction without receiving a normal online authorization response first.

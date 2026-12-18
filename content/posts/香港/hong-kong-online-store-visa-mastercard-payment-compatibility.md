@@ -6,8 +6,6 @@ slug: "hong-kong-online-store-visa-mastercard-payment-compatibility"
 tags: ["香港信用卡", "網上付款"]
 ---
 
-# 香港網店只接受 Visa 或 Mastercard？信用卡付款前的兼容性檢查
-
 網上購物時，有些網站只顯示 Visa 標誌，有些則接受 Mastercard；也有網站同時列出兩者，但輸入卡片資料後仍然付款失敗。這不一定代表卡片失效，因為付款結果還可能受到商戶支援、卡片產品和交易驗證影響。
 
 ## 一、Visa 和 Mastercard 有甚麼分別？

@@ -15,8 +15,6 @@ categories:
   - Card Payments
 ---
 
-# Issuer Processor vs. Acquirer Processor: Key Differences
-
 A card payment involves two important sides: the merchant accepting the payment and the institution responsible for the customer's card.
 
 Each side needs technology to process transaction messages and maintain the relevant records. This is why the terms **issuer processor** and **acquirer processor** are used in the payment industry.

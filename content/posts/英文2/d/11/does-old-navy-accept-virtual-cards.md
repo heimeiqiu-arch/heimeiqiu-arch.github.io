@@ -14,8 +14,6 @@ tags:
 description: "Learn how to check whether a virtual card may work at Old Navy, including online checkout, billing details, returns, pending payments, and declined transactions."
 ---
 
-# Does Old Navy Accept Virtual Cards? Online Payment Guide
-
 If you shop at Old Navy for everyday clothing, denim, activewear, children's apparel, or family essentials, you may be wondering whether a virtual card can be used for an online order.
 
 Virtual cards can be convenient for eligible online payments, but acceptance depends on the retailer's current checkout options and the card issuer's rules. A card that works at one retailer may be declined at another, even when both offer online card payments.

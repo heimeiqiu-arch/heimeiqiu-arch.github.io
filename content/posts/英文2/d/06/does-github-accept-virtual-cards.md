@@ -14,8 +14,6 @@ tags:
 description: "Find out whether virtual cards may work for GitHub subscriptions, how to manage billing, and how to troubleshoot declined payments and renewals."
 ---
 
-# Does GitHub Accept Virtual Cards?
-
 GitHub is widely used to host code, collaborate on software projects, and manage development workflows. If you pay for a GitHub subscription or a paid developer feature, you may want to use a virtual card to manage the expense separately from your everyday spending.
 
 **A virtual card may work for a GitHub subscription or eligible paid feature, but acceptance is not guaranteed.** The available payment methods, your account's billing arrangement, and your issuer's authorization rules all affect the outcome.

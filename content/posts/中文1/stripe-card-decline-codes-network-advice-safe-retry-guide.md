@@ -7,8 +7,6 @@ tags: [ "PaymentIntent", "拒付", "支付失败"]
 keywords: ["Stripe decline_code 排查", "network_decline_code", "network_advice_code", "Stripe 卡支付失败", "PaymentIntent payment_failed"]
 ---
 
-# Stripe 卡片拒付排查：decline_code、network advice 与安全重试
-
 银行卡付款失败时，商家往往只看到“支付未成功”，却不知道应该让客户修改卡片信息、换一张卡，还是停止对这笔付款继续尝试。Stripe 可能返回支付失败原因、卡组织网络代码和建议码，但这些字段的详细程度取决于发卡行和卡网络提供的信息。可靠的处理逻辑应分开“给客户的提示”和“内部诊断信息”，依据失败类型采取行动，避免对同一笔交易盲目重复扣款。
 
 卡片拒付可能来自余额不足、卡号或安全码错误、发卡行风控、账户状态、地区限制或需要额外认证等原因。即使卡片信息没有错误，发卡行也可能给出 generic_decline 或 do_not_honor 等通用原因，不会把具体判断理由披露给商户。Stripe 官方建议，商户可检查 PaymentIntent 的 last_payment_error、关联 Charge 的 outcome 信息、decline code 和网络建议码，并通过 payment_intent.payment_failed 等事件掌握失败状态。[Stripe 卡片拒付指南](https://docs.stripe.com/declines/card)；[PaymentIntent API](https://docs.stripe.com/api/payment_intents)。

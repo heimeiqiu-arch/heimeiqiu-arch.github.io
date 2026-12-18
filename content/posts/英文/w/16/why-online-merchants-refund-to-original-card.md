@@ -8,7 +8,6 @@ url: "/posts/英文/why-online-merchants-refund-to-original-card/"
 categories:
   - Payment Troubleshooting
 ---
-# Why Online Merchants Refund to the Original Payment Card
 
 When you return an online purchase, cancel an order, or receive compensation for a billing error, the merchant will usually send the refund back to the original payment card. This can seem confusing if you want the money sent to a different card, especially when the original card has expired, been frozen, or been replaced.
 

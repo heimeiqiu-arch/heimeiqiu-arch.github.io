@@ -7,8 +7,6 @@ tags: [ "Bacs Direct Debit", "英国收款", "退款对账"]
 keywords: ["Stripe Bacs Direct Debit", "Bacs 延迟付款", "Bacs 退款 double credit", "Bacs Direct Debit dispute", "checkout.session.async_payment_succeeded"]
 ---
 
-# Stripe Bacs Direct Debit 延迟确认、退款与无限期赔偿风险处理
-
 Bacs Direct Debit 是英国银行账户扣款方式，适合经客户授权后进行一次性或定期收款。它与银行卡即时支付的重要区别在于：提交扣款后，付款可能仍需数个工作日才能确认成功或失败。若订单系统在客户提交授权表单后立刻发货，可能出现款项最终失败但订单已履约的情况。
 
 退款和争议也需要特别管理。Bacs 退款是 Stripe 在原始扣款之外向客户账户发起的一笔独立入账，不是原交易撤销；客户还可能在收到退款后再向银行发起争议，带来双重返还风险。本文说明如何设计订单状态、何时履约、如何跟踪退款和争议，以及怎样把 Bacs 的异步特性纳入账务对账。

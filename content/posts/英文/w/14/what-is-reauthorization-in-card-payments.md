@@ -15,8 +15,6 @@ categories:
   - "Card Payments"
 ---
 
-# What Is Reauthorization in Card Payments?
-
 Some purchases cannot be completed immediately after the original card authorization.
 
 A hotel stay may last longer than expected. A rental agreement may be extended. An online order may be shipped in several stages.

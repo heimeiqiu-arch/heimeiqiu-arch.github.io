@@ -14,8 +14,6 @@ tags:
   - Risk Management
 ---
 
-# How to Build a Payment Security Checklist for Small Businesses
-
 Small businesses may handle payments through business cards, online gateways, merchant accounts, subscription platforms, and banking applications. As a business grows, access may be shared among employees, contractors, and external service providers. Without clear procedures, it becomes difficult to know who can approve transactions or change payment settings.
 
 A practical checklist helps business owners organize responsibilities and identify gaps before they lead to financial losses.

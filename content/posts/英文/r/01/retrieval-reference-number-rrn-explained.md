@@ -8,8 +8,6 @@ categories: ["Payment Guides"]
 tags: ["retrieval reference number", "RRN", "card transaction", "payment support"]
 ---
 
-# What Is a Retrieval Reference Number (RRN) in Payments?
-
 When you contact a merchant or card provider about an unfamiliar payment, you may be asked for a transaction reference. One reference you may encounter is the **Retrieval Reference Number (RRN)**.
 
 An RRN is a reference used in certain payment-processing systems to help identify or trace a transaction. It can be useful when investigating a payment, checking transaction records, or communicating with payment support teams.

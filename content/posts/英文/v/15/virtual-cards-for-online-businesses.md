@@ -14,7 +14,6 @@ tags:
   - business expenses
   - digital payments
 ---
-# Virtual Cards for Online Businesses: A Practical Guide to Digital Payments
 
 Running an online business often means managing dozens of digital expenses at the same time.
 
