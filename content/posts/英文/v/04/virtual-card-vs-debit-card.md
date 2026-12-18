@@ -13,6 +13,7 @@ tags:
   - online payments
   - digital payments
   - payment cards
+description: "Compare virtual cards and debit cards for online payments, subscriptions, travel, and business expenses to choose the right method."
 ---
 
 Virtual cards and debit cards can both be used for online payments, but they are designed around different use cases.

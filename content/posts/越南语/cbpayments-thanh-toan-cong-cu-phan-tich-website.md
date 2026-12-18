@@ -5,6 +5,7 @@ date: 2026-10-28
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["phân tích website", "web analytics", "thanh toán SaaS"]
+description: "Hướng dẫn xác định chỉ số đo lường, kiểm tra giới hạn dữ liệu, số website, số người dùng và cách tính phí trước khi mua công cụ web analytics."
 ---
 
 Công cụ phân tích lưu lượng website giúp chủ sở hữu biết khách truy cập đến từ đâu, trang nào được xem nhiều và người dùng rời khỏi website ở bước nào. Trước khi mua gói trả phí, hãy xác định chỉ số cần theo dõi, kiểm tra giới hạn dữ liệu và hiểu cách nhà cung cấp tính phí.

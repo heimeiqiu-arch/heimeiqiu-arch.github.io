@@ -17,6 +17,7 @@ tags:
   - recurring payments
   - business expenses
   - remote team expenses
+description: "Learn how virtual cards help remote teams organize recurring online tool payments and separate different categories of digital work expenses."
 ---
 
 Remote work has changed the way individuals and businesses manage daily operations. Instead of relying entirely on physical offices and traditional software, remote teams often use a wide range of online tools for communication, project management, file sharing, customer management, and collaboration.

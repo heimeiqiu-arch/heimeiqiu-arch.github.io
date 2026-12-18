@@ -14,6 +14,8 @@ tags:
   - Payment Element
   - Checkout
   - 支付体验
+categories:
+  - "支付开发"
 ---
 
 Stripe Link 是 Stripe 提供的数字钱包体验，可以让已经使用 Link 的客户复用其保存的信息，缩短结账流程。商家通过 Payment Element 集成时，Link 可以出现在支付表单中；客户可能通过邮箱识别或验证自己的 Link 账户，并选择使用已保存的付款和联系信息。

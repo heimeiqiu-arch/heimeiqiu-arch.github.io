@@ -5,6 +5,7 @@ date: 2026-10-29
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["phần mềm live chat", "chat trực tuyến", "thanh toán SaaS"]
+description: "Xác định nhu cầu trò chuyện trực tiếp, chatbot, phân tuyến nhóm, chuyển sang ticket và so sánh cấp gói trước khi thanh toán phần mềm live chat."
 ---
 
 Phần mềm live chat cho phép doanh nghiệp trò chuyện với khách truy cập website theo thời gian thực, trả lời câu hỏi trước khi mua hàng và chuyển cuộc trò chuyện cho nhân viên hỗ trợ. Khác với hệ thống ticket tập trung vào quản lý yêu cầu theo trạng thái, live chat chú trọng widget trên website, phân tuyến cuộc trò chuyện và thời gian phản hồi trực tiếp.

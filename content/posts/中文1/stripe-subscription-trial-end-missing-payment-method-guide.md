@@ -5,6 +5,8 @@ description: "讲解 Stripe Subscription 的 trial_settings.end_behavior，在�
 slug: "stripe-subscription-trial-end-missing-payment-method-guide"
 tags: [ "Subscriptions", "Trial", "Billing"]
 keywords: ["Stripe 试用期结束无付款方式", "trial_settings missing_payment_method", "Stripe trial end cancel pause", "Stripe create_invoice 试用", "customer.subscription.trial_will_end"]
+categories:
+  - "支付与账单"
 ---
 
 免费试用能让客户先体验服务，但试用结束时未必已经提供了付款方式。若系统没有提前定义处理规则，客户可能在没有付款能力的情况下继续使用付费功能，或者意外收到一张无法支付的账单。Stripe Subscription 提供 trial_settings.end_behavior.missing_payment_method 设置，在试用到期而客户没有附加付款方式时，可以选择取消订阅、暂停订阅，或创建 Invoice。该选择应与产品权限、提醒计划和客服流程一起设计。

@@ -14,6 +14,8 @@ keywords:
   - Stripe 弃单恢复
   - Checkout Session 重新创建
   - Stripe 订单状态同步
+categories:
+  - "支付开发"
 ---
 
 客户打开 Stripe Checkout 页面后没有完成付款，是不是订单失败了？Session 过期后能不能继续使用原链接？要不要给客户发一封恢复邮件？这些问题看起来只是页面行为，实际涉及库存预留、价格有效期、支付状态和重复订单。把 Checkout Session 的过期与 PaymentIntent 失败混为一谈，可能导致系统错误取消订单，或者让客户收到多个可支付链接。

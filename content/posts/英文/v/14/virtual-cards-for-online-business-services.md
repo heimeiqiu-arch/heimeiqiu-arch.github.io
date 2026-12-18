@@ -18,6 +18,7 @@ tags:
   - virtual card for business
   - recurring payments
   - digital payments
+description: "How virtual cards give online business services a separate payment method for recurring or usage billing, making charges easier to identify."
 ---
 
 Running an online business often means paying for many different digital services.

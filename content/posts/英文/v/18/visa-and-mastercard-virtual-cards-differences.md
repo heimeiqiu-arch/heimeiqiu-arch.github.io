@@ -13,6 +13,7 @@ tags:
   - virtual card
   - card network
   - online payment
+description: "Compare Visa and Mastercard virtual cards to see how both payment networks work for websites, subscriptions, and international online payments."
 ---
 
 When choosing a payment card for online transactions, many users focus on the card type, payment features, and supported merchants.

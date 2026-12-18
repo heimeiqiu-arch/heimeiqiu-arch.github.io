@@ -14,6 +14,8 @@ keywords:
   - Stripe 退款失败
   - Stripe 部分退款
   - refund.updated webhook
+categories:
+  - "支付问题"
 ---
 
 客户提交退款申请后，商家通常会先在 Stripe Dashboard 或 API 中创建 Refund。创建成功并不等于客户银行已经显示退款，也不一定意味着整笔付款都已退款。不同支付方式的退款处理速度和状态变化不同，退款对象还可能经历 pending、成功或失败。若商家把“退款请求已提交”直接显示成“退款已到账”，容易引发客户投诉和财务差异。

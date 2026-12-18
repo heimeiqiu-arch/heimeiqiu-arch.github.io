@@ -12,6 +12,7 @@ tags:
   - Travel Payments
   - Online Bookings
   - Card Payments
+description: "See how to verify Airbnb payment options, card restrictions, and booking amounts before paying with a virtual Visa or Mastercard."
 ---
 
 A virtual card may work for an Airbnb reservation if it is accepted by the checkout system and approved by the card issuer. However, Airbnb does not guarantee that every virtual card will work for every guest, country, or booking.

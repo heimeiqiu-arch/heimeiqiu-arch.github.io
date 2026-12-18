@@ -16,6 +16,7 @@ tags:
   - digital subscriptions
   - recurring billing
   - online payments
+description: "Learn how virtual cards handle recurring billing, card verification, and authorization checks, plus what causes subscription payments to fail."
 ---
 Virtual cards are commonly used for online purchases, but many people also want to know whether they can use a virtual card for subscription services.
 

@@ -14,6 +14,8 @@ keywords:
   - Stripe 前端支付密钥
   - Stripe publishable key secret key 区别
   - Stripe client_secret 泄露处理
+categories:
+  - "支付开发"
 ---
 
 在 Stripe 支付集成中，浏览器或移动端需要使用 PaymentIntent 的 client_secret 完成支付确认。它的名称里有“secret”，容易让开发者产生两种相反误解：有人把它当成服务端 API 密钥，完全不敢下发到前端；也有人把它当普通订单编号，放进日志、分析事件或可公开访问的网页源码中。

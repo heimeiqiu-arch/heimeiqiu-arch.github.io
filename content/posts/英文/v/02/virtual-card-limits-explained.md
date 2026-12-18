@@ -13,6 +13,7 @@ tags:
   - virtual card transactions
   - card spending limits
   - digital payments
+description: "Learn how virtual card transaction limits control spending and risk, why payments decline despite enough balance, and how limits vary by provider."
 ---
 
 A virtual card may look like an ordinary payment card, but it can have specific transaction restrictions.

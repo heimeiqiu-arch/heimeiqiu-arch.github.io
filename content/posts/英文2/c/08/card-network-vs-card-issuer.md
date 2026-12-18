@@ -6,6 +6,7 @@ draft: false
 description: "Learn the difference between a card network and a card issuer, how Visa and Mastercard work with financial institutions, and who handles card approvals."
 categories: ["Payment Guides"]
 tags: ["card network", "card issuer", "card payments"]
+slug: "card-network-vs-card-issuer"
 ---
 
 When you pay online or in a shop, several organisations may work behind the scenes. Two important participants are the **card network** and the **card issuer**. They are connected, but they do different jobs.

@@ -9,7 +9,7 @@ tags:
   - "thanh toán hàng không"
   - "mua thêm hành lý"
   - "chọn chỗ ngồi"
-
+description: "Cách thanh toán phí mua thêm hành lý ký gửi, chọn chỗ ngồi và tiện ích bổ sung khi bay quốc tế trên website hãng hoặc trang quản lý đặt chỗ."
 ---
 
 Khi đặt vé máy bay quốc tế, nhiều hành khách thường chỉ quan tâm đến giá vé và lịch trình bay. Tuy nhiên, sau khi hoàn tất việc đặt vé, họ có thể cần thanh toán thêm nhiều dịch vụ khác như mua thêm hành lý ký gửi, lựa chọn chỗ ngồi, đăng ký ưu tiên lên máy bay hoặc nâng cấp các tiện ích trong chuyến đi.

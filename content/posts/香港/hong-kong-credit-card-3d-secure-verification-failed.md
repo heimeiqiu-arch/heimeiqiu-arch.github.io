@@ -3,6 +3,14 @@ title: "香港信用卡付款收不到 3D Secure 驗證？SMS、銀行 App 與�
 date: 2026-10-24
 slug: "hong-kong-credit-card-3d-secure-verification-failed"
 description: "網上付款時收不到 SMS 一次性密碼、銀行 App 沒有驗證通知或 3D Secure 畫面卡住？了解常見原因及安全排查方法。"
+categories:
+  - "香港支付"
+tags:
+  - "3D Secure"
+  - "香港信用卡"
+  - "網上付款驗證"
+  - "SMS 驗證碼"
+  - "付款失敗排查"
 ---
 
 網上購物時，付款頁面有時會要求持卡人額外驗證身分，例如輸入 SMS 一次性密碼，或在銀行 App 確認交易。這類流程通常與 3D Secure 等信用卡網上交易驗證機制有關。

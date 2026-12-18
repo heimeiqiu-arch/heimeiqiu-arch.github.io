@@ -11,6 +11,7 @@ tags:
   - "Virtual Cards"
   - "Software Subscriptions"
   - "Business Payments"
+description: "Check Microsoft 365 virtual card eligibility by billing market, direct or reseller purchase, and account options before funding a card."
 ---
 
 A virtual card may be a convenient way to pay for Microsoft 365, especially if you want to separate software subscriptions from everyday spending or keep business expenses easier to track. Whether it works depends on the billing market, the payment methods Microsoft offers for your account, and the card issuer's rules.

@@ -5,6 +5,8 @@ description: "从 Stripe Billing 订阅生命周期出发，说明价格与订�
 slug: "stripe-subscription-billing-invoice-renewal-failure-guide"
 tags: [ "Stripe Billing", "订阅支付", "SaaS"]
 keywords: ["Stripe 订阅支付", "Stripe Billing", "订阅续费失败", "Stripe 发票", "订阅状态同步"]
+categories:
+  - "支付开发"
 ---
 
 订阅收费与一次性付款最大的差异，是业务关系会持续一段时间，并可能经历多次账单、付款重试、方案变更、暂停和取消。一个 SaaS 用户首次付款成功，并不意味着之后每个周期都能顺利续费；某次发票支付失败，也不一定代表订阅应立即停止。Stripe Billing 提供价格、订阅、发票和付款等对象来帮助管理周期性收费，但应用仍需把这些对象映射到自己的用户、权限和订单模型。

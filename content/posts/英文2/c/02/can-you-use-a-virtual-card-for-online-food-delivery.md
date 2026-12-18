@@ -11,6 +11,7 @@ tags:
   - Food Delivery
   - Online Payments
   - Payment Security
+description: "See how to check virtual card eligibility for food delivery apps, prepare for checkout, troubleshoot declines, and handle refunds or duplicates."
 ---
 
 Ordering food through an app or website is convenient, but payment problems can interrupt checkout or leave you unsure whether an order has gone through. A card may be declined, an authorization may remain pending, or the order page may stop responding after you submit payment.

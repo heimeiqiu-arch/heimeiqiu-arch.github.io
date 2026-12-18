@@ -5,6 +5,8 @@ description: "介绍 Stripe Financial Connections 的银行账户连接流程、
 slug: "stripe-financial-connections-bank-linking-permissions-data-guide"
 tags: [ "Financial Connections", "银行账户", "数据授权"]
 keywords: ["Stripe Financial Connections", "Stripe 银行账户连接", "Financial Connections 权限", "银行账户所有权验证", "Stripe 账户数据"]
+categories:
+  - "支付开发"
 ---
 
 有些产品需要在客户授权后连接银行账户，以验证账户所有权、查看余额或获取交易数据。Stripe Financial Connections 提供银行账户连接和数据访问能力，可用于支付、Connect 出款、账户验证或其他获授权的数据流程。连接银行账户不等于取得对所有账户数据的无限访问；平台需要明确请求哪些权限、为什么需要这些数据、何时刷新以及怎样保护信息。

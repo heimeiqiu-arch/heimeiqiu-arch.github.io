@@ -5,6 +5,8 @@ description: "介绍 Stripe Statement Descriptor 账单描述的作用、账户�
 slug: "stripe-statement-descriptor-billing-description-customer-recognition-guide"
 tags: [ "账单描述", "支付设置", "客户体验"]
 keywords: ["Stripe Statement Descriptor", "Stripe 账单描述", "银行卡账单名称", "statement descriptor suffix", "减少不认识交易"]
+categories:
+  - "支付与账单"
 ---
 
 客户在银行账单上看到一笔付款时，如果无法辨认商家名称，可能联系发卡行质疑交易或直接提出争议。Stripe Statement Descriptor（账单描述）用于帮助客户识别交易来源。设置清晰、稳定的商家名称，配合订单邮件和网站说明，可以减少“这笔扣款是什么”的客服问题。

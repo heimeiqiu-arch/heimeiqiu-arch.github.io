@@ -11,6 +11,7 @@ tags:
   - "AI Payments"
   - "Virtual Cards"
   - "Payment Troubleshooting"
+description: "Learn how OpenAI API billing differs from ChatGPT plans, when virtual cards may qualify by region and issuer, and how to respond to failed charges."
 ---
 
 OpenAI API usage is billed separately from ChatGPT consumer subscriptions. Developers and businesses using the API need to understand the billing setup for their platform account, available payment methods, and how to respond when a charge fails.

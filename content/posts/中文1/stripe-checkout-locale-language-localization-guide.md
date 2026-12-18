@@ -13,6 +13,8 @@ tags:
   - Checkout
   - 国际化
   - 支付链接
+categories:
+  - "跨境支付"
 ---
 
 面向不同国家和地区销售时，结账页语言会直接影响客户是否看得懂付款步骤。Stripe Checkout 与 Payment Links 支持多种界面语言：默认情况下，Stripe 会根据客户浏览器语言选择受支持的本地化界面；商家也可以在创建 Checkout Session 时指定 locale，或通过 Payment Link 的 URL 参数覆盖语言。

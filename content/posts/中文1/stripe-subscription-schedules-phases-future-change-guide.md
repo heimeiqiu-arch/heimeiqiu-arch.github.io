@@ -5,6 +5,8 @@ description: "介绍 Stripe Subscription Schedules 如何用 phases 预设订阅
 slug: "stripe-subscription-schedules-phases-future-change-guide"
 tags: [ "Subscription Schedules", "Billing", "订阅"]
 keywords: ["Stripe Subscription Schedules", "订阅 phases 分阶段计费", "Stripe 订阅未来套餐变更", "Subscription Schedule end_behavior", "Stripe proration 预览"]
+categories:
+  - "支付与账单"
 ---
 
 当订阅需要在未来按计划变化时，例如企业合同先按优惠价格试运行，之后切换到标准价格，或按合同约定逐期增加席位，立即修改 Subscription 往往不合适。Stripe Subscription Schedules 可以预先定义订阅生命周期和分阶段配置，让价格、数量、折扣、税务或其他订阅参数在计划的阶段边界调整。它适合固定合同与分期商业安排，但不能替商家决定客户何时收到通知、如何履约或是否需要重新同意合同。

@@ -13,6 +13,7 @@ tags:
   - subscription payments
   - recurring billing
   - online subscriptions
+description: "Find out when virtual cards support recurring subscriptions and how card type, merchant systems, and issuer rules affect automatic billing."
 ---
 
 Recurring payments are now common across the internet. Streaming services, software platforms, AI tools, cloud services, memberships, and other digital products often charge customers automatically on a weekly, monthly, or annual basis.

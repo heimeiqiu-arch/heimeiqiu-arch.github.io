@@ -14,6 +14,8 @@ keywords:
   - statement_descriptor_suffix
   - Stripe 扣款识别
   - PaymentIntent statement descriptor
+categories:
+  - "支付与账单"
 ---
 
 客户在银行卡账单上看到一串不熟悉的商户名称，可能会联系银行、向商家投诉或发起拒付。Statement Descriptor（账单描述符）用于帮助客户识别一笔交易来自哪家商户或哪笔订单。设置清楚的描述符可以减少“这笔扣款是什么”的疑问，但它不是收据，也不能代替交易邮件、客服入口或银行端的交易记录。

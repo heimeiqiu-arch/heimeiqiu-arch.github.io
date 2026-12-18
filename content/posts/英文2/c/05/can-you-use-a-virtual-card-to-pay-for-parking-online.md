@@ -11,6 +11,7 @@ tags:
   - Parking Payments
   - Mobile Payments
   - Online Payments
+description: "Check how online parking operators handle virtual cards across one-time sessions, reservations, authorization holds, and extended-stay charges."
 ---
 
 A virtual card may be accepted when you pay for parking through a website or app, but the result depends on the parking operator, its payment processor, and how the charge is handled. A one-time parking session, a reservation made in advance, and an account that stores payment details can all work differently.

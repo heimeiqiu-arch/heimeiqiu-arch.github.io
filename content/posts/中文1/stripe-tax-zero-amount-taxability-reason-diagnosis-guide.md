@@ -5,6 +5,8 @@ description: "讲解 Stripe Tax 返回零税的常见原因，重点区分 not_c
 slug: "stripe-tax-zero-amount-taxability-reason-diagnosis-guide"
 tags: ["Stripe Tax", "taxability_reason", "Reverse Charge", "税务排查", "发票"]
 keywords: ["Stripe Tax 零税", "taxability_reason", "not_collecting Stripe Tax", "reverse_charge Stripe", "Stripe Tax 注册排查"]
+categories:
+  - "支付问题"
 ---
 
 Stripe Tax 计算得到零税额，不一定意味着税务计算失败，也不一定说明该笔交易在法律上完全免税。可能的原因包括商家尚未在该客户所在地完成税务注册、商品税码被设置为不征税、客户符合免税条件、交易适用 reverse charge、所在地或产品不受支持，或者当地确实没有应缴税款。

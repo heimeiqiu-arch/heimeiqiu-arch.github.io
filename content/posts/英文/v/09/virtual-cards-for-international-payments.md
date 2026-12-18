@@ -13,6 +13,7 @@ tags:
   - global payment
   - online payment
   - digital payment
+description: "Understand how virtual cards handle currency differences, regional restrictions, payment compatibility, and merchant rules for global transactions."
 ---
 
 The growth of global e-commerce and digital services has changed how people make payments.

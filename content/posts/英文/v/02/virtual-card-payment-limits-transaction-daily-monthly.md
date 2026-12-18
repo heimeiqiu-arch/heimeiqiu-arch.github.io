@@ -16,6 +16,7 @@ tags:
   - online payments
   - card spending limits
   - digital payments
+description: "Understand how transaction, daily, and monthly payment limits work on virtual cards and why exceeding a limit causes declines despite enough funds."
 ---
 
 Virtual cards are widely used for online shopping, software subscriptions, digital services, and international payments. One important feature that users often overlook is the **payment limit** attached to a virtual card.

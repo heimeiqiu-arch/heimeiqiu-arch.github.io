@@ -11,6 +11,7 @@ tags:
   - Gym Memberships
   - Recurring Payments
   - Online Payments
+description: "Find out what to check before using a virtual card for an online gym membership, how renewal charges work, and what to do if the gym declines it."
 ---
 
 A virtual card may work for an online gym membership, but acceptance depends on the gym, its payment processor, and the type of membership. The important question is not only whether the first payment goes through, but also whether the gym can charge the card again for renewals, fees, or changes to your plan.

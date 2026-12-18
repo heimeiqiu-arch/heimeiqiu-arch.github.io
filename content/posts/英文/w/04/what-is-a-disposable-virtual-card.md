@@ -13,6 +13,7 @@ tags:
   - virtual card security
   - online payment
   - digital payment
+description: "Learn how disposable virtual cards work for temporary or limited-use online payments while reducing exposure of your regular card details."
 ---
 
 As online payments continue to grow, payment security has become an important concern for many users.

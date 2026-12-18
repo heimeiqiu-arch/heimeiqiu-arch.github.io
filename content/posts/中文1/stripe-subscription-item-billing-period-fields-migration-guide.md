@@ -5,6 +5,8 @@ description: "针对 Stripe API Basil 版本变化，讲解 current_period_start
 slug: "stripe-subscription-item-billing-period-fields-migration-guide"
 tags: ["Stripe Billing", "Subscription", "Subscription Item", "API Version", "迁移"]
 keywords: ["Stripe current_period_start 移除", "Subscription Item current_period_end", "Stripe Basil billing periods", "customer.subscription.updated previous_attributes", "Stripe 订阅周期迁移"]
+categories:
+  - "支付开发"
 ---
 
 一些 Stripe Billing 集成将 `current_period_start` 和 `current_period_end` 作为 Subscription 的顶层字段，用来计算续费提醒、套餐到期时间、权益周期和报表月份。Stripe 的 API Changelog 在 Basil 版本中将这些周期字段从 Subscription 移到 Subscription Item。升级到受影响的 API 版本后，继续读取 Subscription 顶层字段的代码可能拿不到预期值，甚至因字段不存在而让续费与权益逻辑失效。

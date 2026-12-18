@@ -17,6 +17,7 @@ tags:
   - online learning
   - subscription payments
   - digital payments
+description: "Learn how virtual cards work on online learning platforms, how they separate course expenses, and why acceptance and billing rules vary."
 ---
 
 Online learning has become an important part of professional development, education, and personal skill building. People can now purchase courses, memberships, certifications, training programs, and educational software from platforms around the world.

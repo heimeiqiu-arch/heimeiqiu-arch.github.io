@@ -5,6 +5,8 @@ description: "说明 Stripe Issuing issuing_authorization.request 的同步处�
 slug: "stripe-issuing-realtime-authorization-webhook-decision-guide"
 tags: ["Stripe Issuing", "Authorization", "Webhook", "实时风控", "发卡"]
 keywords: ["issuing_authorization.request", "Stripe Issuing 实时授权", "Stripe 授权 webhook 2 秒", "Stripe Autopilot", "Stripe Issuing authorization endpoint"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Issuing 可以在持卡人刷卡或进行其他符合条件的交易时，将实时授权请求发送到平台配置的同步 webhook。平台根据卡片、持卡人、商户、金额和内部预算规则，在限定时间内直接批准或拒绝授权。这种流程适合企业卡、员工支出卡和平台卡业务，需要在消费发生时执行应用自己的资金与权限策略。

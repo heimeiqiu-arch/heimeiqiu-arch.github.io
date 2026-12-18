@@ -5,6 +5,8 @@ description: "介绍 Stripe Sigma 在 Dashboard 中查询支付、发票、订�
 slug: "stripe-sigma-sql-payment-subscription-reconciliation-guide"
 tags: ["Stripe Sigma", "SQL", "数据分析", "支付对账", "订阅"]
 keywords: ["Stripe Sigma SQL", "Stripe Sigma 报表", "Stripe 交易数据分析", "Stripe 订阅收入查询", "Stripe Sigma scheduled query"]
+categories:
+  - "支付与账单"
 ---
 
 支付和订阅业务的数据分散在付款、退款、客户、发票、余额交易和订阅等不同对象中。只在 Dashboard 逐个搜索交易，适合排查单笔问题，却很难稳定回答“本月退款率是否变化”“哪些付款方式的失败增多”“订阅续费收入和实际到账有什么差异”等运营问题。Stripe Sigma 提供 Dashboard 内的 SQL 查询环境，团队可以从 Stripe 数据中构建自定义报告，并保存查询重复使用。[Stripe Sigma 产品介绍](https://stripe.com/sigma)；[Dashboard 搜索与 Sigma 说明](https://docs.stripe.com/dashboard/search)。

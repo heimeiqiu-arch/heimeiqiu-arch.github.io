@@ -15,6 +15,8 @@ tags:
   - Apple Pay
   - Google Pay
   - 数字钱包
+categories:
+  - "支付指南"
 ---
 
 Stripe Issuing 卡片可以加入 Apple Pay、Google Pay 等数字钱包。持卡人可以自己在手机钱包应用中输入卡片资料，也可以从发卡企业的 App 或网站点击“添加到钱包”，由应用启动 Push Provisioning 流程。两种方式都需要正确的卡片、持卡人信息和钱包平台批准，但工程工作量和用户体验不同。

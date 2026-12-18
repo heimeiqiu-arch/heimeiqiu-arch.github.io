@@ -5,6 +5,7 @@ date: 2026-10-25
 draft: false
 categories: ["Quản lý tài chính"]
 tags: ["hóa đơn online", "quản lý chi phí", "chứng từ thanh toán"]
+description: "Cách lưu trữ hóa đơn và chứng từ giao dịch online có cấu trúc để dễ đối chiếu sao kê, theo dõi chi phí và làm cơ sở yêu cầu hoàn tiền khi cần."
 ---
 
 Khi mua phần mềm, trả phí công cụ AI, đăng ký dịch vụ đám mây hoặc đặt hàng từ website nước ngoài, người dùng thường chỉ quan tâm đến việc giao dịch có thành công hay không. Sau vài tuần, khi cần kiểm tra khoản phí, yêu cầu hoàn tiền hoặc tổng hợp chi phí cho công việc, họ lại phải tìm email cũ, mở nhiều tài khoản và đối chiếu các dòng sao kê không rõ tên người bán.

@@ -7,6 +7,11 @@ slug: "online-card-payment-fails-without-error-message"
 url: "/posts/英文/online-card-payment-fails-without-error-message/"
 categories:
   - Payment Troubleshooting
+tags:
+  - "card payment failure"
+  - "online checkout"
+  - "duplicate charges"
+  - "payment troubleshooting"
 ---
 
 An online card payment can fail even when the checkout page does not display a useful error. The page may stop loading, return to the shopping cart, show a spinning indicator indefinitely, or simply appear to do nothing after you click the payment button.

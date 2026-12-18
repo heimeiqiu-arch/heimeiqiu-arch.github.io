@@ -14,6 +14,8 @@ keywords:
   - Stripe Tap to Pay iPhone Android
   - Stripe Terminal Location 配置
   - Tap to Pay 设备兼容性
+categories:
+  - "支付开发"
 ---
 
 Tap to Pay 让符合条件的手机在支持的国家和集成环境中接受非接触式卡片或数字钱包付款，不需要额外配一台实体读卡器。对上门服务、快闪店、餐饮外场或临时柜台来说，这能减少设备携带和库存管理；对开发团队来说，它仍然是 Stripe Terminal 集成的一部分，需配置账户、地点、应用、设备与付款流程。

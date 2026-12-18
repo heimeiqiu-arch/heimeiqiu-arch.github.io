@@ -6,6 +6,7 @@ draft: false
 description: "Understand what a retrieval reference number is, how RRN helps identify card transactions, and when merchants or card providers may ask for it."
 categories: ["Payment Guides"]
 tags: ["retrieval reference number", "RRN", "card transaction", "payment support"]
+slug: "retrieval-reference-number-rrn-explained"
 ---
 
 When you contact a merchant or card provider about an unfamiliar payment, you may be asked for a transaction reference. One reference you may encounter is the **Retrieval Reference Number (RRN)**.

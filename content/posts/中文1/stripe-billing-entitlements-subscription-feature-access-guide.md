@@ -5,6 +5,8 @@ description: "介绍 Stripe Billing Entitlements 如何把产品功能、订阅�
 slug: "stripe-billing-entitlements-subscription-feature-access-guide"
 tags: [ "Billing", "Entitlements", "订阅"]
 keywords: ["Stripe Entitlements 权益管理", "Stripe 订阅功能权限", "active_entitlement_summary.updated", "Stripe 产品功能映射", "订阅授权同步"]
+categories:
+  - "支付开发"
 ---
 
 订阅系统经常遇到一个实际问题：客户买了某个套餐，应用究竟应该开放哪些功能？如果权限规则散落在价格 ID 判断、数据库布尔字段和前端条件里，套餐一调整就容易遗漏。Stripe Billing Entitlements 提供一套将产品所包含功能、客户购买和当前权益关联起来的机制。商家可以在 Stripe 中定义功能，并把这些功能关联到产品，再根据客户的有效权益控制应用访问。

@@ -11,6 +11,7 @@ tags:
   - Car Rental
   - Payment Authorization
   - Travel Payments
+description: "Learn why a virtual card may work for an online car rental booking yet fail at counter pickup, and which payment rules to verify before booking."
 ---
 
 A virtual card can be convenient for paying online, including some car-rental reservations. However, booking a vehicle online and collecting it at the rental counter are two different payment situations. A card that works for the initial reservation may not meet the rental company's requirements when you pick up the car.

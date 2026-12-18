@@ -12,6 +12,8 @@ keywords:
 tags:
   - 支付方式
   - 瑞典
+categories:
+  - "跨境支付"
 ---
 
 Swish 是瑞典常用的移动支付方式，客户通过 Swish App 和 Swedish BankID 授权付款。桌面用户扫描结账页面的二维码，移动用户通常跳转到 Swish App，再返回商家页面。Stripe 会立即通知商家付款成功或失败，但客户需要在有限时间内完成授权。若支付过期，PaymentIntent 会回到需要付款方式的状态，用户必须重新发起支付。

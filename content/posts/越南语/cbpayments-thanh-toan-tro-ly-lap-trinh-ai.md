@@ -5,6 +5,7 @@ date: 2026-10-30
 draft: true
 categories: ["Thanh toán quốc tế"]
 tags: ["trợ lý lập trình AI", "AI coding assistant", "phần mềm phát triển"]
+description: "Cách chọn trợ lý lập trình AI phù hợp quy trình IDE hoặc dòng lệnh, thử nghiệm trên dự án nhỏ và thanh toán gói trả phí quốc tế."
 ---
 
 Trợ lý lập trình AI có thể giúp giải thích mã nguồn, đề xuất cách sửa lỗi, tạo kiểm thử, viết tài liệu và hỗ trợ hiểu một dự án lớn. Một số công cụ hoạt động ngay trong trình soạn thảo, trong khi công cụ khác có ứng dụng riêng hoặc giao diện dòng lệnh. Nhiều dịch vụ cung cấp hạn mức miễn phí, nhưng các tính năng nâng cao thường nằm trong gói trả phí.

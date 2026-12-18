@@ -5,6 +5,8 @@ description: "梳理 Stripe Terminal 收取小费的不同路径，解释美国�
 slug: "stripe-terminal-tipping-on-reader-on-receipt-paymentintent-guide"
 tags: ["Stripe Terminal", "Tipping", "PaymentIntent", "线下收款", "对账"]
 keywords: ["Stripe Terminal 小费", "Stripe Terminal tipping", "on-receipt tipping", "PaymentIntent over-capture", "Stripe Tap to Pay 小费"]
+categories:
+  - "支付开发"
 ---
 
 餐饮、出行和个人服务等线下业务，常常需要在结账时让客户选择小费。Stripe Terminal 的小费体验可能由读卡器、商家应用或授权后的收据流程完成。不同方式对应不同的 PaymentIntent 金额和授权时点；不能只在销售系统里单独加一条 gratuity 数字，而不确认 Stripe 最终捕获了多少资金。

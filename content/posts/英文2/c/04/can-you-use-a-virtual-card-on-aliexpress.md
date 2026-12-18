@@ -12,6 +12,7 @@ tags:
   - international online shopping
   - currency conversion
   - payment troubleshooting
+description: "See what to check before paying with a virtual card on AliExpress, how currency conversion affects orders, and what to do if refunds are delayed."
 ---
 
 AliExpress connects shoppers with sellers offering products across a wide range of categories. If you want to pay online without using the details of your everyday payment card, you may be wondering whether a virtual card can be used for an AliExpress order.

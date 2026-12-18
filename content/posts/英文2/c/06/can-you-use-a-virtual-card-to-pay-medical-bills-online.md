@@ -11,6 +11,7 @@ tags:
   - Medical Bills
   - Healthcare Payments
   - Online Payments
+description: "Learn what to check before paying medical bills online with a virtual card, including patient portal card rules and proper account crediting."
 ---
 
 A virtual card may be accepted for some medical bills paid online, including eligible invoices from healthcare providers, clinics, laboratories, or other medical services. However, acceptance depends on the provider's billing system, the card type, and the payment terms.

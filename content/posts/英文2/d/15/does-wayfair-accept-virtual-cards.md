@@ -12,6 +12,7 @@ tags:
   - home furnishings
   - online shopping
   - payment troubleshooting
+description: "Learn how to check if a virtual card works on Wayfair, what card restrictions to review before checkout, and how to fix order payment errors."
 ---
 
 If you are buying furniture, lighting, rugs, storage products, or home accessories from Wayfair, you may be wondering whether you can pay with a virtual card. Whether it works depends on the payment options offered for your order, the restrictions attached to your card, and the issuer's authorization decision.

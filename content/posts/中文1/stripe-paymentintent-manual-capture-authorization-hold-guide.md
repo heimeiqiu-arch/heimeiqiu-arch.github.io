@@ -5,6 +5,8 @@ description: "介绍 Stripe manual capture 的适用场景、授权与捕获状�
 slug: "stripe-paymentintent-manual-capture-authorization-hold-guide"
 tags: [ "PaymentIntent", "手动捕获", "银行卡支付"]
 keywords: ["Stripe manual capture", "Stripe 手动捕获", "PaymentIntent requires_capture", "银行卡预授权", "先授权后扣款"]
+categories:
+  - "支付开发"
 ---
 
 某些业务需要先确认客户的支付方式和可用额度，再根据实际履约金额完成扣款。例如酒店入住后结算、餐厅根据最终消费金额收款、仓库确认订单库存后再扣款。Stripe PaymentIntent 支持在受支持的场景中把授权和捕获分成两步：客户先授权，资金暂时保留；商家稍后捕获（capture）实际金额。它不是所有支付方式都支持的通用方案，授权有效期与发卡行规则也会变化。

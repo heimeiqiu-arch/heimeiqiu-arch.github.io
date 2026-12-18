@@ -13,6 +13,8 @@ tags:
   - 3D Secure
   - Radar
   - PaymentIntent
+categories:
+  - "支付开发"
 ---
 
 Stripe 的 request_three_d_secure 参数可用于设置银行卡付款中 3D Secure 的请求偏好。常见取值为 automatic、any 和 challenge。很多商家看到参数中有 challenge，就以为可以完全控制客户是否弹出验证；实际上，这些值是向 Stripe 和支付网络表达偏好，最终的认证流程还会受到发卡行、卡片能力和交易规则影响。

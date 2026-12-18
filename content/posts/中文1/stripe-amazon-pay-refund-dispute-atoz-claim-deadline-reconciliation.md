@@ -12,6 +12,8 @@ keywords:
 tags:
   - Amazon Pay
   - 钱包支付
+categories:
+  - "支付与账单"
 ---
 
 Stripe 支持在部分国家为商户处理 Amazon Pay。消费者使用 Amazon 账户中保存的配送和付款资料完成结账，授权后 Stripe 会确认支付。但 Amazon Pay 的争议体系包含常见拒付和 A-to-z Guarantee 索赔，两者的客户申诉期限、商家证据截止时间和费用处理不完全相同。商户如果只看到一条 dispute webhook 就按统一信用卡争议模板回复，可能错过更短的 A-to-z 证据期限。

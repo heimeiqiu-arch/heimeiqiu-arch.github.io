@@ -18,6 +18,7 @@ tags:
   - virtual card for business
   - recurring payments
   - expense management
+description: "Use virtual cards to track recurring business charges, control spending, manage billing dates, and avoid sharing your primary card online."
 ---
 
 Online businesses often have many different expenses to manage. Software subscriptions, cloud services, advertising platforms, communication tools, design software, AI services, website services, and other digital products may all require online payments.

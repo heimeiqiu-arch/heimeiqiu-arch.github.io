@@ -6,6 +6,7 @@ draft: false
 description: "Understand how hotel and car rental card deposits work, why they reduce available balance, how long holds may last, and what to check before paying."
 categories: ["Payment Guides"]
 tags: ["hotel card deposit", "car rental deposit", "card authorisation hold", "available balance"]
+slug: "hotel-car-rental-card-deposits-explained"
 ---
 
 When checking into a hotel or collecting a rental car, you may be asked to provide a payment card even if you have already paid for the booking.

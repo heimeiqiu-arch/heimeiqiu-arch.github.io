@@ -14,6 +14,8 @@ keywords:
   - Stripe Payment Link optional_items
   - Stripe Checkout 附加商品
   - Stripe 付款链接订单校验
+categories:
+  - "支付与账单"
 ---
 
 销售一个主商品时，有时希望客户在付款页面顺便选择相关附加项，例如礼品包装、延长服务、配件或一次性支持。若为每一种组合都创建独立付款链接，链接数量会迅速膨胀；若把所有商品都放进固定购物车，客户又可能无法只买主商品。Stripe Payment Links 支持在结账中展示可选商品的能力，可用于构建相对简单的加购流程。

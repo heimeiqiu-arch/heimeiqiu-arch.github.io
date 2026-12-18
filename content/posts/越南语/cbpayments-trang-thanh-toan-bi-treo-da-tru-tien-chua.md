@@ -5,6 +5,7 @@ date: 2026-10-25
 draft: false
 categories: ["Thanh toán trực tuyến"]
 tags: ["trang thanh toán bị treo", "giao dịch online", "tránh thanh toán trùng"]
+description: "Cách xử lý khi trang thanh toán bị treo: tránh bấm lặp lại gây trừ tiền trùng, kiểm tra trạng thái đơn hàng và giao dịch trước khi thử lại."
 ---
 
 Bạn nhấn nút thanh toán trên một website nước ngoài, màn hình quay liên tục nhưng không chuyển sang trang xác nhận. Bạn không biết đơn hàng đã được tạo hay chưa, còn tài khoản thanh toán có thể đã hiển thị một giao dịch mới. Trong tình huống này, phản ứng thường gặp là bấm nút thanh toán thêm lần nữa hoặc tải lại trang nhiều lần. Tuy nhiên, nếu yêu cầu đầu tiên đã được gửi đến hệ thống xử lý thanh toán, thao tác lặp lại có thể tạo thêm một yêu cầu giao dịch.

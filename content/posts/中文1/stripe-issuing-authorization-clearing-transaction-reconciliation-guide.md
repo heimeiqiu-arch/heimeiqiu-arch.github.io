@@ -14,6 +14,8 @@ keywords:
   - Stripe issuing_transaction
   - Stripe Issuing authorization reversal
   - Stripe Issuing 金额变化
+categories:
+  - "支付开发"
 ---
 
 通过 Stripe Issuing 发出的卡片进行消费时，系统中会先出现授权，再出现后续交易记录。授权代表商户在刷卡当时向发卡方请求批准一笔消费；最终清算可能稍后提交，金额也可能与最初授权不同。若应用只把授权当成已经扣款，或者把授权撤销当作交易退款，卡片余额、用户账单和内部财务账本就容易出现差异。

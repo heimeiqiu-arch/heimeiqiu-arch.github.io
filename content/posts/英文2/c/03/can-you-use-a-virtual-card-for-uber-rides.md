@@ -11,6 +11,7 @@ tags:
   - Uber Payments
   - Ride-Hailing
   - Card Payments
+description: "Find out when Uber accepts virtual cards, what to check before requesting a trip, and how to troubleshoot a declined ride-hailing payment."
 ---
 
 You may be able to use a virtual card to pay for Uber rides if the card is eligible for the payment options available in your Uber account. However, acceptance is not guaranteed for every card, country, or transaction.

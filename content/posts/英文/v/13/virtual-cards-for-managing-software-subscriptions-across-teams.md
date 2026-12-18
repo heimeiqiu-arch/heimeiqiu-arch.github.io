@@ -17,6 +17,7 @@ tags:
   - business payments
   - software expenses
   - online payment management
+description: "Use virtual cards to organize team software subscriptions, clarify ownership, and spot unused accounts or overlapping software expenses."
 ---
 
 As businesses grow, software subscriptions often become spread across different teams and departments. Marketing may use advertising and analytics platforms, developers may rely on cloud and development tools, while operations teams may use accounting, communication, and workflow software.

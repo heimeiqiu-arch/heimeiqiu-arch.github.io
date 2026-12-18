@@ -14,6 +14,8 @@ tags:
   - 支付安全
   - Shared Payment Tokens
   - Agentic Commerce
+categories:
+  - "支付开发"
 ---
 
 当消费者让 AI 代理搜索商品、比较选项并代为完成购买时，付款流程需要解决一个核心问题：代理如何在不接触客户完整卡片凭据的情况下完成付款，同时确保它只在客户许可的范围内行动。Stripe 的 Shared Payment Tokens（SPT）是面向代理商务的一种支付能力，让代理在客户授权和受控范围下发起交易，而不暴露底层支付凭据。

@@ -14,6 +14,8 @@ keywords:
   - VerificationSession requires_input
   - Stripe Identity webhook
   - Stripe 身份验证结果确认
+categories:
+  - "支付开发"
 ---
 
 如果网站需要用户提交身份证件或完成自拍验证，Stripe Identity 可以通过 VerificationSession 管理验证流程。托管式流程让用户在 Stripe 提供的页面完成所需步骤，商户后端负责创建会话、把合适的链接交给经过授权的用户，并在之后根据会话状态处理业务。实现看似只要生成一个 URL，但会话生命周期、客户重试、安全访问和最终结果确认都需要明确设计。

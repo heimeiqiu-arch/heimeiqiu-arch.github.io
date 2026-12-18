@@ -17,6 +17,7 @@ tags:
   - virtual card for advertising
   - online payments
   - business payments
+description: "Tips for using virtual cards on ad platforms, covering expense separation, billing systems, verification rules, and regional requirements."
 ---
 
 Online advertising can generate many different types of payments. Marketers and businesses may pay for search campaigns, social media advertising, display ads, sponsored content, analytics tools, and other digital marketing services.

@@ -5,6 +5,7 @@ date: 2026-10-30
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["AI video generator", "tạo video AI", "video từ văn bản", "AI video tools"]
+description: "Cách xác định loại video cần tạo và đối chiếu thời lượng, số lượt tạo, chất lượng đầu ra cùng quyền sử dụng thương mại trước khi mua gói video AI."
 ---
 
 Công cụ tạo video bằng AI cho phép người dùng biến mô tả văn bản, hình ảnh hoặc ý tưởng thành những đoạn video có chuyển động. Thay vì phải tự quay và dựng toàn bộ cảnh, người dùng có thể mô tả nội dung mong muốn để hệ thống tạo ra video mẫu, sau đó tiếp tục chỉnh sửa và hoàn thiện.

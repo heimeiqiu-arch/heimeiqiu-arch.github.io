@@ -13,6 +13,8 @@ tags:
   - Checkout
   - 发票
   - 一次性付款
+categories:
+  - "支付与账单"
 ---
 
 一次性付款成功后，客户可能需要一份列出商品、金额和商家信息的付费发票，而不仅是银行卡扣款回执。Stripe Checkout 可以在创建 Session 时启用购后发票生成功能，为成功的单次付款生成一张 paid invoice，并提供可下载的发票 PDF。这个选项适用于一次性购买，不等同于订阅账单或 Stripe Invoicing 的手动开票流程。

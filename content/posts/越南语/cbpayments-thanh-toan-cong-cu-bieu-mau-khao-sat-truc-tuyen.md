@@ -5,6 +5,7 @@ date: 2026-10-29
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["công cụ khảo sát", "thu thập phản hồi", "thanh toán SaaS"]
+description: "Hướng dẫn xác định loại khảo sát, cỡ mẫu người tham gia, nhu cầu phân nhánh câu hỏi và xuất dữ liệu trước khi chọn gói và thanh toán công cụ khảo sát."
 ---
 
 Công cụ khảo sát trực tuyến giúp doanh nghiệp đo mức độ hài lòng, nghiên cứu thị trường, thu thập phản hồi sau mua hàng hoặc đánh giá trải nghiệm nhân viên. So với biểu mẫu liên hệ thông thường, khảo sát thường cần câu hỏi có logic, thang đo, phân nhánh, phân tích phản hồi và giới hạn mẫu trả lời rõ ràng.

@@ -17,6 +17,7 @@ tags:
   - transaction management
   - payment records
   - online payment management
+description: "Track multiple virtual card expenses by pairing separate cards with clear transaction records, spending categories, and regular reviews."
 ---
 
 As online payments become part of everyday business and personal spending, keeping track of transactions can become increasingly important.

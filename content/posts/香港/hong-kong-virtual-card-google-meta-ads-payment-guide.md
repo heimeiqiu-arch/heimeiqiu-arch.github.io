@@ -13,6 +13,7 @@ tags:
   - 海外廣告付款
   - 廣告帳單管理
   - 虛擬卡付款限制
+description: "介紹香港虛擬卡支付 Google Ads、Facebook 及 Instagram 等海外廣告費的扣款機制，說明帳單週期與付款門檻、失敗或重複扣款處理及廣告預算管理方法。"
 ---
 
 如果你在香港經營網上業務、跨境電商或海外網站，投放 Google Ads、Facebook Ads 或 Instagram 廣告時，可能會遇到付款方式、廣告扣款失敗及預算管理等問題。

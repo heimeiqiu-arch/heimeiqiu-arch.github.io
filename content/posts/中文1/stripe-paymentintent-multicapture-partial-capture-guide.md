@@ -14,6 +14,8 @@ keywords:
   - PaymentIntent final_capture
   - Stripe 部分捕获多次
   - Stripe 分批发货捕获
+categories:
+  - "支付开发"
 ---
 
 有些订单不是一次性发货：商品分仓配送、预订服务分阶段完成，或者商户需要先取得卡片授权，再按实际履约情况分次收取资金。普通手动捕获可以在授权后捕获一笔不超过可捕获金额的款项；Stripe PaymentIntent 的 multicapture 能力则允许在符合条件的流程中多次捕获，并保留尚未捕获的授权金额以便后续处理。

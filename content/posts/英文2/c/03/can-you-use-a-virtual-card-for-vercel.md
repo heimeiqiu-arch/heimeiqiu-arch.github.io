@@ -11,6 +11,7 @@ tags:
   - "Virtual Cards"
   - "Web Hosting"
   - "Developer Tools"
+description: "Check when Vercel accepts virtual cards by billing region and network, and why card limits matter for recurring plans and usage-based charges."
 ---
 
 If you deploy websites or applications with Vercel, you may want to use a virtual card to keep hosting expenses separate from everyday spending. A virtual card may work for eligible Vercel billing accounts, but acceptance depends on the payment methods available to your account, your billing region, and the card issuer's rules.

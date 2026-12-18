@@ -13,6 +13,7 @@ tags:
   - virtual card
   - digital payment
   - online payment
+description: "Understand how Visa and Mastercard payment networks connect cardholders, merchants, and financial institutions for online and global payments."
 ---
 
 Visa and Mastercard are two of the most recognized payment networks in the world.

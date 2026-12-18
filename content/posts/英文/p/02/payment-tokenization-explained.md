@@ -6,6 +6,7 @@ draft: false
 description: "Learn how payment tokenization replaces sensitive card details with tokens, how it works in online payments, and what it means for card security."
 categories: ["Payment Guides"]
 tags: ["payment tokenization", "card tokenization", "online payment security", "digital payments"]
+slug: "payment-tokenization-explained"
 ---
 
 When you pay online, your actual card number may not be the only piece of information used to process the transaction. Depending on the payment setup, a token may be used instead of exposing the original card details to every system involved.

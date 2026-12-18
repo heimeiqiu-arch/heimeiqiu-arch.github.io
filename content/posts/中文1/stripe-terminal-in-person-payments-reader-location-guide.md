@@ -5,6 +5,8 @@ description: "介绍 Stripe Terminal 线下收款的基本集成结构，涵盖�
 slug: "stripe-terminal-in-person-payments-reader-location-guide"
 tags: [ "Stripe Terminal", "线下收款", "支付集成"]
 keywords: ["Stripe Terminal", "Stripe 线下收款", "Stripe Reader", "Terminal Location", "线下 PaymentIntent"]
+categories:
+  - "支付开发"
 ---
 
 对于同时经营线上和线下业务的商家，门店刷卡、移动读卡器和手机 Tap to Pay 需要与现有订单系统连接。Stripe Terminal 提供线下支付集成能力，可让应用管理支付意图、门店位置和读卡器，并将线下交易纳入 Stripe 账户。硬件可用性、国家和币种要求会因地区变化，开始开发前先确认目标市场和设备支持情况。

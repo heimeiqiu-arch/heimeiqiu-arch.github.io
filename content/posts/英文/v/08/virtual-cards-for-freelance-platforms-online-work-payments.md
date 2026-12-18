@@ -17,6 +17,7 @@ tags:
   - digital payments
   - business expenses
   - online subscriptions
+description: "Use a dedicated virtual card to pay for freelance marketplaces and work tools, keep business expenses separate, and track software subscriptions."
 ---
 
 Freelancers often rely on a wide range of online platforms and digital services to find clients, manage projects, communicate with customers, and complete their work.

@@ -13,6 +13,7 @@ tags:
   - subscription billing
   - virtual card security
   - transaction investigation
+description: "Investigate unfamiliar card statement descriptors by checking parent companies, billing platforms, and subscription renewals to rule out fraud."
 ---
 
 You check your card activity and see a name you do not recognise. It may look nothing like the shop, app, or subscription you remember paying for. That can be worrying, but an unfamiliar statement descriptor does not automatically mean the transaction is fraudulent.

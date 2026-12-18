@@ -13,6 +13,8 @@ keywords:
   - Stripe Apple Pay 网站接入
   - Express Checkout Apple Pay
   - Stripe 支付域名
+categories:
+  - "支付问题"
 ---
 
 已经在 Stripe Dashboard 启用 Apple Pay，为什么结账页还是看不到 Apple Pay 按钮？钱包支付受账户配置、网站域名注册、设备和浏览器环境、客户钱包设置及支付界面组件共同影响。单纯在代码中添加 Apple Pay 图标，不能代表支付方式已经正确接入，也不能保证每个客户都会看到相同选项。

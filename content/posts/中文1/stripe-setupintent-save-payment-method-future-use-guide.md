@@ -14,6 +14,8 @@ keywords:
   - Stripe off_session
   - setup_future_usage
   - Stripe PaymentMethod
+categories:
+  - "支付开发"
 ---
 
 有些业务需要先让客户添加支付方式，但暂时不收款：例如订阅试用期开始前收集银行卡、客户在个人中心更新默认付款方式，或未来账单需要在客户不在线时自动扣款。此时直接创建一笔 PaymentIntent 再“收零元”通常不是合适的设计。Stripe SetupIntent 专门用于设置和验证未来使用的付款方式，完成时不会创建一笔普通商品付款。

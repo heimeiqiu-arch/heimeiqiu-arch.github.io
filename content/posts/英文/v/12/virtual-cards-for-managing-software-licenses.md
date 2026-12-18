@@ -18,6 +18,7 @@ tags:
   - business expenses
   - digital payments
   - software cost management
+description: "How businesses can use virtual cards to organize eligible software license payments across monthly, annual, and per-user billing cycles."
 ---
 
 Software licenses are an important part of modern business operations. Companies use licensed software for design, development, accounting, communication, project management, marketing, security, and many other tasks.

@@ -6,6 +6,7 @@ draft: false
 description: "Find out why a card payment may settle for a different amount than the checkout total, including tips, currency conversion, deposits, and adjustments."
 categories: ["Payment Guides"]
 tags: ["card payment amount", "final transaction amount", "pending card payment", "currency conversion"]
+slug: "why-final-card-charge-differs-from-checkout-total"
 ---
 
 You check out online, confirm the total, and expect your card to be charged that exact amount. Later, however, the transaction appears with a different value.

@@ -12,6 +12,7 @@ tags:
   - Subscription Payments
   - Recurring Payments
   - Payment Declines
+description: "See how to check Spotify Premium virtual card eligibility, confirm recurring billing support, troubleshoot declines, and prevent interruptions."
 ---
 
 A virtual card may work for Spotify Premium if Spotify offers card payments for your account and your card provider approves the transaction. However, not every virtual card supports recurring subscription charges, and payment options can vary by country or region.

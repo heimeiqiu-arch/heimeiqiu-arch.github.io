@@ -11,6 +11,7 @@ tags:
   - merchant name
   - card transactions
   - payment security
+slug: "why-card-statement-merchant-name-is-different"
 ---
 
 Have you ever bought something online and later noticed that the name on your card statement does not match the website you visited? This can be confusing, especially when you are trying to identify a subscription payment.

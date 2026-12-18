@@ -5,6 +5,8 @@ description: "介绍 Stripe Connect application fee 的作用与适用场景，�
 slug: "stripe-connect-application-fee-platform-fee-refund-reconciliation-guide"
 tags: [ "Stripe Connect", "Application Fee", "平台抽佣"]
 keywords: ["Stripe Connect application fee", "Stripe 平台抽佣", "Connect 平台费用", "平台佣金退款", "Stripe Connect 对账"]
+categories:
+  - "支付与账单"
 ---
 
 市场平台通常需要从商家交易中收取佣金、服务费或软件平台费用。Stripe Connect 的 application fee 可用于在适用的 Connect 付款中记录平台收取的费用，并将相应资金转至平台账户。它是 Stripe 资金流程中的对象或参数，不等于平台与商家之间的完整商业合同，也不会自动替平台决定税务、退款政策或收入确认方式。

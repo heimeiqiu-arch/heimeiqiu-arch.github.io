@@ -5,6 +5,7 @@ date: 2026-11-02
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "vận chuyển quốc tế", "thuế nhập khẩu", "phí hải quan", "thanh toán trực tuyến"]
+description: "Giải thích cách kiểm tra phí vận chuyển quốc tế, thuế nhập khẩu, VAT, phí hải quan và cách xử lý thông báo thu phí từ đơn vị giao hàng."
 ---
 
 Mua hàng từ nước ngoài ngày càng phổ biến nhờ sự phát triển của thương mại điện tử và dịch vụ vận chuyển quốc tế. Người mua có thể đặt sản phẩm từ nhiều quốc gia khác nhau và nhận hàng tại địa chỉ của mình mà không cần trực tiếp đến cửa hàng.

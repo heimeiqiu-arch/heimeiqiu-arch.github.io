@@ -11,6 +11,7 @@ tags:
   - Concert Tickets
   - Event Payments
   - Online Payments
+description: "Learn what to check before buying event tickets with a virtual card, including seller acceptance, extra verification, and handling payment issues."
 ---
 
 Buying concert tickets, festival passes, and other event admissions online can be stressful, especially when tickets sell quickly. A checkout session may expire, a payment may require extra verification, or a ticketing platform may reject a card even when the details appear correct.

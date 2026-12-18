@@ -5,6 +5,8 @@ description: "说明如何使用 Stripe iDEAL 授权收集 IBAN 和 SEPA 扣款�
 slug: "stripe-ideal-setup-future-sepa-debit-paymentmethod-guide"
 tags: [ "iDEAL", "SEPA Direct Debit", "SetupIntent"]
 keywords: ["Stripe iDEAL 保存银行账户", "iDEAL SEPA Direct Debit", "Stripe SetupIntent mandate", "SEPA 扣款授权", "generated_sepa_debit"]
+categories:
+  - "支付开发"
 ---
 
 iDEAL 适合顾客逐笔在银行或钱包界面确认付款，但它本身是一次性支付方式，顾客每次付款都需要再次认证。如果业务需要在顾客授权后通过 SEPA Direct Debit 收取后续款项，可以使用 Stripe 提供的 iDEAL 账户设置流程：顾客先通过 iDEAL 验证银行账户并同意 SEPA 扣款授权，Stripe 再生成可用于 SEPA Direct Debit 的 PaymentMethod。

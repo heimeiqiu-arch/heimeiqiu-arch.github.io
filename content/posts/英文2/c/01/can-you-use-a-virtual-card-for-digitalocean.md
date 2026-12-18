@@ -11,6 +11,7 @@ tags:
   - "Virtual Cards"
   - "Cloud Hosting"
   - "Online Payments"
+description: "Find out what determines whether DigitalOcean accepts a virtual card, including account billing settings, region limits, and issuer approval."
 ---
 
 DigitalOcean provides cloud infrastructure for developers, startups, and businesses. Customers use its services to run applications, host websites, deploy databases, and manage technical workloads. If you pay for cloud services regularly, you may want to separate infrastructure expenses from everyday spending.

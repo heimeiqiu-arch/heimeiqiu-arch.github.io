@@ -14,6 +14,8 @@ keywords:
   - Stripe webhook roll secret
   - Stripe Webhook 新旧密钥并行
   - Stripe 签名验证密钥更新
+categories:
+  - "支付开发"
 ---
 
 Webhook endpoint 的签名密钥用于验证请求确实由 Stripe 发送，并且请求体没有被篡改。密钥应保存在服务端配置或密钥管理系统中，不能放到浏览器代码、公开仓库或普通日志。如果需要定期轮换密钥，直接把 Dashboard 里的旧值替换成新值，可能导致部署尚未完成时的合法事件全部验签失败。

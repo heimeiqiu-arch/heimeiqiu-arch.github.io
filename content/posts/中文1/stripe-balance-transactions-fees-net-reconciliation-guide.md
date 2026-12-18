@@ -5,6 +5,8 @@ description: "介绍 Stripe Balance Transaction 的金额、费用、净额、pe
 slug: "stripe-balance-transactions-fees-net-reconciliation-guide"
 tags: [ "Balance Transaction", "财务对账", "支付报表"]
 keywords: ["Stripe Balance Transaction", "Stripe 余额交易", "Stripe 手续费对账", "Stripe 净额", "Stripe 财务报告"]
+categories:
+  - "支付与账单"
 ---
 
 Stripe Dashboard 中的付款金额、余额变化和银行出款不是同一个数字。每笔客户付款可能关联 Stripe 处理费用、退款、平台费用或其他余额调整，最终影响 Stripe 账户余额的净额需要结合 Balance Transaction（余额交易）查看。财务团队如果只把 PaymentIntent 金额直接当作入账金额，往往无法解释手续费、退款和跨币种差异。

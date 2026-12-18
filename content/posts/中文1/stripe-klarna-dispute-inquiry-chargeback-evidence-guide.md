@@ -5,6 +5,8 @@ description: "解析 Stripe Klarna 争议从客户询问到拒付升级的两阶
 slug: "stripe-klarna-dispute-inquiry-chargeback-evidence-guide"
 tags: [ "Klarna", "争议处理", "退款"]
 keywords: ["Stripe Klarna 争议", "Klarna inquiry 21 天", "Klarna chargeback 证据", "Stripe Klarna 退款", "charge.dispute.funds_withdrawn"]
+categories:
+  - "支付问题"
 ---
 
 Klarna 争议的处理方式与银行卡拒付不完全相同。多数 Klarna 争议会先以 inquiry（询问或查询）形式出现，留给商户一段时间直接联系客户、解释订单或处理退货。若问题在规定期间内未解决，才会升级为 chargeback（拒付争议），届时资金可能被暂扣，商户也需要提交证据。最容易造成损失的错误，是把 inquiry 当成已经可以提交证据的拒付，或忽略它直到升级后才开始联系客户。

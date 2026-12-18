@@ -11,6 +11,7 @@ tags:
   - billing descriptor
   - card statement
   - merchant payments
+slug: "card-transaction-descriptor-explained"
 ---
 
 When you check a card statement, each transaction usually includes a short description. This text may show a business name, a location, a website address or a combination of letters and numbers.

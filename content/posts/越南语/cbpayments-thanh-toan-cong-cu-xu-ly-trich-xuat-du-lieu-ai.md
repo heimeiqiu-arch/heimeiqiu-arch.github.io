@@ -5,6 +5,7 @@ date: 2026-10-30
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["AI document processing", "trích xuất dữ liệu AI", "OCR AI", "xử lý tài liệu"]
+description: "Hướng dẫn xác định loại tài liệu cần trích xuất, kiểm tra giới hạn số trang, dung lượng tải lên và tín dụng API trước khi thanh toán công cụ AI."
 ---
 
 Công cụ xử lý tài liệu bằng AI giúp tự động đọc, phân loại và trích xuất thông tin từ các tệp như PDF, hóa đơn, biểu mẫu, hợp đồng và báo cáo. Thay vì phải mở từng tài liệu rồi nhập dữ liệu thủ công, người dùng có thể sử dụng AI và công nghệ nhận dạng ký tự để chuyển nội dung thành dữ liệu có cấu trúc.

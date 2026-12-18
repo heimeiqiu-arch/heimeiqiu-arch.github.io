@@ -5,6 +5,8 @@ description: "介绍 Stripe Issuing Cardholder spending_controls 的允许/禁�
 slug: "stripe-issuing-cardholder-spending-controls-authorization-guide"
 tags: [ "Issuing", "Cardholder", "支出控制"]
 keywords: ["Stripe Issuing spending_controls", "Stripe Issuing 卡片消费限额", "Cardholder allowed_categories", "Stripe Issuing 授权事件控制", "Stripe 发卡项目"]
+categories:
+  - "支付开发"
 ---
 
 企业发卡项目通常需要限制员工或客户可以在哪里、在哪些商户类别以及以多大金额使用卡片。Stripe Issuing 为 Cardholder 提供 spending_controls，可在持卡人关联的卡片上设置类别、商户国家和金额限制。设置后，符合条件的授权会被允许，违反控制的交易可能被拒绝。设计时要把这些控制当作发卡授权规则的一部分，并结合持卡人身份要求、卡片状态、授权 webhook 和交易对账一起实施。

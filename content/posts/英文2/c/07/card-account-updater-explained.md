@@ -6,6 +6,7 @@ draft: false
 description: "Understand how card account updater services can refresh eligible stored card credentials after expiry or replacement, and why some payments still fail."
 categories: ["Payment Guides"]
 tags: ["card account updater", "expired card", "saved card payments", "recurring payments"]
+slug: "card-account-updater-explained"
 ---
 
 You replace an expired card, update the payment details in a few accounts, and assume every other saved payment will stop working. Later, a subscription you forgot about may still renew successfully.

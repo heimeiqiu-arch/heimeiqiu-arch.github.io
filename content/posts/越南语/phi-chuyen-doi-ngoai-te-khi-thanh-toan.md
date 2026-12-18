@@ -9,7 +9,7 @@ tags:
   - phí chuyển đổi ngoại tệ
   - tỷ giá
   - thanh toán quốc tế
-
+description: "Giải thích cách tính phí chuyển đổi ngoại tệ, tỷ giá quy đổi và lý do số tiền trên sao kê thẻ chênh lệch khi thanh toán online quốc tế."
 ---
 Khi mua hàng trên website nước ngoài hoặc đăng ký một dịch vụ trực tuyến tính phí bằng ngoại tệ, số tiền cuối cùng trên sao kê có thể khác số tiền bạn nhìn thấy lúc thanh toán.
 

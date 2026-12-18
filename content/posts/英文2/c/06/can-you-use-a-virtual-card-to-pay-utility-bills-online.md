@@ -11,6 +11,7 @@ tags:
   - Utility Bills
   - Online Payments
   - Recurring Payments
+description: "Check if your utility provider accepts prepaid or debit virtual cards and supports recurring or one-time billing before paying online."
 ---
 
 A virtual card may be an option for paying electricity, gas, water, internet, mobile, or other household bills online. Whether it works depends on the utility provider's payment rules, the type of card, and whether the payment is a one-time transaction or a recurring arrangement.

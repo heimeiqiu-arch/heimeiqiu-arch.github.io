@@ -12,6 +12,7 @@ tags:
   - Apple Account
   - App Payments
   - Payment Declines
+description: "See how to check Apple Account region eligibility, add a virtual card to the App Store, troubleshoot failed purchases, and avoid common errors."
 ---
 
 If you want to pay for an app, renew an Apple subscription, or purchase digital content with a virtual card, the first thing to check is whether Apple accepts that payment method in your Apple Account's country or region.

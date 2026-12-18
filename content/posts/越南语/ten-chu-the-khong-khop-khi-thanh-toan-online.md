@@ -9,7 +9,7 @@ tags:
   - tên chủ thẻ
   - thanh toán online
   - giao dịch bị từ chối
-
+description: "Hướng dẫn kiểm tra lỗi tên chủ thẻ không khớp khi thanh toán online, đối chiếu họ tên với đơn vị phát hành và cách nhập đúng trước khi thử lại."
 ---
 Bạn nhập thông tin thẻ đúng nhưng trang thanh toán vẫn báo tên chủ thẻ không khớp? Lỗi này có thể liên quan đến cách nhập tên, thứ tự họ và tên, ký tự đặc biệt hoặc quy tắc xác minh của người bán. Trong một số trường hợp, thông báo cũng có thể xuất phát từ một bước kiểm tra khác chứ không chỉ riêng tên chủ thẻ.
 

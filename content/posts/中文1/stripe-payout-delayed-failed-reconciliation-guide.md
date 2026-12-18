@@ -14,6 +14,8 @@ keywords:
   - Stripe payout.pending
   - Stripe 余额可用
   - Stripe payout reconciliation
+categories:
+  - "支付问题"
 ---
 
 Stripe 账户余额中显示有资金，不代表这笔钱已经到达银行账户。Stripe 余额会区分待处理和可用金额，支付交易经过处理后才可能进入可打款状态；自动或手动 Payout 创建后，还要经过银行和清算流程。若商家只看 Dashboard 上的余额总数，就容易误以为打款漏了；若看到 Payout 已创建就当成银行已经入账，也会导致财务记录提前确认。

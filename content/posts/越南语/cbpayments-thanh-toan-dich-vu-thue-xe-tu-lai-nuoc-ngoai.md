@@ -5,6 +5,7 @@ date: 2026-11-01
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "thuê xe quốc tế", "thuê xe tự lái", "đặt cọc thuê xe", "thanh toán trực tuyến"]
+description: "Cách thanh toán thuê xe tự lái ở nước ngoài, lựa chọn gói bảo hiểm và chuẩn bị tiền đặt cọc cùng các phụ phí phát sinh ngoài tiền thuê xe."
 ---
 
 ## Thuê xe tự lái ở nước ngoài cần chuẩn bị những gì?

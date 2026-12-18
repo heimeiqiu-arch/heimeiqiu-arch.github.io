@@ -15,6 +15,7 @@ tags:
   - card verification
   - payment verification
   - international payments
+description: "Learn why merchants check a billing address for virtual card payments, how verification works, and why mismatched details cause declines."
 ---
 
 When paying online with a virtual card, entering the card number and CVV is not always enough. Some merchants also ask for a billing address before processing the transaction.

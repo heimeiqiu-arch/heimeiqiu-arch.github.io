@@ -12,6 +12,7 @@ tags:
   - Food Delivery
   - Online Payments
   - Payment Declines
+description: "Learn what to check before using a virtual card on DoorDash, how to fix a declined payment, and what a pending charge means if an order fails."
 ---
 
 A virtual card may work on DoorDash if the payment options available for your account support the card and the issuer approves the transaction. However, not every virtual Visa, Mastercard, prepaid card, or region is guaranteed to be supported.

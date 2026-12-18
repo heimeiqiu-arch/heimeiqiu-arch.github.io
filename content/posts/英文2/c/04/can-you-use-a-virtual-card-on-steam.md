@@ -11,6 +11,7 @@ tags:
   - Steam Payments
   - Gaming Payments
   - Card Declines
+description: "Learn how Steam handles virtual cards for game purchases and Wallet funds, why Community Market verification fails, and how to resolve declines."
 ---
 
 A virtual card may work for a Steam purchase if the card, issuer, and payment method meet Steam's requirements. However, a successful game purchase and verification for the Steam Community Market are two different things. Steam's official help documentation says its self-service credit-card verification process does not currently support virtual online credit cards.

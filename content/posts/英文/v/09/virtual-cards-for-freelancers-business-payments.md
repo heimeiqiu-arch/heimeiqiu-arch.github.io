@@ -15,6 +15,7 @@ tags:
   - subscription payments
   - expense management
   - digital payments
+description: "Separate business expenses from personal cards using virtual cards to track spending, identify subscriptions, and manage online payments."
 ---
 
 Freelancers often deal with a wide range of online expenses. Software subscriptions, advertising platforms, cloud services, design tools, communication platforms, and other digital services can all require regular card payments.

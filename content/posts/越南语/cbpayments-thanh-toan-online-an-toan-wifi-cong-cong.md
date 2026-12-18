@@ -9,7 +9,7 @@ tags:
   - Wi-Fi công cộng
   - Bảo mật thanh toán
   - An toàn thẻ
-
+description: "Lưu ý bảo mật kết nối, thiết bị, trình duyệt, website thanh toán, xác thực và xử lý thông báo bất thường khi thanh toán qua Wi-Fi công cộng."
 ---
 
 Wi-Fi miễn phí tại sân bay, khách sạn, quán cà phê, trung tâm thương mại và thư viện giúp người dùng truy cập Internet thuận tiện hơn khi đi làm hoặc du lịch. Tuy nhiên, sự tiện lợi này không có nghĩa là mọi hoạt động trực tuyến đều an toàn. Khi đăng nhập tài khoản ngân hàng, mua hàng trên website nước ngoài hoặc thanh toán dịch vụ quốc tế qua một mạng không quen thuộc, bạn cần chú ý đến cả bảo mật kết nối lẫn cách quản lý thông tin thanh toán.

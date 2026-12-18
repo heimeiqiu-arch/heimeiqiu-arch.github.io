@@ -15,6 +15,7 @@ tags:
   - virtual card payments
   - online transactions
   - digital payments
+description: "How currency conversion, billing details, fraud checks, and regional restrictions affect international online shopping with a virtual card."
 ---
 International online shopping gives consumers access to products, software, digital services, and stores that may not be available in their local market. However, paying an overseas merchant can sometimes be more complicated than making a domestic purchase.
 

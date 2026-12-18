@@ -14,6 +14,8 @@ keywords:
   - Stripe Charge PaymentIntent 对象映射
   - Stripe 支付 API 升级
   - Stripe Webhook 迁移
+categories:
+  - "支付开发"
 ---
 
 较早的 Stripe 集成可能直接使用 Charges API 创建和确认付款。随着支付方式、客户认证和支付状态流程变得更复杂，PaymentIntents 成为现代支付集成的主要对象。迁移并不是把代码里的 Charge 名称全局替换成 PaymentIntent：PaymentIntent 管理一次付款尝试的生命周期，可能经历认证、处理中、成功或失败；Charge 是与具体资金尝试相关的对象，两者承担不同职责。

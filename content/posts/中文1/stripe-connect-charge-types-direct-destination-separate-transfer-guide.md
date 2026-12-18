@@ -5,6 +5,8 @@ description: "梳理 Stripe Connect 的直接收款、目的地收款、分开�
 slug: "stripe-connect-charge-types-direct-destination-separate-transfer-guide"
 tags: [ "Stripe Connect", "支付集成", "平台支付"]
 keywords: ["Stripe Connect 收款模式", "直接收款", "目的地收款", "分开收款和转账", "平台支付"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Connect 为市场平台、软件平台和多方服务产品提供了连接商家账户与处理付款的能力。开始开发之前，一个很关键的决定是：付款应当创建在哪个 Stripe 账户上，平台与服务提供者之间的资金如何分配，以及退款和争议由谁处理。Connect 的常见收款方式包括直接收款（Direct charges）、目的地收款（Destination charges），以及分开收款与转账（Separate charges and transfers）。它们都能支持平台与关联账户之间的业务，但账户归属、资金流向和责任分配并不相同。

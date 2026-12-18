@@ -13,6 +13,8 @@ tags:
   - Connect
   - 嵌入式组件
   - API 安全
+categories:
+  - "支付开发"
 ---
 
 Stripe Connect 平台需要为关联账户提供入驻、查看付款、管理争议或查看余额等功能。除了把用户跳转到 Stripe 托管页面，平台还可以在自己的产品界面中嵌入部分 Stripe Connect 功能。Account Session 是其中的关键对象：平台服务端为某个关联账户创建会话，并指定允许使用的组件和功能，再把对应的 client_secret 交给已登录的关联账户用户，供前端加载嵌入式组件。

@@ -5,6 +5,7 @@ date: 2026-11-02
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "đặt lịch khám bệnh quốc tế", "thanh toán chi phí y tế", "dịch vụ y tế nước ngoài", "thanh toán trực tuyến"]
+description: "Hướng dẫn chọn chuyên khoa, kiểm tra yêu cầu đặt cọc hay trả trước toàn bộ phí khám, múi giờ, giấy tờ và bảo hiểm khi đặt lịch y tế nước ngoài."
 ---
 
 Khi đi du lịch dài ngày, công tác, học tập hoặc sinh sống ở nước ngoài, đôi khi bạn cần đặt lịch khám tại bệnh viện hay phòng khám tư nhân. Khác với việc đến trực tiếp, đặt lịch trực tuyến thường yêu cầu người bệnh chọn chuyên khoa, bác sĩ, thời gian khám, cung cấp thông tin cá nhân và có thể thanh toán trước một khoản phí.

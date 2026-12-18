@@ -9,7 +9,7 @@ tags:
   - thẻ trả trước
   - website không chấp nhận thẻ
   - thanh toán online
-
+description: "Giải thích nguyên nhân website từ chối thẻ trả trước theo loại thẻ, quốc gia phát hành và cách người bán xử lý, cùng cách kiểm tra tương thích."
 ---
 Bạn nhập thông tin thẻ, kiểm tra số dư và làm theo hướng dẫn nhưng website vẫn báo phương thức thanh toán không được hỗ trợ. Một khả năng là người bán không chấp nhận loại thẻ bạn đang sử dụng.
 

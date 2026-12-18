@@ -18,6 +18,7 @@ tags:
   - recurring payments
   - digital payments
   - expense management
+description: "Organize business SaaS expenses with virtual cards to separate recurring cost categories and track varied billing dates and pricing."
 ---
 
 SaaS has become a core part of modern business operations. Companies use online software for project management, customer relationships, communication, accounting, marketing, cloud computing, design, development, and automation.

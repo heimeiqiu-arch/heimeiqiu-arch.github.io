@@ -5,6 +5,8 @@ description: "介绍 Stripe Alipay 的商户资格、顾客授权流程、支持
 slug: "stripe-alipay-payment-refund-currency-reconciliation-guide"
 tags: [ "Alipay", "支付宝", "跨境支付"]
 keywords: ["Stripe 支付宝接入", "Stripe Alipay 退款", "Alipay 交易编号对账", "Stripe Alipay 币种", "支付宝 Stripe 跨境收款"]
+categories:
+  - "跨境支付"
 ---
 
 面向中国消费者销售商品或服务时，Alipay 可以提供熟悉的钱包付款体验。Stripe 支持通过多个结账产品接入 Alipay，但它的商户资格、结算币种、可用 API 和退款流程都有边界。尤其要注意，Alipay 的支付授权发生在 Alipay 应用或网页中；客户返回商户网站并不应成为唯一的付款成功依据。

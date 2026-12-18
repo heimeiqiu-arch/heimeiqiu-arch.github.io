@@ -12,6 +12,8 @@ keywords:
 tags:
   - Pix
   - 巴西支付
+categories:
+  - "跨境支付"
 ---
 
 Pix 是巴西中央银行开发的实时支付系统，客户可以在银行 App 中扫描二维码或粘贴 Pix 字符串来授权付款。Stripe Pix 既支持一次性付款，也支持 Pix Automático 循环付款。两种流程不能混为一谈：一次性 Pix 在客户现场批准后通常很快确认；Pix Automático 需要客户先在银行 App 批准 mandate，后续收费还要先发送预扣通知并等待规定时间，PaymentIntent 可能持续 processing。

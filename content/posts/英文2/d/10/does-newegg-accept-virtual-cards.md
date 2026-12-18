@@ -12,6 +12,7 @@ tags:
   - electronics shopping
   - online shopping
   - payment troubleshooting
+description: "Check Newegg payment options, card type rules, and issuer authorization before buying electronics online, and see how to fix declined virtual cards."
 ---
 
 If you want to buy a laptop, computer component, monitor, storage device, or other electronics from Newegg, you may be wondering whether you can pay with a virtual card. The answer depends on the payment options available for your order, the type of card you have, and the issuer's authorization rules.

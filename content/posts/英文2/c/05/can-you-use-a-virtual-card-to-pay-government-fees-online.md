@@ -11,6 +11,7 @@ tags:
   - Government Payments
   - Online Payments
   - Payment Verification
+description: "Learn how to check whether an official government portal accepts your virtual card based on card network, issuing country, and debit or credit rules."
 ---
 
 Many government departments and public-service organizations now accept online payments for applications, document requests, registrations, and other administrative services. When paying through an official website, you may be able to use a card instead of sending a cheque or visiting an office in person.

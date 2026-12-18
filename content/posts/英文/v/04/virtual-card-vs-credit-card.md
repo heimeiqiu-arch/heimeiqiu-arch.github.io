@@ -13,6 +13,7 @@ tags:
   - online payments
   - subscription payments
   - digital payments
+description: "Understand how virtual cards differ from credit cards by digital format versus credit line access, plus how funding rules affect online payments."
 ---
 
 Virtual cards and credit cards are often mentioned together when discussing online payments, but they describe different aspects of a payment card.

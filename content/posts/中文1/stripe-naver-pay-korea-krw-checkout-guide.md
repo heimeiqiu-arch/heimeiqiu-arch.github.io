@@ -13,6 +13,8 @@ tags:
   - Naver Pay
   - 韩国支付
   - Checkout
+categories:
+  - "跨境支付"
 ---
 
 面向韩国消费者销售商品或数字服务的商家，除了银行卡，还可以评估 Naver Pay 这类本地钱包支付方式。Stripe Checkout 的 Naver Pay 流程会将客户引导到本地支付处理方完成身份验证和付款授权，再把客户带回商家网站。客户还可以选择使用 Naver Pay Points 支付购买金额的一部分或全部，具体方式以支付页面为准。

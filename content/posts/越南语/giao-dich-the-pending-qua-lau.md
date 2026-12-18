@@ -9,7 +9,7 @@ tags:
   - pending
   - giao dịch đang xử lý
   - trạng thái thanh toán
-
+description: "Giải thích trạng thái giao dịch thẻ Pending, phân biệt khoản tạm giữ trước khi hạch toán và cách kiểm tra tiến độ xử lý trước khi thanh toán lại."
 ---
 Bạn thanh toán bằng thẻ nhưng giao dịch vẫn hiển thị *Pending* hoặc “Đang xử lý” trong nhiều giờ? Bạn có thể lo lắng rằng tiền đã bị trừ nhưng đơn hàng chưa hoàn tất.
 

@@ -5,6 +5,8 @@ description: "介绍 Checkout Session 过期后的订单状态处理，说明 ch
 slug: "stripe-checkout-session-expiration-recreate-recovery-guide"
 tags: [ "Checkout Session", "Webhook", "订单恢复"]
 keywords: ["Stripe Checkout Session 过期", "checkout.session.expired 处理", "重新创建 Stripe Checkout Session", "Stripe 购物车恢复", "防止重复支付履约"]
+categories:
+  - "支付开发"
 ---
 
 客户打开 Checkout 页面后暂时离开、关闭浏览器或网络中断，原有 Checkout Session 最终可能过期。过期意味着这条支付会话已不能继续按原状态完成付款，但它不应该让商家丢失订单上下文，也不应该触发错误发货。成熟的处理流程需要把订单生命周期和 Session 生命周期分开：保留购物车或待付款订单，根据当前价格和库存重新校验，再为客户创建新的支付会话，并确保旧会话无法重复履约。

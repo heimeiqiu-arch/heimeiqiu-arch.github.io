@@ -13,6 +13,7 @@ tags:
   - online payments
   - subscription payments
   - international payments
+description: "Choose the right virtual card by matching your payment type, frequency, and merchant needs across one-time, recurring, and overseas spending."
 ---
 
 Not every online payment has the same requirements.

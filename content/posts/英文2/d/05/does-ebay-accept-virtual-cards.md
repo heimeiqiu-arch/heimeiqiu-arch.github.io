@@ -11,6 +11,7 @@ tags:
   - eBay Payments
   - Online Shopping
   - Card Payments
+description: "Check eBay checkout options, card funding types, billing details, and issuer restrictions to avoid declined payments and duplicate orders."
 ---
 
 A virtual card may work for an eBay purchase if it is supported by the relevant eBay marketplace and approved by the card issuer. However, not every virtual card is guaranteed to work for every listing, account, or transaction.

@@ -12,6 +12,7 @@ tags:
   - online shopping
   - fashion shopping
   - payment troubleshooting
+description: "Learn how to check Macy's payment options, card terms, and issuer authorization before checkout, plus what to do if a transaction fails."
 ---
 
 If you want to shop for clothing, shoes, beauty products, accessories, or home goods at Macy's, you may be considering a virtual card for checkout. Whether it works depends on the payment options available for your order, the card's terms, and the issuer's authorization decision.

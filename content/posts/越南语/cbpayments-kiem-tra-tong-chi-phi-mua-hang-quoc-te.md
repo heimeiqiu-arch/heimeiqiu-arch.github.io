@@ -9,7 +9,7 @@ tags:
   - Chi phí mua hàng
   - Phí vận chuyển
   - Thuế nhập khẩu
-
+description: "Cách rà soát phí vận chuyển, thuế, phụ phí, dịch vụ cộng thêm và quy đổi tiền tệ ở bước thanh toán để tránh trả cao hơn giá hiển thị."
 ---
 
 Khi mua hàng trên website nước ngoài, giá hiển thị trên trang sản phẩm thường không phải là số tiền cuối cùng bạn phải trả. Đến bước thanh toán, tổng chi phí có thể tăng do phí vận chuyển, thuế, phí xử lý đơn hàng, phụ phí giao hàng hoặc các khoản phí khác tùy quốc gia và phương thức mua hàng.

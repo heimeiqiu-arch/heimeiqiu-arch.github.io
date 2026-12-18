@@ -14,6 +14,7 @@ tags:
   - online payments
   - billing address
   - card security
+description: "Learn how Address Verification System (AVS) checks compare your billing address at checkout and why valid card payments can still be declined."
 ---
 
 You enter your card details, click the payment button, and suddenly the transaction is declined.

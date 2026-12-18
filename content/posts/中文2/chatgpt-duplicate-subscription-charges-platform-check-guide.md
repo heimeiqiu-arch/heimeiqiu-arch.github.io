@@ -16,6 +16,8 @@ tags:
   - 重复扣费
   - 订阅管理
   - 退款
+categories:
+  - "支付问题"
 ---
 
 发现 ChatGPT 被扣了两次钱时，先别急着再取消账户或重新付款。重复扣费最常见的一种情况，是用户先后在 chatgpt.com、Apple App Store 或 Google Play 开通过多份订阅；也可能是不同 Apple、Google 或 ChatGPT 账号分别存在有效订阅。每个平台独立管理自己的账单，取消其中一处并不会自动取消其他地方的续费。

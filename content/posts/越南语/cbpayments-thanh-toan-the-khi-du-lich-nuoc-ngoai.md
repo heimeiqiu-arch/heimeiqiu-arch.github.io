@@ -9,7 +9,7 @@ tags:
   - thanh toán khi du lịch
   - phí chuyển đổi ngoại tệ
   - giao dịch quốc tế
-
+description: "Hướng dẫn kiểm tra thẻ trước chuyến đi, tính phí chuyển đổi ngoại tệ, lưu ý hạn mức, khoản đặt cọc và phòng tránh khóa thẻ khi ở nước ngoài."
 ---
 Bạn chuẩn bị đi du lịch nước ngoài và dự định dùng thẻ để đặt khách sạn, mua vé, thanh toán tại nhà hàng hoặc chi trả cho các dịch vụ trực tuyến. Nhưng khi giao dịch bằng ngoại tệ, số tiền cuối cùng có thể khác với giá bạn nhìn thấy ban đầu.
 

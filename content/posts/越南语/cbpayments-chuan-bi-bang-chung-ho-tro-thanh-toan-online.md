@@ -9,7 +9,7 @@ tags:
   - Bằng chứng giao dịch
   - Hỗ trợ khách hàng
   - Thanh toán trực tuyến
-
+description: "Cách ghi nhận mã đơn, thời gian, số tiền và ảnh chụp hợp lệ để gửi bộ bằng chứng hỗ trợ thanh toán online đầy đủ mà không lộ dữ liệu nhạy cảm."
 ---
 
 Khi một giao dịch trực tuyến gặp sự cố, nhiều người thường gửi ngay một tin nhắn ngắn như “Tôi đã thanh toán nhưng chưa nhận được hàng” hoặc “Thẻ bị trừ tiền nhưng đơn hàng thất bại”. Những mô tả này cho biết vấn đề chung, nhưng thường chưa đủ thông tin để bộ phận hỗ trợ xác định chính xác giao dịch cần kiểm tra.

@@ -14,6 +14,8 @@ keywords:
   - Stripe ACH Direct Debit dispute
   - Stripe ACH 异步付款失败
   - ACH PaymentIntent webhook
+categories:
+  - "支付问题"
 ---
 
 ACH Direct Debit 和银行卡付款的状态节奏不同。客户提交银行账户付款后，银行网络仍需要时间处理；PaymentIntent 可能先处于 processing，再转为成功或失败。之后如果银行退回款项，或客户提出与扣款相关的争议，商户又会收到后续状态变化。若系统在客户刚提交付款时就发货，或者把所有失败都叫作“银行争议”，订单、余额和客服信息就容易互相矛盾。

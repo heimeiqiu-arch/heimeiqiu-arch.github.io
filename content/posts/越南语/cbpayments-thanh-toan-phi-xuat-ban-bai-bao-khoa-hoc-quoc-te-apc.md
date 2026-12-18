@@ -5,6 +5,7 @@ date: 2026-11-02
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "thanh toán quốc tế", "phí APC", "xuất bản khoa học", "thanh toán thẻ"]
+description: "Hướng dẫn kiểm tra phí APC xuất bản Open Access, đối chiếu thông tin hồ sơ tác giả, xác minh bảo mật và xử lý lỗi thanh toán bằng thẻ quốc tế."
 ---
 
 Khi gửi bài nghiên cứu đến các tạp chí khoa học quốc tế, tác giả có thể phải thanh toán khoản phí Article Processing Charge (APC). Khoản phí này thường xuất hiện trong mô hình xuất bản truy cập mở (Open Access), cho phép độc giả đọc bài báo mà không cần trả phí đăng ký.

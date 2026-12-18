@@ -13,6 +13,7 @@ tags:
   - card verification
   - payment security
   - digital payment
+description: "See how 3D Secure (3DS) authentication verifies cardholders during online payments and why some card transactions require extra verification."
 ---
 
 Online payments have become a normal part of everyday life. People use cards to shop online, subscribe to digital services, pay for software, and access international platforms.

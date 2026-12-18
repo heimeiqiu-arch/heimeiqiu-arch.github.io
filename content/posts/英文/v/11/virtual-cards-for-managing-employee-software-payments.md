@@ -17,6 +17,7 @@ tags:
   - recurring payments
   - digital payments
   - business expense management
+description: "Structure employee software payments with virtual cards to manage per-user billing, varying app needs, and automatic subscription renewals."
 ---
 
 Businesses increasingly rely on software to help employees complete their daily tasks. From project management and communication to design, development, marketing, and AI tools, employees may use a wide range of online services.

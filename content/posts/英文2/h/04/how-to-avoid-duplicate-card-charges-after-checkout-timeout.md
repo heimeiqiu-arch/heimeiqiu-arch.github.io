@@ -13,6 +13,7 @@ tags:
   - virtual card payments
   - payment authorization
   - online shopping
+description: "Avoid double charges after a checkout timeout by verifying card activity and distinguishing pending holds from posted charges before retrying."
 ---
 
 A checkout page can freeze, display a timeout message, or send you back to the cart just after you click **Pay**. The difficult part is that the payment may already have reached the merchant or card issuer even though the website never displayed a confirmation.

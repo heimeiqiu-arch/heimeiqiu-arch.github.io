@@ -5,6 +5,7 @@ date: 2026-11-01
 draft: false
 categories: ["Mua sắm quốc tế"]
 tags: ["size quần áo quốc tế", "bảng size", "mua sắm online"]
+description: "Hướng dẫn đọc bảng size Mỹ, Anh, châu Âu và châu Á, cách tự đo cơ thể và kiểm tra thông số sản phẩm để chọn đúng cỡ quần áo khi mua hàng quốc tế."
 ---
 
 Mua quần áo trên website nước ngoài thường có nhiều lựa chọn hơn về kiểu dáng, thương hiệu và mức giá. Tuy nhiên, một vấn đề khiến nhiều người ngần ngại là kích cỡ. Cùng ghi là S, M, L nhưng size của Mỹ, Anh, châu Âu và châu Á không nhất thiết tương đương. Một chiếc áo size M của thương hiệu này có thể rộng hơn đáng kể so với size M của thương hiệu khác.

@@ -15,6 +15,8 @@ tags:
   - Stripe Connect
   - Payment Methods
   - Connected Accounts
+categories:
+  - "支付指南"
 ---
 
 Connect 平台可能同时服务多个卖家，每个连接账户的国家、业务类别、验证状态和可用付款方式都可能不同。若平台在 Checkout 或 Payment Element 中明确指定了某种付款方式，但它没有在客户页面显示，原因不一定是前端渲染错误，也可能是该方式没有在正确的 Stripe 账户配置中启用，或者 connected account 尚未满足对应 capability 要求。

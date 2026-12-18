@@ -16,6 +16,7 @@ tags:
   - online payments
   - currency exchange
   - international transactions
+description: "Understand how virtual card currency conversion affects international purchase totals so you can estimate final costs and avoid surprises."
 ---
 
 Using a virtual card for an international purchase can be convenient, but currency conversion can sometimes make the final amount different from the price shown by the merchant.

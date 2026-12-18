@@ -14,6 +14,8 @@ keywords:
   - PaymentIntent increment_authorization
   - incremental_authorization_supported
   - Stripe 延长预授权金额
+categories:
+  - "支付开发"
 ---
 
 酒店押金、租车、餐饮消费或其他先估算、后确认金额的场景中，商户可能在最初授权后发现最终账单会更高。常见想法是直接把 PaymentIntent.amount 改大，但已经授权的卡交易并不能按普通数据库字段那样任意修改。对于满足条件的 PaymentIntent，Stripe 提供增额授权流程，让商户尝试提高卡上的授权金额，再根据实际履约捕获资金。

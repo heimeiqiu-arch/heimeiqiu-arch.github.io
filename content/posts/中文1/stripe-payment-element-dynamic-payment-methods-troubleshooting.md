@@ -14,6 +14,8 @@ keywords:
   - Stripe 动态支付方式
   - automatic_payment_methods
   - Payment Element 配置
+categories:
+  - "支付问题"
 ---
 
 集成 Stripe Payment Element 后，有时开发者会发现：Dashboard 里已经启用了某种支付方式，但结账页没有展示；在电脑上看到的选项，手机上却不同；测试环境显示的支付方式，也和真实交易不一样。这些情况不一定是组件渲染失败。Payment Element 会根据支付对象、账户资格、币种、客户所在地区、浏览器环境和支付方式规则决定哪些选项适用于当前交易。

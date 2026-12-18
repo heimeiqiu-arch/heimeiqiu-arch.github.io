@@ -5,6 +5,7 @@ date: 2026-10-25
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "thẻ quà tặng kỹ thuật số", "mua gift card", "thanh toán online"]
+description: "Giải thích cách hoạt động của gift card số và cách tránh rủi ro sai khu vực, mã đã dùng, không hoàn tiền hoặc thanh toán xong chưa nhận mã."
 ---
 
 Thẻ quà tặng kỹ thuật số thường được sử dụng để nạp số dư, mua ứng dụng, đăng ký dịch vụ hoặc tặng người khác. So với thẻ vật lý, mã điện tử có thể được gửi nhanh qua email hoặc hiển thị trong tài khoản người mua. Tuy nhiên, mua gift card từ website nước ngoài cũng có những rủi ro riêng: mã không dùng được tại khu vực của bạn, người bán giao mã đã được sử dụng, sản phẩm không được hoàn tiền hoặc khoản thanh toán thành công nhưng mã chưa được gửi.

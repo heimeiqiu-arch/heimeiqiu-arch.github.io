@@ -13,6 +13,8 @@ tags:
   - PaymentIntent
   - Checkout
   - 退款
+categories:
+  - "支付开发"
 ---
 
 取消 Stripe 支付时，最常见的误区是把“取消 PaymentIntent”“释放银行卡预授权”和“向客户退款”当成同一件事。它们对应不同的支付状态和资金路径：还没有成功收款的 PaymentIntent 可以在允许状态下取消；手动捕获订单取消时，未捕获的授权金额会被释放；已经成功扣款的交易则通常要创建 Refund，而不是尝试取消 PaymentIntent。

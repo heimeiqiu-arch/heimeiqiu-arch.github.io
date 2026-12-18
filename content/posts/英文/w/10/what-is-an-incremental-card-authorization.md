@@ -7,6 +7,12 @@ slug: "what-is-an-incremental-card-authorization"
 url: "/posts/英文/what-is-an-incremental-card-authorization/"
 categories:
   - Payment Guides
+tags:
+  - "incremental authorization"
+  - "card authorization"
+  - "card payments"
+  - "available balance"
+  - "merchant charges"
 ---
 
 Have you ever booked a hotel room, rented a vehicle, or paid for a service where the final amount was not known at the beginning? In some situations, a merchant may request an initial card authorization and then ask for an additional authorization as the expected cost changes.

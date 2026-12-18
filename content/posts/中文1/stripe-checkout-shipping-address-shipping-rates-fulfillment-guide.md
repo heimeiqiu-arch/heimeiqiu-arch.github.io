@@ -5,6 +5,8 @@ description: "介绍 Stripe Checkout 收集配送地址、配置运费和限制�
 slug: "stripe-checkout-shipping-address-shipping-rates-fulfillment-guide"
 tags: [ "Checkout", "配送地址", "电商支付"]
 keywords: ["Stripe Checkout 配送地址", "Stripe 运费设置", "Checkout shipping rates", "Stripe 实体商品收款", "Checkout 发货流程"]
+categories:
+  - "支付开发"
 ---
 
 销售实体商品时，结账流程除了收款，还要收集配送地址、计算运费、限制服务范围并把订单交给仓库或物流系统。Stripe Checkout 可提供托管付款页面，并支持在适用配置下收集配送信息和展示运输选项。它不会替商家决定哪些地区可送、库存如何锁定或包裹何时发出；这些业务规则仍需由商家明确处理。

@@ -5,6 +5,8 @@ description: "介绍 Stripe Connect 平台如何接收和处理关联账户 Webh
 slug: "stripe-connect-webhooks-connected-account-events-context-guide"
 tags: [ "Stripe Connect", "Webhook", "平台开发"]
 keywords: ["Stripe Connect Webhook", "Connected Account 事件", "Stripe account.updated", "Connect 账户上下文", "Webhook 幂等"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Connect 平台需要同时关注平台账户和关联账户（Connected Account）的事件。商家入驻资料变化、capability 更新、直接收款、退款或争议，都可能影响平台上的订单和商家状态。若 Webhook 接收端只按事件类型处理，却忽略事件属于哪个账户，平台可能把付款关联到错误商家，或误判商家已经满足收款条件。

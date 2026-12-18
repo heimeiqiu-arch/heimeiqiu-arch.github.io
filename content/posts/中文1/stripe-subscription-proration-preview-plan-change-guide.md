@@ -5,6 +5,8 @@ description: "解释 Stripe Subscription 变更的 prorations、create_proration
 slug: "stripe-subscription-proration-preview-plan-change-guide"
 tags: ["Stripe Billing", "Subscription", "Proration", "Invoice", "升级降级"]
 keywords: ["Stripe proration", "Stripe 订阅升级降级", "proration_behavior", "Stripe invoice preview", "always_invoice"]
+categories:
+  - "支付与账单"
 ---
 
 客户在订阅周期中升级套餐、降级、调整席位数量或更换价格时，Stripe Billing 可能按当前周期剩余时间计算 prorations（按比例调整）。升级可能产生补收费用，降级则可能产生用于后续账单的抵扣。若界面只显示新套餐的月费，却没有说明当前周期如何调整，客户容易把一次性调整误认为重复扣费或账单错误。

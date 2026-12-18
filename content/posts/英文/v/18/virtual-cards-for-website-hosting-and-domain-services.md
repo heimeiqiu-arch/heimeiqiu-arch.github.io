@@ -17,6 +17,7 @@ tags:
   - online business payments
   - recurring payments
   - digital payments
+description: "Learn how virtual cards work for hosting and domain bills, why registrar acceptance varies, and how to avoid payment issues that disrupt sites."
 ---
 Running a website often involves more payments than the domain name and hosting plan alone. Website owners may also pay for email services, cloud storage, security tools, website builders, plugins, APIs, and other online services.
 

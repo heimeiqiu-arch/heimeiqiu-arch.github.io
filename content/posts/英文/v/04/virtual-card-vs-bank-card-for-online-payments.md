@@ -15,6 +15,7 @@ tags:
   - credit card
   - online transactions
   - digital payments
+description: "Compare virtual cards and traditional bank cards for online payments, subscriptions, and international orders based on how each is issued and managed."
 ---
 
 Online payments can be made with many different types of payment methods, including virtual cards, debit cards, credit cards, and other digital payment solutions.

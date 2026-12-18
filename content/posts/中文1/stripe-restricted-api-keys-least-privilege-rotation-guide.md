@@ -5,6 +5,8 @@ description: "说明如何为 Stripe 服务和第三方集成配置受限 API �
 slug: "stripe-restricted-api-keys-least-privilege-rotation-guide"
 tags: [ "API 安全", "受限密钥", "密钥轮换"]
 keywords: ["Stripe 受限 API 密钥", "Stripe restricted API key", "Stripe API 密钥最小权限", "Stripe 密钥轮换", "Stripe 密钥泄露"]
+categories:
+  - "支付开发"
 ---
 
 Stripe API 密钥决定一个程序可以访问哪些账户资源。把拥有广泛权限的密钥复制到每个服务、脚本和外部供应商手里，一旦某个环境泄漏，影响范围就可能远超过那一个功能。受限 API 密钥可以按资源配置读取或写入权限，让不同系统只获得完成任务所需的访问范围。

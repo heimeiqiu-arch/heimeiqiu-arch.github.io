@@ -5,6 +5,8 @@ description: "介绍 Stripe 争议处理的事件同步、回复期限、证据�
 slug: "stripe-disputes-chargebacks-evidence-response-guide"
 tags: [ "争议处理", "拒付", "支付风控"]
 keywords: ["Stripe 争议", "Stripe 拒付", "争议证据", "Stripe dispute", "拒付处理"]
+categories:
+  - "支付问题"
 ---
 
 客户通过发卡行对付款提出异议时，Stripe 会把它作为争议（Dispute）处理。商家可能需要在规定期限内提交交易和履约证据，也可能选择接受争议或先向客户退款。争议处理不仅是填写一张表，还涉及订单记录、客户沟通、商品交付、退款状态和风险复盘。错过回复期限或提交无关材料，都可能让商家失去解释交易的机会。

@@ -5,6 +5,8 @@ description: "说明 Stripe Connect 交易中的税务责任归属、automatic_t
 slug: "stripe-connect-tax-liability-stripe-tax-connected-account-guide"
 tags: [ "Stripe Connect", "Stripe Tax", "平台税务"]
 keywords: ["Stripe Connect 税务责任", "Stripe Tax Connect", "automatic_tax liability", "关联账户税务", "平台税费报表"]
+categories:
+  - "支付与账单"
 ---
 
 市场平台处理多方交易时，客户付款由哪个 Stripe 账户创建、资金转给哪个关联账户，以及哪一方的地址和登记信息参与税务计算，可能并不相同。Stripe Connect 与 Stripe Tax 的组合需要在产品设计阶段确定税务责任和报表归属，不能只在付款页面打开自动计算后就假设平台与商家的税务记录已经自动正确。

@@ -17,6 +17,7 @@ tags:
   - online subscriptions
   - digital payments
   - payment tracking
+description: "How assigning virtual cards by category, service, or business function helps track recurring monthly and annual business charges."
 ---
 
 Recurring expenses are a normal part of running an online business. Software subscriptions, cloud services, advertising platforms, website hosting, communication tools, and other digital services may generate automatic charges every month or year.

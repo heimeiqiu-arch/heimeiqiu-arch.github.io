@@ -6,6 +6,7 @@ draft: false
 description: "Learn what a payment reversal means, how it differs from a refund and chargeback, and why a reversed card payment may take time to disappear."
 categories: ["Payment Guides"]
 tags: ["payment reversal", "card payment", "refund vs reversal", "pending transactions"]
+slug: "payment-reversal-explained"
 ---
 
 You may see a card payment appear as pending and then disappear, or notice that a merchant says a transaction was reversed. This can be confusing, especially when your available balance changes before the final transaction status becomes clear.

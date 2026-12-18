@@ -16,6 +16,8 @@ tags:
   - Standalone mode
   - POS
   - 线下支付
+categories:
+  - "支付指南"
 ---
 
 Stripe Terminal 的智能读卡器通常由商家的 POS 系统发起交易、传入金额并接收支付结果。如果 POS 应用临时不可用，但读卡器本身仍能联网，门店可能希望直接在读卡器上继续收款。Stripe Terminal Standalone mode（独立模式）就是一种在支持的智能读卡器上不连接 POS 应用、直接由读卡器收款的备援方式。

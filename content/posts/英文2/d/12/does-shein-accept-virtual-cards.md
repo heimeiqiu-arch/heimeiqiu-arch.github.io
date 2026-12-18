@@ -12,6 +12,7 @@ tags:
   - online shopping
   - fashion shopping
   - payment troubleshooting
+description: "Learn how to check if your virtual card works on SHEIN, what payment details to review before ordering, and how to troubleshoot declines."
 ---
 
 If you shop on SHEIN, you may be wondering whether you can pay for clothing, accessories, home products, or other items with a virtual card. The answer depends on the payment methods available in your region, the type of virtual card you have, and whether the card issuer approves the transaction.

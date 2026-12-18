@@ -13,6 +13,8 @@ tags:
   - PaymentMethod
   - Checkout
   - 支付方式复用
+categories:
+  - "支付开发"
 ---
 
 客户已经购买过一次，再次来到 Checkout 时，商家可能希望展示其之前保存的银行卡，减少重复填写。但“支付方式已附加到 Customer”不一定代表它可以在所有结账页面中再次显示。Stripe 使用 PaymentMethod 的 allow_redisplay 属性表达这类展示权限和适用范围，Checkout Session 又可以通过 allow_redisplay_filters 控制哪些标记的支付方式进入列表。

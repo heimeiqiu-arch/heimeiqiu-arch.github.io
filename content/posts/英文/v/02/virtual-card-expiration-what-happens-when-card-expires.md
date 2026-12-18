@@ -15,6 +15,7 @@ tags:
   - subscription payments
   - recurring payments
   - card management
+description: "Find out what happens when a virtual card expires, including failed subscription renewals, interrupted services, and when to update payment details."
 ---
 
 Virtual cards are commonly used for online shopping, software subscriptions, digital services, and international payments. Like many other payment cards, a virtual card may have an expiration date.

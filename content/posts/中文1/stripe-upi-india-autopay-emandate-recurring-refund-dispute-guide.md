@@ -12,6 +12,8 @@ keywords:
 tags:
   - UPI
   - 印度收款
+categories:
+  - "跨境支付"
 ---
 
 UPI 是印度的实时支付系统，客户使用银行或钱包 App 授权付款。桌面用户可以扫描二维码，移动用户会跳转到 UPI App。Stripe UPI 除一次性付款外，还支持通过 e-mandate（也称 UPI AutoPay）设置后续自动付款。循环扣款必须符合客户在 UPI App 中批准的 mandate 条款；在后续扣款前，Stripe 或其支付合作方还要发送预扣通知，并至少等待 24 小时才尝试扣款。

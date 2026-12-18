@@ -12,6 +12,7 @@ tags:
   - home improvement
   - online shopping
   - payment troubleshooting
+description: "See what to review before paying at Lowe's online with a virtual card, including checkout methods, card restrictions, and issuer authorization."
 ---
 
 If you are shopping for tools, appliances, building materials, or home improvement supplies at Lowe's, you may want to pay with a virtual card instead of using your everyday payment card. Whether this works depends on the checkout method, the card's restrictions, and the issuer's authorization decision.

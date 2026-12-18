@@ -5,6 +5,8 @@ description: "说明 Stripe Billing Alerts 如何按 Meter 用量阈值触发提
 slug: "stripe-billing-alerts-usage-threshold-meter-webhook-ops-guide"
 tags: [ "Billing", "Usage-based billing", "Meter", "Webhook"]
 keywords: ["Stripe Billing Alerts", "Stripe 用量阈值提醒", "billing.alert.triggered", "Stripe Meter 监控", "Stripe usage threshold alert"]
+categories:
+  - "支付开发"
 ---
 
 按用量计费的产品会持续接收 API 调用数、计算时长、存储量、生成任务数等事件。用量增长可能意味着业务扩张，也可能来自客户端重试、脚本错误、密钥泄露或某个租户的异常行为。若团队只在月末查看账单，通常太晚才发现异常。Stripe Billing Alerts 可以围绕计量用量设置阈值，并在阈值达到时产生告警事件，帮助运营团队及时检查。

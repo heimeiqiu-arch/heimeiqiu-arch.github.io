@@ -5,6 +5,8 @@ description: "讲解 Stripe Pricing Table 的 Dashboard 配置、HTML/React 嵌�
 slug: "stripe-pricing-table-subscription-embed-checkout-webhook-guide"
 tags: [ "Pricing Table", "Checkout", "Subscription", "Webhook"]
 keywords: ["Stripe Pricing Table", "Stripe 嵌入式价格表", "stripe-pricing-table", "Stripe 订阅套餐展示", "checkout.session.completed"]
+categories:
+  - "支付与账单"
 ---
 
 Stripe Pricing Table 可以将订阅套餐比较和购买入口嵌入现有网站。商家在 Dashboard 选择产品、价格、展示语言和付款设置，Stripe 生成由 JavaScript 脚本和 `<stripe-pricing-table>` Web Component 组成的代码。客户浏览价格表后点击订阅，进入 Stripe Checkout 完成付款，再根据配置看到确认页面或返回商家网站。[Stripe Pricing Table 官方指南](https://docs.stripe.com/payments/checkout/pricing-table)。

@@ -5,6 +5,8 @@ description: "介绍 Stripe Machine Payments 如何通过 HTTP 402 向 AI 代理
 slug: "stripe-machine-payments-mpp-x402-agent-api-monetization-guide"
 tags: [ "AI Agent", "Machine Payments", "x402"]
 keywords: ["Stripe Machine Payments", "MPP 支付协议", "x402 Stripe", "AI 代理 API 计费", "稳定币 API 支付"]
+categories:
+  - "支付开发"
 ---
 
 传统 API 收费通常要求用户先注册账户、选订阅方案、填写付款资料，再创建 API 密钥。对于自动执行任务的软件代理，这些步骤需要人工介入。Stripe Machine Payments 提供另一种模式：客户请求付费 API 时，服务端返回 HTTP 402 和付款要求；代理取得付款凭证后重试请求，服务端验证付款，再返回受保护的资源。

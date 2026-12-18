@@ -5,6 +5,8 @@ description: "介绍 Stripe Coupon 与 Promotion Code 的区别、折扣期限�
 slug: "stripe-coupons-promotion-codes-checkout-subscription-discounts-guide"
 tags: [ "优惠券", "Promotion Code", "订阅计费"]
 keywords: ["Stripe 优惠券", "Stripe Promotion Code", "Stripe 优惠码", "Checkout 折扣", "Stripe 订阅优惠"]
+categories:
+  - "支付与账单"
 ---
 
 优惠活动常用于首单折扣、订阅试用转付费、限时促销或指定客户补偿。Stripe Billing 中，Coupon 描述折扣规则，Promotion Code 则是客户在结账时输入或使用的兑换码。二者有关联，但不是同一个对象。把折扣期限、兑换限制、适用产品和续费行为设计清楚，才能避免客户看到的金额与商家账单预期不同。

@@ -6,6 +6,7 @@ draft: false
 description: "Learn what card-on-file transactions are, how saved card details are used for online payments, and how to manage recurring charges safely."
 categories: ["Payment Guides"]
 tags: ["card-on-file transactions", "saved card details", "online payments", "recurring payments"]
+slug: "card-on-file-transactions-explained"
 ---
 
 When you save your card details on a shopping website, subscription service, or digital platform, you are allowing the merchant to use those details for eligible future payments. These payments are commonly known as **card-on-file transactions**.

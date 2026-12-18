@@ -5,6 +5,7 @@ date: 2026-11-01
 draft: false
 categories: ["Mua sắm quốc tế"]
 tags: ["nhận sai hàng", "đổi trả hàng quốc tế", "sai SKU"]
+description: "Hướng dẫn xử lý khi nhận sai mẫu, màu sắc, dung lượng hoặc phiên bản khu vực từ shop quốc tế: giữ bằng chứng, đối chiếu lỗi và khiếu nại đúng hạn."
 ---
 
 Đặt hàng trên website nước ngoài thường đòi hỏi người mua phải lựa chọn nhiều thông tin: model, màu sắc, dung lượng, kích cỡ, phiên bản khu vực và phụ kiện đi kèm. Chỉ cần một lựa chọn bị nhầm hoặc hệ thống xử lý đơn hàng gặp lỗi, sản phẩm nhận được có thể khác với thứ bạn đã thanh toán.

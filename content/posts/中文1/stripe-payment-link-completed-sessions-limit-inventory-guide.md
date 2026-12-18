@@ -5,6 +5,8 @@ description: "讲解 Stripe Payment Link 的 completed_sessions 限制、链接 
 slug: "stripe-payment-link-completed-sessions-limit-inventory-guide"
 tags: ["Stripe Payment Links", "Checkout", "库存", "限量销售", "Webhook"]
 keywords: ["Stripe Payment Link 限量", "completed_sessions limit", "Stripe Payment Link 停用", "Stripe 限量销售库存", "checkout.session.completed"]
+categories:
+  - "支付与账单"
 ---
 
 商家常用 Stripe Payment Links 快速销售限量商品、活动名额或某个阶段的促销产品。Payment Link 对象支持基于已完成 Checkout Session 数量的限制，并提供 `active` 状态控制链接是否继续可访问。这个能力适合限制某条付款链接的累计完成次数，但它不是完整的库存仓储系统：它不会替商家处理不同商品 SKU 的库存锁定、发货、取消订单后释放库存或多渠道同步。[Payment Link 对象 API](https://docs.stripe.com/api/payment-link/object)。

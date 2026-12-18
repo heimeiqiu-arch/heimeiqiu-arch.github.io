@@ -13,6 +13,7 @@ tags:
   - digital payment
   - online payment
   - mastercard virtual card
+description: "Explore how a virtual Mastercard pairs the Mastercard network with a digital-only card format for online shopping and digital subscriptions."
 ---
 
 Mastercard is one of the world's most recognized payment networks, supporting millions of merchants and digital payment transactions worldwide.

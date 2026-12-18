@@ -9,7 +9,7 @@ tags:
   - "thanh toán coworking"
   - "văn phòng linh hoạt"
   - "làm việc từ xa"
-
+description: "Cách thanh toán khi đặt chỗ làm việc chung, văn phòng theo tháng hoặc phòng họp quốc tế đòi hỏi thẻ quốc tế, trả trước hoặc thanh toán định kỳ."
 ---
 
 Trong những năm gần đây, mô hình làm việc từ xa và làm việc linh hoạt ngày càng phổ biến. Nhiều cá nhân, freelancer, doanh nghiệp nhỏ và công ty quốc tế không còn cần thuê một văn phòng cố định trong thời gian dài.

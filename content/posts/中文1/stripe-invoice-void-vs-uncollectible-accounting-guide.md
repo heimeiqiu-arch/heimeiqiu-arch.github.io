@@ -5,6 +5,8 @@ description: "区分 Stripe Invoice 的 void 与 uncollectible 状态，说明�
 slug: "stripe-invoice-void-vs-uncollectible-accounting-guide"
 tags: [ "Invoice", "账务", "坏账"]
 keywords: ["Stripe Invoice void", "Stripe uncollectible 发票", "Invoice 作废和坏账区别", "Stripe invoice.marked_uncollectible", "Stripe 发票账务处理"]
+categories:
+  - "支付与账单"
 ---
 
 发票开出后，客户可能取消订单、拒绝付款、长期失联，或发现发票金额录错。Stripe Invoice 提供 void 和 mark_uncollectible 等处理方式，但它们代表不同的业务事实。Void 表示这张发票不再作为应收款追收；uncollectible 表示商家把未收回的应收账款标记为无法收取或坏账处理。两者都不是“客户已经付款”，也不能和退款混用。

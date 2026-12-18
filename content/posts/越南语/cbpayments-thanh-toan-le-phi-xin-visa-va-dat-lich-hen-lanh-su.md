@@ -5,6 +5,7 @@ date: 2026-11-01
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "lệ phí visa", "đặt lịch hẹn visa", "thanh toán lãnh sự", "thanh toán quốc tế"]
+description: "Kiểm tra loại thẻ, đồng tiền, khu vực phát hành và thông tin hồ sơ trước khi nộp lệ phí visa trực tuyến để tránh lỗi giao dịch khó hoàn tiền."
 ---
 
 ## Vì sao thanh toán lệ phí visa trực tuyến cần được kiểm tra kỹ?

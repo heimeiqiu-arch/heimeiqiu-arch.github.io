@@ -5,6 +5,7 @@ date: 2026-10-30
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["AI transcription", "chuyển giọng nói thành văn bản", "nhận dạng giọng nói", "thanh toán SaaS"]
+description: "Hướng dẫn xác định loại âm thanh như phỏng vấn, họp trực tuyến hay bài giảng để chọn và thanh toán công cụ chuyển giọng nói thành văn bản AI."
 ---
 
 Công cụ chuyển giọng nói thành văn bản bằng AI giúp biến bản ghi âm, cuộc phỏng vấn, cuộc họp và bài giảng thành nội dung có thể tìm kiếm và chỉnh sửa. Thay vì nghe lại toàn bộ tệp âm thanh để ghi chép thủ công, người dùng có thể sử dụng bản chép lời, dấu thời gian và tính năng nhận diện người nói để tiết kiệm thời gian.

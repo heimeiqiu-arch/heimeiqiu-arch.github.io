@@ -5,6 +5,8 @@ description: "梳理 Stripe Cash App Pay 的适用范围、付款确认、退款
 slug: "stripe-cash-app-pay-refunds-disputes-reconciliation-guide"
 tags: [ "Cash App Pay", "退款", "争议处理"]
 keywords: ["Stripe Cash App Pay 退款", "Cash App Pay 争议", "refund.updated", "charge.dispute.created", "Stripe Webhook 对账"]
+categories:
+  - "跨境支付"
 ---
 
 Cash App Pay 是面向美国消费者的移动钱包支付方式。它的结账体验与银行卡不同，售后处理也有自己的时间窗口：退款提交后不会立刻结束，通常需要等待异步结果；遇到争议时，商户需要在较短的期限内准备证据。订单系统若只记录“退款申请已提交”或“客户已反馈”，就可能把处理中误记为完成，或错过争议答复期限。

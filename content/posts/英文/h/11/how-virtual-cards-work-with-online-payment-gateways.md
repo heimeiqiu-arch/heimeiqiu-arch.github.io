@@ -15,6 +15,7 @@ tags:
   - payment processing
   - digital payments
   - card authorization
+description: "Understand how virtual cards interact with checkout systems, payment gateways, processors, networks, and issuers, and why acceptance varies."
 ---
 
 When you pay for something online, the transaction usually passes through several systems before the merchant receives confirmation.

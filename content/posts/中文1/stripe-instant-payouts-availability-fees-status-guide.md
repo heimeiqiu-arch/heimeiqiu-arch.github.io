@@ -5,6 +5,8 @@ description: "介绍 Stripe Instant Payouts 的适用目的地、余额要求、
 slug: "stripe-instant-payouts-availability-fees-status-guide"
 tags: [ "Instant Payouts", "出款", "资金管理"]
 keywords: ["Stripe Instant Payouts", "Stripe 即时出款", "Stripe instant payout 费用", "Instant Payout 状态", "Stripe 快速提现"]
+categories:
+  - "支付与账单"
 ---
 
 常规出款通常遵循账户计划和银行处理安排；符合条件的商家还可能使用 Stripe Instant Payouts，将可用余额快速发送到支持的银行卡或银行账户。快速出款有助于商家应对现金流需求，但可用国家、目标账户、账户资格、费用和限制会因地区与 Stripe 账户状态而异。不要把“已创建即时出款”理解为任何银行都保证立刻显示到账。

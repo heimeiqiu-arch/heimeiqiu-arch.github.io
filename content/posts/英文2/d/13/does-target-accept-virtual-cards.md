@@ -12,6 +12,7 @@ tags:
   - online shopping
   - card declines
   - payment troubleshooting
+description: "Find out what to check before using a virtual card at Target, why transactions get declined, and how to fix common checkout payment issues."
 ---
 
 If you want to shop at Target without entering the details of your everyday payment card, you may be wondering whether a virtual card will work. The answer depends on the type of virtual card you have, the checkout method, and the payment options available for your order.

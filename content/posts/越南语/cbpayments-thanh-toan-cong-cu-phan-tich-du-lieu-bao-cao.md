@@ -5,6 +5,7 @@ date: 2026-10-26
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["báo cáo dữ liệu", "phân tích kinh doanh", "thanh toán trực tuyến"]
+description: "Cách xác định đối tượng xem báo cáo, quyền truy cập và kiểm tra tính năng xuất tệp, lịch gửi tự động trước khi chọn gói công cụ báo cáo."
 ---
 
 Công cụ báo cáo giúp nhóm chuyển dữ liệu thành bảng điều khiển, biểu đồ và báo cáo định kỳ để theo dõi chỉ số kinh doanh. Khác với nền tảng phân tích dữ liệu tổng quát, nhu cầu chính ở đây thường là trình bày chỉ số rõ ràng, chia sẻ báo cáo và tự động gửi cập nhật cho người ra quyết định.

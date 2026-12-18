@@ -5,6 +5,8 @@ description: "说明 Stripe Connect Standard OAuth 的授权跳转、redirect_ur
 slug: "stripe-connect-standard-oauth-state-token-deauthorization-guide"
 tags: ["Stripe Connect", "OAuth", "Standard Account", "Webhook", "授权管理"]
 keywords: ["Stripe Connect OAuth", "Stripe Standard OAuth", "Stripe OAuth state 参数", "account.application.deauthorized", "Stripe OAuth token deauthorize"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Connect Standard OAuth 让商户在 Stripe 页面登录并授权平台连接其 Standard account。商户确认后，Stripe 将用户带回平台预先登记的 redirect URI，平台再将授权码换成账户凭证并保存关联。完整实现不只是生成一个 Stripe 登录按钮，还需要保护 OAuth 回调、防止跨站请求伪造、加密保存 token，并在商户撤销授权时停止访问。

@@ -7,6 +7,12 @@ slug: "why-online-payments-ask-to-verify-card-more-than-once"
 url: "/posts/英文/why-online-payments-ask-to-verify-card-more-than-once/"
 categories:
   - Payment Troubleshooting
+tags:
+  - "card verification"
+  - "repeated verification"
+  - "online payments"
+  - "payment security"
+  - "card authorization"
 ---
 
 You may have entered your card details, completed a verification code, and then been asked to verify the same card again. This can happen when shopping online, subscribing to a digital service, or adding a payment method to a new platform.

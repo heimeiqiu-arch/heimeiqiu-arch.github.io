@@ -11,6 +11,7 @@ tags:
   - "Virtual Cards"
   - "Cloud Services"
   - "Billing Troubleshooting"
+description: "Learn when AWS accepts virtual cards based on country, account type, and billing entity, and how to check options in the AWS Billing console."
 ---
 
 Amazon Web Services (AWS) charges customers for cloud infrastructure, storage, databases, developer tools, and other services. If you prefer not to use your everyday bank card for cloud spending, you may wonder whether a virtual card can be used to pay AWS bills.

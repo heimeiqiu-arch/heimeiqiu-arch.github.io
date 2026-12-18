@@ -14,6 +14,7 @@ tags:
   - virtual card payments
   - payment failures
   - card compatibility
+description: "Understand why a virtual card works on one site but fails on another as merchants, processors, and issuers apply different payment and risk rules."
 ---
 
 A virtual card can work successfully on one website and still be declined by another. This can be confusing, especially when the card has enough balance and the card details appear to be correct.

@@ -12,6 +12,8 @@ keywords:
 tags:
   - GrabPay
   - 东南亚支付
+categories:
+  - "跨境支付"
 ---
 
 GrabPay 是东南亚常见的数字钱包。客户通过 GrabPay 余额或关联的资金来源付款，并在结账时跳转到 GrabPay 页面或 App，使用一次性密码授权后返回商家网站。Stripe 当前支持马来西亚和新加坡商户在本地市场收取 GrabPay 付款，展示币种分别涉及 MYR 和 SGD。它适合一次性钱包付款，但不支持保存为后续自动扣款的支付凭证。

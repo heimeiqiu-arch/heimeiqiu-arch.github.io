@@ -16,6 +16,7 @@ tags:
   - virtual card declined
   - payment errors
   - card payment issues
+description: "Identify why virtual card payments fail at checkout due to billing details, spending limits, security checks, or merchant rules, and what to check."
 ---
 
 A virtual card can make online payments convenient, but sometimes a transaction is declined when you reach the checkout page. The card may appear active, have enough available balance, and still fail when the payment is submitted.

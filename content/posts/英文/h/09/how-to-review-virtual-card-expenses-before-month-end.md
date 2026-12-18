@@ -17,6 +17,7 @@ tags:
   - recurring payments
   - digital payments
   - business payment management
+description: "Review virtual card transactions before month-end to catch unused subscriptions, unexpected charges, and prepare accurate billing records."
 ---
 How to Review Virtual Card Expenses Before the End of Each Month
 

@@ -5,6 +5,8 @@ description: "介绍 Stripe Revenue Recognition 如何帮助查看交易收入�
 slug: "stripe-revenue-recognition-subscription-invoice-refund-guide"
 tags: [ "Revenue Recognition", "收入确认", "财务对账"]
 keywords: ["Stripe Revenue Recognition", "Stripe 收入确认", "订阅收入确认", "Stripe 发票期间", "Stripe 会计报告"]
+categories:
+  - "支付与账单"
 ---
 
 客户付款的时间与企业确认收入的期间可能不同。比如客户年初一次性支付年度订阅费用，企业可能需要按服务期间分摊收入，而不是在收到全部现金的当天就将全部金额视为当期收入。Stripe Revenue Recognition 提供交易规则与报告，帮助团队查看收入如何分配到期间，并识别需要复核的交易。

@@ -5,6 +5,7 @@ date: 2026-11-01
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "lệ phí thi quốc tế", "thi ngoại ngữ", "thanh toán trực tuyến"]
+description: "Cách chuẩn bị thẻ quốc tế, kiểm tra quy trình chọn lịch thi và xử lý lỗi trừ tiền nhưng chưa có lịch khi đóng lệ phí thi ngoại ngữ trực tuyến."
 ---
 
 Nhiều kỳ thi ngoại ngữ và bài đánh giá năng lực hiện nay cho phép thí sinh đăng ký trực tuyến, lựa chọn lịch thi và thanh toán lệ phí ngay trên website của đơn vị tổ chức.

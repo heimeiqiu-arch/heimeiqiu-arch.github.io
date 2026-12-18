@@ -15,6 +15,8 @@ tags:
   - Connect
   - Financial Accounts
   - 资金管理
+categories:
+  - "支付指南"
 ---
 
 Stripe Treasury for Platforms 面向 Connect 平台，帮助符合资格的连接账户在平台产品中存放资金、支付账单和管理现金流。它由 Stripe 与合作银行提供基础设施。对平台团队而言，Treasury 不只是一个能“显示余额”的 Dashboard 功能，还涉及账户能力、用户入驻、资金来源、不同余额之间的转移以及合规运营。

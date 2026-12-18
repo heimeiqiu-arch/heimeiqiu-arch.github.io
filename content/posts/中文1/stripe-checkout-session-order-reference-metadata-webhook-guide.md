@@ -5,6 +5,8 @@ description: "说明 Stripe Checkout Session 如何关联内部订单，区分 c
 slug: "stripe-checkout-session-order-reference-metadata-webhook-guide"
 tags: ["Stripe Checkout", "Checkout Session", "Metadata", "Webhook", "订单关联"]
 keywords: ["Stripe Checkout client_reference_id", "Stripe Checkout metadata", "PaymentIntent metadata", "subscription_data metadata", "Stripe webhook 订单关联"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Checkout 帮助商家托管支付页面，但一笔 Checkout 可能同时关联 Checkout Session、PaymentIntent、Customer、Invoice 和 Subscription 等不同对象。支付完成后，如果应用只拿 Checkout Session ID 去查询本地订单，却没有建立可靠映射，就会出现成功付款无法归属、订阅权限开错用户或退款找不到内部订单等问题。

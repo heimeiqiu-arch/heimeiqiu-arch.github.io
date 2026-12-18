@@ -17,6 +17,7 @@ tags:
   - store management
   - digital payments
   - business payments
+description: "Separate and organize recurring or usage-based payments for e-commerce store, inventory, analytics, and shipping software with virtual cards."
 ---
 
 Running an online store often requires more than a website and a payment system. E-commerce businesses may use store-building platforms, inventory management software, email marketing services, analytics tools, customer support systems, design applications, shipping platforms, and other digital services.

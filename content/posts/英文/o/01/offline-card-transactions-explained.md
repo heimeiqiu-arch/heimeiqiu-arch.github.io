@@ -11,6 +11,7 @@ tags:
   - card authorisation
   - payment terminal
   - card payments
+slug: "offline-card-transactions-explained"
 ---
 
 Most people expect a card payment to be checked electronically as soon as they tap, insert or swipe a card. Some payment environments, however, support offline processing, where a transaction is accepted or recorded without obtaining immediate online authorisation from the card issuer.

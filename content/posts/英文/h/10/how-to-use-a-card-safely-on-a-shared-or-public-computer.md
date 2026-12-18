@@ -13,6 +13,7 @@ tags:
   - virtual card security
   - secure online checkout
   - payment information
+description: "Protect card details on shared computers by limiting what you expose, avoiding saved credentials, and checking your account afterward."
 ---
 
 Sometimes you need to make an online payment when your own device is unavailable. You might be using a hotel business centre, a shared office computer, a library workstation, or a computer borrowed from someone else.

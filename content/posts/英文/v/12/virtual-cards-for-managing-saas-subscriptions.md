@@ -18,6 +18,7 @@ tags:
   - digital payments
   - business software
   - expense management
+description: "Improve visibility into active SaaS subscriptions, user limits, renewal schedules, and monthly software spend using virtual cards."
 ---
 
 SaaS subscriptions have become a standard part of modern business operations. Companies use online software for communication, customer management, accounting, marketing, project management, cloud services, development, and many other activities.

@@ -12,6 +12,8 @@ keywords:
 tags:
   - 支付方式
   - 日本
+categories:
+  - "跨境支付"
 ---
 
 Konbini 是日本便利店现金支付方式。客户在线下单后，会得到适用于指定便利店链的付款代码和确认编号，再到 FamilyMart、Lawson、Ministop 或 Seicomart 门店现金付款。商家在生成凭证时并未收到款项。Stripe 的 Checkout Session 进入 completed 也只表示客户提交了结账表单、Stripe 生成了付款凭证，并不代表顾客已在便利店付款。

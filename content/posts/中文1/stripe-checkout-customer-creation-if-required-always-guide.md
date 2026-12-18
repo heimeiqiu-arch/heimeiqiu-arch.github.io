@@ -13,6 +13,8 @@ tags:
   - Checkout
   - Customer
   - 支付集成
+categories:
+  - "支付开发"
 ---
 
 在 Stripe Checkout 中收集客户信息，不一定会自动创建一个 Stripe Customer 对象。对于一次性付款，Session 可以只收集完成交易所需的邮箱、姓名和地址；如果商家还希望在 Stripe 中保留可检索的客户记录，就需要理解 customer_creation 参数。选错该参数可能让 CRM 找不到预期的 Customer，也可能为每笔交易创建大量只用一次的客户记录。

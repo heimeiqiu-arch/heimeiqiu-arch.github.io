@@ -17,6 +17,7 @@ tags:
   - renewal management
   - business expenses
   - online payment management
+description: "Organize software payments with virtual cards to keep track of monthly and annual renewal dates and avoid unexpected budget surprises."
 ---
 
 Software subscriptions are now a regular part of running an online business. Companies may use dozens of applications for communication, accounting, design, marketing, development, cloud services, and other daily operations.

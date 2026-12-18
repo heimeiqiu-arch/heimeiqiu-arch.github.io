@@ -5,6 +5,7 @@ date: 2026-11-01
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "đưa đón sân bay", "thanh toán trực tuyến", "du lịch quốc tế"]
+description: "Lưu ý khi đặt xe đưa đón sân bay quốc tế: kiểm tra loại xe, số hành khách, chính sách chờ chuyến bay, phụ phí hành lý, điều kiện hủy và thẻ quốc tế."
 ---
 
 ## Đặt xe đưa đón sân bay ở nước ngoài cần chú ý điều gì?

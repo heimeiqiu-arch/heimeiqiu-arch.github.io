@@ -5,6 +5,8 @@ description: "介绍 Stripe Radar 自定义列表的类型、创建与维护方�
 slug: "stripe-radar-custom-lists-rules-governance-guide"
 tags: [ "Radar", "风控", "支付安全"]
 keywords: ["Stripe Radar 自定义列表", "Radar 规则", "允许名单", "阻止名单", "误拦截排查"]
+categories:
+  - "支付问题"
 ---
 
 当商户开始处理较多支付时，风控规则很容易出现两类问题：一类是每增加一个邮箱、IP 或客户编号，就新增一条单独规则，规则数量越来越多；另一类是团队把观察名单、可信名单和已确认的欺诈对象混在一起，导致判断标准不清晰。Stripe Radar 的列表功能可以把同类型的数据集中维护，再由规则引用这些列表，让配置更容易阅读和更新。

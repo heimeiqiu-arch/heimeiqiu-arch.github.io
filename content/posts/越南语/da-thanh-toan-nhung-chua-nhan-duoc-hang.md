@@ -9,7 +9,7 @@ tags:
   - thanh toán bằng thẻ
   - đơn hàng online
   - giao hàng
-
+description: "Cách xử lý khi đã thanh toán thẻ nhưng chưa nhận hàng hay dịch vụ số: kiểm tra trạng thái pending, đơn hàng, giữ bằng chứng và nhờ bên phát hành thẻ."
 ---
 Bạn đã thanh toán bằng thẻ nhưng đơn hàng vẫn chưa được giao, mã vận đơn không cập nhật hoặc dịch vụ kỹ thuật số chưa được kích hoạt? Đừng vội kết luận rằng giao dịch đã thất bại hay lập tức thanh toán lần thứ hai. Trước tiên, hãy xác định **tiền đã được ghi nhận hay chỉ đang chờ xử lý**, sau đó kiểm tra trạng thái đơn hàng với nhà bán hàng.
 

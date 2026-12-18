@@ -14,6 +14,7 @@ tags:
   - payment management
   - subscription payments
   - business payments
+description: "Learn how to organize multiple virtual cards across subscriptions or teams, when separate cards make sense, and how to avoid management issues."
 ---
 
 As the number of online services people use continues to grow, managing payment methods can become surprisingly complicated.

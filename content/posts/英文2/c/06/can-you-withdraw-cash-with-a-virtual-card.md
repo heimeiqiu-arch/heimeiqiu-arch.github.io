@@ -16,6 +16,7 @@ tags:
   - virtual debit card
   - cash access
   - card transactions
+description: "Find out when a virtual card can be used at an ATM, why card details alone do not allow cash access, and what wallet or card features matter."
 ---
 
 Virtual cards are primarily designed for digital payments, so many users wonder whether they can also be used to withdraw cash from an ATM.

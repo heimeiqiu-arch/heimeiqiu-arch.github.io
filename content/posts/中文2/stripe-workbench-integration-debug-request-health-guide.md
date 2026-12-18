@@ -15,6 +15,8 @@ tags:
   - API 调试
   - Webhook
   - 开发者工具
+categories:
+  - "支付指南"
 ---
 
 Stripe 集成上线后，排查工作往往不止是查看一条支付是否成功。开发团队还需要判断 API 请求使用了哪个版本、Webhook 是否送达、事件目的地配置是否正确，以及问题来自商家代码还是 Stripe 对象状态。Stripe Workbench 是 Dashboard 中用于构建、测试和调试集成的工具集合，包含交互式 Shell、API Explorer、事件目的地管理和集成健康洞察等能力。

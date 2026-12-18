@@ -13,6 +13,7 @@ tags:
   - online payment
   - image generation
   - virtual card
+description: "Learn how Midjourney subscription billing works and check card rules, billing info, verification, or regional limits when a payment fails."
 ---
 Midjourney is a popular AI image generation platform used for creating illustrations, concept art, marketing visuals, product ideas, and other types of digital content.
 

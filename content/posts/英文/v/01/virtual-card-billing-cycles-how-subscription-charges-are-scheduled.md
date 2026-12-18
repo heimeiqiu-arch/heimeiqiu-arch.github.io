@@ -16,6 +16,7 @@ tags:
   - online subscriptions
   - recurring billing
   - digital payments
+description: "Understand how virtual card billing cycles schedule subscription charges, covering renewal dates, authorization, retries, and merchant billing rules."
 ---
 
 When you use a virtual card for a subscription, the payment does not usually happen just once. The merchant may charge the card according to a recurring billing schedule, such as monthly, quarterly, or annually.

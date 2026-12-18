@@ -5,6 +5,8 @@ description: "介绍 Stripe 动态支付方式的工作方式、Dashboard 配置
 slug: "stripe-dynamic-payment-methods-market-checkout-configuration-guide"
 tags: [ "Payment Element", "支付方式", "Checkout"]
 keywords: ["Stripe 动态支付方式", "Stripe Payment Element", "Stripe 支付方式配置", "本地支付方式", "Checkout 付款方式"]
+categories:
+  - "支付开发"
 ---
 
 客户习惯的付款方式会因国家、设备、币种、交易类型和结账场景而不同。只提供银行卡可能让部分客户无法顺利付款；启用太多不适用的方式，也会让结账页面变复杂并增加客服问题。Stripe 支持在 Checkout、Payment Element 等集成中按配置动态展示可用付款方式，但“启用方式”并不保证它会对每位客户出现。适用性还要结合账户、交易和客户上下文判断。

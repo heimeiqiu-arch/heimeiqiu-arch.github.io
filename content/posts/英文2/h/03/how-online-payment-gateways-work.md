@@ -13,6 +13,7 @@ tags:
   - payment processing
   - ecommerce payments
   - virtual card
+description: "Learn how online payment gateways transmit card details, communicate with issuing systems, and determine whether transactions approve or fail."
 ---
 
 When you pay for something online, the transaction may appear to happen in just a few seconds.

@@ -14,6 +14,8 @@ keywords:
   - Stripe Price tax behavior
   - Stripe Tax 产品分类
   - Stripe Tax 默认税码
+categories:
+  - "支付与账单"
 ---
 
 启用 Stripe Tax 后，团队往往先检查客户地址和自动税开关，却忽略商品目录中的分类。Stripe Tax 需要结合商户的税务设置、客户所在地、产品税码和价格税务行为等信息计算税额。若产品税码空缺或分类与实际商品不符，计算结果可能和业务预期不同，即使 API 调用成功、付款也能继续完成。

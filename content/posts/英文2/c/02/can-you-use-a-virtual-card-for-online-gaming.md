@@ -17,6 +17,7 @@ tags:
   - gaming purchases
   - virtual debit card
   - online transactions
+description: "Learn which gaming purchases virtual cards support—from DLC to memberships—and what platform or card rules to check after a decline."
 ---
 
 Online gaming involves more than buying a game. Players may need to purchase downloadable content, in-game items, game subscriptions, battle passes, virtual currency, or recurring memberships. Because many of these purchases happen online, a virtual card can sometimes be a convenient payment option.

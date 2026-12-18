@@ -5,6 +5,7 @@ date: 2026-10-25
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["thanh toán quốc tế", "mua sắm online", "bảo mật thanh toán"]
+description: "Danh sách kiểm tra trước khi thanh toán quốc tế: xác minh người bán, loại tiền tệ, địa chỉ thẻ, xác thực bổ sung và cách xử lý khi bị trừ tiền."
 ---
 
 Mua hàng hoặc đăng ký dịch vụ trên website nước ngoài giúp người dùng tiếp cận nhiều sản phẩm hơn, từ phần mềm, công cụ AI và khóa học đến hàng hóa vật lý. Tuy nhiên, thanh toán quốc tế có thể phát sinh những vấn đề mà giao dịch nội địa ít gặp hơn: website giới hạn quốc gia phát hành thẻ, giá được tính bằng ngoại tệ, địa chỉ thanh toán không khớp, yêu cầu xác thực bổ sung hoặc đơn hàng chưa được xác nhận dù tiền đã bị trừ.

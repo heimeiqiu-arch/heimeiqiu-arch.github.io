@@ -5,6 +5,8 @@ description: "介绍 Stripe Radar 风控的基础配置思路，涵盖风险信�
 slug: "stripe-radar-fraud-rules-review-risk-management-guide"
 tags: [ "Stripe Radar", "支付风控", "争议管理"]
 keywords: ["Stripe Radar", "Stripe Radar 规则", "Stripe 支付风控", "人工审核", "支付欺诈防护"]
+categories:
+  - "支付问题"
 ---
 
 线上支付风控需要在欺诈损失、误拦正常客户和结账体验之间取得平衡。规则过于宽松，可能增加未授权付款和争议；规则过于严格，则会拒绝真实客户、降低转化率，甚至让客服承担大量解释工作。Stripe Radar 提供风险信号和规则能力，帮助商家评估付款风险，但它不是一个可以单独替代业务政策、人工审查和争议管理的“自动防欺诈按钮”。

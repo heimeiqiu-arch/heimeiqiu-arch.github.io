@@ -15,6 +15,8 @@ tags:
   - Stripe Issuing
   - 交易争议
   - 企业卡
+categories:
+  - "支付问题"
 ---
 
 发卡平台收到持卡人反馈“这笔交易不是我做的”或“我没有收到商品”时，处理路径与线上商户应对银行卡拒付并不相同。Stripe Issuing 的争议流程站在发卡方一侧：平台代表持卡人对交易提出争议，整理对应交易和原因证据，再通过 Issuing Disputes API 或 Dashboard 跟踪处理结果。

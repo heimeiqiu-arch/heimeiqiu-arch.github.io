@@ -13,6 +13,7 @@ tags:
   - online purchases
   - secure online payments
   - digital payments
+description: "Understand how virtual card limits, payment capabilities, and merchant compatibility differ from physical cards before making an online purchase."
 ---
 
 Online shopping has made card payments part of everyday life. From buying software and digital products to ordering goods from international stores, many purchases can now be completed without visiting a physical shop.

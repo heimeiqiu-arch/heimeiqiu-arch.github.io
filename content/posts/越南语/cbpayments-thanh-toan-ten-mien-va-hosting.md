@@ -5,6 +5,7 @@ date: 2026-10-27
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "tên miền", "web hosting", "thanh toán hosting"]
+description: "Cách phân biệt tên miền, hosting, SSL và kiểm tra giá gia hạn, quyền sở hữu, giới hạn tài nguyên cùng phương thức thanh toán quốc tế."
 ---
 
 Để vận hành một website, bạn thường cần tên miền và dịch vụ lưu trữ web. Tên miền giúp người dùng truy cập địa chỉ website, còn hosting lưu trữ các tệp và dữ liệu cần thiết để trang hoạt động. Khi mua từ nhà cung cấp quốc tế, bạn cần chú ý giá gia hạn, quyền sở hữu tên miền, giới hạn tài nguyên và phương thức thanh toán.

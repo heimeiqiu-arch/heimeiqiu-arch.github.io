@@ -5,6 +5,8 @@ description: "介绍 Stripe Connect Transfer 的创建、目标账户、转账�
 slug: "stripe-connect-transfers-reversals-platform-reconciliation-guide"
 tags: [ "Stripe Connect", "Transfer", "平台分账"]
 keywords: ["Stripe Connect 转账", "Stripe Transfer", "Transfer reversal", "Stripe 平台分账", "Connect 资金对账"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Connect 平台通常需要把客户付款与商家结算连接起来。Transfer 是 Stripe 账户之间的资金移动对象，可用于将平台余额中的资金转给关联账户。对市场平台来说，转账设计会影响商家何时获得款项、平台如何收取佣金、退款时如何调整已经分配的资金，以及财务怎样核对每笔订单。Transfer 不是一笔客户支付，也不等同于关联账户向银行提现；将这几个对象混为一谈，会导致后台状态和账务报告产生歧义。

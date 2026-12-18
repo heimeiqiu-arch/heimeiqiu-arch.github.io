@@ -17,6 +17,7 @@ tags:
   - payment tracking
   - virtual card management
   - online spending
+description: "Learn what virtual card transaction history shows and how to track spending, identify recurring charges, recognize refunds, and spot unusual activity."
 ---
 
 When a virtual card is used for online purchases, subscriptions, software services, or international transactions, keeping track of payment activity becomes increasingly important.

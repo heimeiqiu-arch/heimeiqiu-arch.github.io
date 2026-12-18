@@ -13,6 +13,8 @@ tags:
   - Webhook
   - API 集成
   - 事件驱动架构
+categories:
+  - "支付开发"
 ---
 
 Stripe 会在账户发生需要集成响应的状态变化时生成事件，并把事件异步发送到 Webhook、Amazon EventBridge 或 Azure Event Grid 等事件目的地。配置事件目的地时，Stripe 支持两种事件格式：Snapshot Events 和 Thin Events。两者都能通知应用发生了什么，但消息里携带的数据量、对象版本管理方式以及后续读取流程不同。

@@ -5,6 +5,8 @@ description: "介绍 Stripe Customer Cash Balance 银行转账资金如何进入
 slug: "stripe-customer-cash-balance-bank-transfer-reconciliation-guide"
 tags: [ "Customer Cash Balance", "银行转账", "Invoice"]
 keywords: ["Stripe Customer Cash Balance", "Stripe 银行转账对账", "cash_balance.funds_available", "customer_balance_transaction", "Invoice 自动核销"]
+categories:
+  - "支付与账单"
 ---
 
 面向企业客户或大额订单时，银行转账可能比银行卡更适合付款。Stripe Customer Cash Balance 可以为 Customer 维护按币种区分的客户现金余额，并在资金到账后根据设置自动或手动与未结发票核销。接入时要区分客户的现金资金余额与一般客户信用余额：前者涉及银行转账资金入账和余额可用情况；后者通常是商家授予的账户 credit，用于抵扣未来发票。两者名称相似、对象和资金来源不同，不应在账务中混为一谈。

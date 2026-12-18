@@ -10,7 +10,7 @@ tags:
   - chứng chỉ nghề nghiệp
   - đăng ký thi trực tuyến
   - thanh toán quốc tế
-
+description: "Hướng dẫn chuẩn bị thông tin, chọn đúng kỳ thi và kiểm tra ngoại tệ, địa chỉ, loại thẻ khi thanh toán lệ phí chứng chỉ quốc tế trực tuyến."
 ---
 
 Nhiều chứng chỉ quốc tế trong lĩnh vực công nghệ, quản lý dự án, tài chính, ngôn ngữ và chuyên môn nghề nghiệp yêu cầu thí sinh đăng ký trực tiếp trên website của tổ chức cấp chứng chỉ. Trong quá trình đăng ký, người dùng thường phải thanh toán lệ phí bằng phương thức được đơn vị tổ chức chấp nhận.

@@ -17,6 +17,7 @@ tags:
   - online payments
   - payment authorization
   - digital payments
+description: "Learn how virtual card authorization holds temporarily reserve funds, why transactions stay pending, and why your available balance may change."
 ---
 
 When you use a virtual card for an online purchase, you may notice that your available balance changes before the payment is fully completed.

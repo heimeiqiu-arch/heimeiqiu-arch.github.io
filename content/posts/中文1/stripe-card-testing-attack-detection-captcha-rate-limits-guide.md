@@ -5,6 +5,8 @@ description: "讲解如何识别 Stripe card testing/卡号枚举攻击，检查
 slug: "stripe-card-testing-attack-detection-captcha-rate-limits-guide"
 tags: ["Stripe Radar", "Card Testing", "支付安全", "CAPTCHA", "限流"]
 keywords: ["Stripe card testing", "Stripe 卡号测试攻击", "Stripe 402 generic_decline", "Stripe Checkout CAPTCHA", "Stripe 支付限流防护"]
+categories:
+  - "支付问题"
 ---
 
 Card testing（卡号测试、carding 或 enumeration）是攻击者使用脚本尝试验证大量被盗卡片资料是否有效。攻击可能通过保存 PaymentMethod、SetupIntent 或小额 PaymentIntent 完成。许多失败尝试不容易引起客户注意，但成功的测试付款可能引发 Early Fraud Warning 或正式争议；大量失败也可能提高商家的拒绝率、消耗服务资源并影响正常交易。

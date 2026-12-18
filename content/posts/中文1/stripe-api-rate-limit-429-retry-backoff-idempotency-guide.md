@@ -5,6 +5,8 @@ description: "介绍 Stripe API 请求限流时的处理思路，涵盖错误识
 slug: "stripe-api-rate-limit-429-retry-backoff-idempotency-guide"
 tags: [ "API", "限流", "后端开发"]
 keywords: ["Stripe API 限流", "Stripe 429", "Stripe rate limit", "Stripe 请求重试", "Stripe 幂等键"]
+categories:
+  - "支付开发"
 ---
 
 当应用集中创建 PaymentIntent、Invoice、Customer 或同步大量交易时，Stripe API 请求可能触发限流或并发限制。遇到限流后立即快速重发所有失败请求，通常会让请求压力更高，也可能影响其他关键支付操作。更稳妥的做法是识别错误类型、控制并发、延迟重试，并确保资金相关请求在网络重试时不会重复执行。

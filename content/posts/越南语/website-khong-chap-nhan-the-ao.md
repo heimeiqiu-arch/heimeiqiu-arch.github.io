@@ -9,7 +9,7 @@ tags:
   - thẻ ảo
   - thanh toán online
   - giao dịch thẻ bị từ chối
-
+description: "Giải thích lý do website từ chối thẻ ảo dù còn hạn và đủ số dư, cách phân biệt lỗi loại thẻ hay loại giao dịch và bước kiểm tra trước khi trả tiền."
 ---
 Bạn có thẻ ảo Visa hoặc Mastercard, thẻ vẫn còn hiệu lực và có đủ số dư, nhưng website báo “Card not supported”, “Payment method unavailable” hoặc từ chối thanh toán? Điều này không nhất thiết có nghĩa là thẻ bị lỗi.
 

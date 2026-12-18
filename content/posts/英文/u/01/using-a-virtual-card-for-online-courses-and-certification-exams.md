@@ -11,6 +11,7 @@ tags:
   - online courses
   - certification exams
   - international payments
+description: "Check platform, currency, and issuer requirements before paying for online courses or certification exams with a virtual card to avoid declines."
 ---
 
 Online courses and professional certification exams often require payment through a website, sometimes in a currency different from your own. Whether you are enrolling in a programming course, purchasing a professional training programme, or booking an online certification exam, the payment process can involve more than entering your card details.

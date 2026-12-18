@@ -11,6 +11,7 @@ tags:
   - Amazon Payments
   - Online Shopping
   - Card Payments
+description: "Check Amazon marketplace rules, card types, and verification steps to troubleshoot declined payments without duplicate payment attempts."
 ---
 
 A virtual card may work for an Amazon purchase, but acceptance is not guaranteed for every card, account, marketplace, or transaction. The important details include the type of card you have, the payment methods supported by your local Amazon website, and whether the transaction passes the required checks.

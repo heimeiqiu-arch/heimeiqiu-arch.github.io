@@ -17,6 +17,7 @@ tags:
   - online payments
   - business payments
   - recurring payments
+description: "Learn how businesses use virtual cards to separate ad spend, track campaign transactions, and check ad platform card acceptance."
 ---
 
 Digital advertising often involves repeated online payments across different platforms. Businesses may need to pay for search advertising, social media campaigns, display advertising, software promotions, or other digital marketing services.

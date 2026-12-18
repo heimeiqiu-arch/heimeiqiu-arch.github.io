@@ -15,6 +15,8 @@ tags:
   - Stripe Identity
   - 身份验证
   - 数据隐私
+categories:
+  - "支付指南"
 ---
 
 在线平台需要确认用户身份时，常见需求包括核验政府签发的身份证件、检查身份证号码，或在特定场景中完成自拍比对。Stripe Identity 的 Verification Sessions API 用一个 Session 对象跟踪验证流程，从创建、用户提交材料、验证处理中，到通过、需要补充输入、取消或脱敏删除。把 Session 的状态流转理解清楚，可以避免把“用户已经上传证件”误当成“身份验证已经通过”。

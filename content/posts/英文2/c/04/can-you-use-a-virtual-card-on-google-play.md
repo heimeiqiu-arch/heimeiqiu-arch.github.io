@@ -11,6 +11,7 @@ tags:
   - Google Play
   - App Payments
   - Payment Declines
+description: "Understand why Google Play blocks virtual credit cards, how country payment rules affect eligibility, and what to check when adding a card fails."
 ---
 
 If you are trying to pay for an app, game, or subscription on Google Play with a virtual card, the most important thing to know is that **Google Play does not accept every type of virtual card**. Its supported payment methods vary by country, and its help documentation lists virtual credit cards (VCCs) among unsupported payment types.

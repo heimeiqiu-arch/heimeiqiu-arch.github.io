@@ -5,6 +5,8 @@ description: "厘清 Stripe Subscription 的 pause_collection 与 status=paused 
 slug: "stripe-subscription-pause-collection-vs-paused-status-guide"
 tags: [ "Subscriptions", "pause_collection", "Billing"]
 keywords: ["Stripe 暂停订阅", "pause_collection 和 paused 区别", "keep_as_draft mark_uncollectible void", "Stripe 暂停收款恢复", "customer.subscription.paused webhook"]
+categories:
+  - "支付与账单"
 ---
 
 业务中说“暂停订阅”时，可能指两件不同的事：暂停为订阅收款，或让 Subscription 本身进入 paused 状态。Stripe 的 Subscription API 明确区分这两种行为。设置 pause_collection 会暂停发票收款，但 Subscription status 不会因此自动变成 paused；真正进入 paused 状态则有对应的订阅生命周期变化和恢复接口。若应用只看到“暂停”两个字就统一关闭或保留客户权限，可能造成继续计费、错误开发票或用户无法恢复服务。

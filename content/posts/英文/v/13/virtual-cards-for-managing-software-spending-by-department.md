@@ -17,6 +17,7 @@ tags:
   - expense management
   - team payments
   - digital payments
+description: "Separate software payments by team, function, or expense category with virtual cards so businesses can track spending across departments."
 ---
 
 As businesses grow, software spending often becomes distributed across multiple departments. Marketing teams may pay for advertising and analytics platforms, developers may use cloud and development services, while finance and operations teams may rely on accounting and workflow software.

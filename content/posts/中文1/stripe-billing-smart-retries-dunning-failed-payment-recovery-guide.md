@@ -5,6 +5,8 @@ description: "介绍 Stripe Billing 订阅扣款失败后的重试策略、客�
 slug: "stripe-billing-smart-retries-dunning-failed-payment-recovery-guide"
 tags: [ "Stripe Billing", "Smart Retries", "订阅续费"]
 keywords: ["Stripe Smart Retries", "Stripe 订阅扣款失败", "Stripe 催款", "Stripe Billing 重试", "续费失败恢复"]
+categories:
+  - "支付问题"
 ---
 
 订阅续费失败不一定代表客户主动取消服务。银行卡可能过期、余额不足、发卡行拒绝，或者需要客户完成额外认证。若产品收到一次失败就立即删除账户，可能失去本可以恢复的订阅；若无视失败并无限扣款重试，又会增加客户投诉和发卡行风险。Stripe Billing 提供重试和催款（dunning）相关配置，但商家仍需决定通知内容、宽限期、服务权限和失败后的最终处理。

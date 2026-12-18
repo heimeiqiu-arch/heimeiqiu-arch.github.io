@@ -11,6 +11,7 @@ tags:
   - "Virtual Cards"
   - "Online Subscriptions"
   - "Payment Troubleshooting"
+description: "Check if Cloudflare accepts your virtual card by product and region, and verify dashboard options and card restrictions before plan renewals."
 ---
 
 Cloudflare provides services used for website security, DNS, performance, domain-related products, and developer infrastructure. If you want to pay for a Cloudflare plan without using your everyday bank card, you may be considering a virtual card.

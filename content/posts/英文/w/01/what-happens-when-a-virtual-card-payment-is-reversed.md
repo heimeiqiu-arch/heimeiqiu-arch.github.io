@@ -17,6 +17,7 @@ tags:
   - pending transaction
   - digital payments
   - card transactions
+description: "Learn why a virtual card payment shows as reversed after authorization, how it differs from a refund, and what happens before final settlement."
 ---
 
 When using a virtual card for online payments, you may occasionally see a transaction marked as **reversed**, **reverted**, or otherwise returned after appearing to have been authorized.

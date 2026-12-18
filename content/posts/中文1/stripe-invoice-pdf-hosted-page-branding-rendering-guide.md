@@ -5,6 +5,8 @@ description: "介绍 Stripe 发票 PDF、Hosted Invoice Page 和渲染模板设�
 slug: "stripe-invoice-pdf-hosted-page-branding-rendering-guide"
 tags: ["Stripe Invoicing", "Invoice PDF", "Hosted Invoice Page", "品牌", "发票"]
 keywords: ["Stripe Invoice PDF", "Stripe Hosted Invoice Page", "Stripe 发票模板", "invoice_pdf", "hosted_invoice_url"]
+categories:
+  - "支付与账单"
 ---
 
 Stripe Invoice 不只是服务端的账单对象。客户可能通过邮件、PDF 或 Hosted Invoice Page（托管发票页）查看账单、下载文件并完成付款。商家可以在 Dashboard 配置品牌和发票展示选项，也可以在 API 中指定某些 PDF rendering 设置。若账单内容、付款期限、税额呈现和品牌信息不清楚，客户会难以核对费用，也可能将正式发票误认为钓鱼邮件。

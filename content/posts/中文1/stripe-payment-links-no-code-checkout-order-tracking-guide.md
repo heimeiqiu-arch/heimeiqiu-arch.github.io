@@ -5,6 +5,8 @@ description: "说明 Stripe Payment Links 的适用场景、产品价格设置�
 slug: "stripe-payment-links-no-code-checkout-order-tracking-guide"
 tags: [ "Payment Links", "在线收款", "Checkout"]
 keywords: ["Stripe Payment Links", "Stripe 付款链接", "无代码收款", "Stripe 在线收款", "付款链接订单管理"]
+categories:
+  - "支付与账单"
 ---
 
 Stripe Payment Links 让商家通过一个可分享的网址接受付款，不必先开发完整结账页面。链接可以放在网站、邮件、社交平台或二维码中，客户打开后进入 Stripe 托管的付款流程。对于固定商品、活动报名、服务定金或简单订阅，这种方式能快速验证收款流程并减少前期开发工作。

@@ -5,6 +5,8 @@ description: "解释 Connect connected account 的 currently_due、past_due、di
 slug: "stripe-connect-account-requirements-capability-status-webhook-guide"
 tags: ["Stripe Connect", "Connected Account", "Capability", "Webhook", "账户验证"]
 keywords: ["Stripe Connect requirements", "Stripe account.updated", "capability.updated", "Stripe currently_due past_due", "Connect capability 状态"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Connect 平台需要持续了解 connected account 是否能继续收款、处理付款或使用其他平台功能。账户 onboarding 页面显示“已提交”并不代表所有能力已经启用；Stripe 也可能在后续审核、信息过期或业务变化时要求补充资料。平台如果只在开户当天检查一次账户状态，可能直到付款失败或转账受限时才发现问题。

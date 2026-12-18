@@ -5,6 +5,8 @@ description: "说明 Stripe Checkout consent_collection 如何收集服务条款
 slug: "stripe-checkout-consent-collection-terms-marketing-records-guide"
 tags: [ "Checkout", "Consent Collection", "合规"]
 keywords: ["Stripe Checkout 条款同意", "consent_collection terms_of_service", "Stripe promotions consent", "Checkout Session consent 记录", "客户授权留档"]
+categories:
+  - "支付开发"
 ---
 
 在线收款页面除了展示金额和付款方式，有时还需要客户主动接受服务条款，或选择是否接收营销信息。Stripe Checkout 提供 consent_collection 配置，能够在托管结账流程中收集特定类型的同意。实现时要区分“完成购买所需的条款接受”和“可选的营销订阅”，并把 Stripe 返回的会话记录与商家自己的条款版本、客户身份和订单关联起来。仅仅在页面上放一段文字或勾选框，并不等于已建立可审计的授权记录。

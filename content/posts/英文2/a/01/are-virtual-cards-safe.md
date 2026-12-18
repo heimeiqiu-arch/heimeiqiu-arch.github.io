@@ -13,6 +13,7 @@ tags:
   - online payment safety
   - virtual payment card
   - payment security
+description: "Learn what determines virtual card safety, from card service security features to your own payment habits across online transactions."
 ---
 
 As online payments become more common, payment security has become an important concern for many users.

@@ -5,6 +5,8 @@ description: "介绍 Stripe Identity VerificationSession 的创建、前端验�
 slug: "stripe-identity-verification-session-webhook-status-guide"
 tags: [ "Stripe Identity", "VerificationSession", "Webhook"]
 keywords: ["Stripe Identity VerificationSession", "Stripe Identity verified 状态", "verification_session.requires_input", "Stripe 身份验证 webhook", "Stripe Identity 数据隐私"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Identity 可以帮助商家在需要身份核验的流程中创建 VerificationSession，让客户通过托管或嵌入式流程提交所需验证资料。Identity 集成并不只是“把用户跳转到上传证件页”：服务端要为当前业务创建会话、保存它与应用用户和订单的关联，前端引导客户完成流程，再通过 webhook 和服务端检索确定状态。与此同时，身份证件和验证报告属于高度敏感信息，商家需要限制访问并设计数据保留策略。

@@ -16,6 +16,7 @@ tags:
   - card verification
   - payment methods
   - virtual card payments
+description: "Understand the rules for linking a virtual card to PayPal, including card type, network, region, billing details, and verification checks."
 ---
 PayPal is widely used for online payments, transfers, and purchases, so it is natural to ask whether a virtual card can be added as a payment method.
 

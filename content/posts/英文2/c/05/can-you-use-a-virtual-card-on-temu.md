@@ -10,7 +10,7 @@ tags:
   - Virtual Cards
   - Temu Payments
   - Online Shopping
-
+description: "Learn how to check virtual card eligibility at Temu checkout, troubleshoot a declined card, and handle pending charges on unconfirmed orders."
 ---
 
 A virtual card may work on Temu if the platform offers a compatible card payment option for your order and your card issuer approves the transaction. However, acceptance is not guaranteed for every virtual Visa, Mastercard, prepaid card, country, or purchase.

@@ -18,6 +18,7 @@ tags:
   - online business payments
   - virtual card for business
   - digital payments
+description: "Use virtual cards to separate SaaS payments across billing cycles, multiple users, international merchants, and changing recurring charges."
 ---
 
 SaaS has become an essential part of modern business operations. Companies use cloud-based software for accounting, project management, customer support, marketing, communication, design, analytics, development, and many other functions.

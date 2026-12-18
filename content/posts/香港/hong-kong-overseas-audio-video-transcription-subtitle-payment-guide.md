@@ -5,6 +5,7 @@ draft: false
 slug: "hong-kong-overseas-audio-video-transcription-subtitle-payment-guide"
 categories: ["海外支付"]
 tags: ["音视频转录", "字幕服务", "海外数字服务", "跨境付款"]
+description: "解析海外音视频转录与字幕服务的计费模式与额度限制，并说明付款失败时如何核对卡片海外交易权限、3-D Secure 验证、待处理状态及账单地址。"
 ---
 
 使用海外音视频转录或字幕工具时，用户可能按分钟购买转录额度、订阅专业版，或为人工校对服务付费。付款失败会耽误交付；付款成功后，也可能遇到文件仍在处理中、字幕格式不合要求，或实际收费高于预期的情况。

@@ -15,6 +15,7 @@ tags:
   - mobile payments
   - card payments
   - payment methods
+description: "See when a virtual card or digital wallet fits best for online shopping, software, subscriptions, and international payments."
 ---
 
 Online payments can be completed in many different ways. Traditional debit and credit cards remain common, while virtual cards and digital wallets have become increasingly popular for online purchases and digital services.

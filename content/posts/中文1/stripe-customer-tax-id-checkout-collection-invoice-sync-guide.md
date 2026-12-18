@@ -5,6 +5,8 @@ description: "说明 Stripe Customer Tax ID 的收集入口、Checkout 配置、
 slug: "stripe-customer-tax-id-checkout-collection-invoice-sync-guide"
 tags: [ "Stripe Tax", "Tax ID", "发票"]
 keywords: ["Stripe Customer Tax ID", "Stripe Checkout 收集税号", "Stripe 税号验证", "Invoice customer_tax_ids", "Stripe Tax ID API"]
+categories:
+  - "支付与账单"
 ---
 
 面向企业客户销售时，结账流程可能需要收集增值税号、企业税号或其他地区的税务识别信息。税号既关系到客户发票显示，也可能参与某些 Stripe Tax 场景中的税务处理。实现时，不能只在网页上加一个文本框并把值塞进备注；需要确定税号类型、归属的 Stripe Customer、验证状态、发票使用时点和数据变更流程。

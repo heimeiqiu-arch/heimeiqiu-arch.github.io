@@ -14,6 +14,8 @@ keywords:
   - Stripe Terminal SDK 版本
   - BBPOS WisePad 3 更新
   - Stripe 读卡器连接失败
+categories:
+  - "支付问题"
 ---
 
 Stripe Terminal 读卡器既有设备软件，也需要与 POS 应用中的 Terminal SDK 配合工作。门店遇到连接不上读卡器、地区要求版本不符合、或者 SDK 提示必须安装更新时，容易把这些都当作“网络问题”。实际上，读卡器型号、地区、软件版本、SDK 版本和更新流程之间存在依赖关系；如果只在收银高峰期临时重启设备，可能延长停机时间，甚至影响当天营业。

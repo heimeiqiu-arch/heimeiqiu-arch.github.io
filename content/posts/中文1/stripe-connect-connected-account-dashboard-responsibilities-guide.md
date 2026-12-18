@@ -5,6 +5,8 @@ description: "介绍 Stripe Connect 关联账户配置中的 Dashboard 访问、
 slug: "stripe-connect-connected-account-dashboard-responsibilities-guide"
 tags: [ "Stripe Connect", "关联账户", "平台配置"]
 keywords: ["Stripe Connect 账户配置", "Connected Account Dashboard", "Stripe Connect 责任设置", "平台账户权限", "Connect 负余额"]
+categories:
+  - "支付开发"
 ---
 
 在 Stripe Connect 平台中，关联账户如何访问 Stripe Dashboard、谁负责收取支付费用、负余额由谁处理，都会影响平台与商家的运营边界。账户配置不是只决定商家能看到什么页面；它还会影响入驻资料收集、资金流、客服工作和平台需要自建的功能。若在账户创建前没有明确这些决策，后续可能需要迁移商家流程、重做权限或调整平台对账方式。

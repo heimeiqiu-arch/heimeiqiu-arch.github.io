@@ -5,6 +5,7 @@ draft: false
 slug: "hong-kong-overseas-professional-certification-exam-payment-guide"
 categories: ["海外支付"]
 tags: ["海外资格考试", "考试报名", "考试预约", "跨境付款"]
+description: "说明海外专业资格考试中报名费、预约费与改期费的构成，以及付款失败时检查卡片跨境权限、3-D Secure 验证和核对考试账户状态的方法。"
 ---
 
 报名海外专业资格考试时，付款失败可能导致考位无法锁定，也可能让考生不确定自己是否已经完成报名。尤其是考试预约、报名费和改期费分别由不同系统处理时，仅查看银行卡记录往往无法判断报名状态。

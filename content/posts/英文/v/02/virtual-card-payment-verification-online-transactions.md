@@ -16,6 +16,7 @@ tags:
   - payment authentication
   - online payments
   - card security
+description: "Learn why some virtual card payments require extra verification checks for subscriptions or international orders, and why valid payments can decline."
 ---
 
 Online card payments are not always completed immediately after entering card details. Some transactions require an additional verification step before the payment can be approved.

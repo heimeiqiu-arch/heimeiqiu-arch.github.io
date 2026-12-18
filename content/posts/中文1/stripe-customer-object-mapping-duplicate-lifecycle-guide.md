@@ -5,6 +5,8 @@ description: "介绍 Stripe Customer 与应用用户的映射设计、幂等创�
 slug: "stripe-customer-object-mapping-duplicate-lifecycle-guide"
 tags: [ "Customer", "支付集成", "数据建模"]
 keywords: ["Stripe Customer", "Stripe Customer ID", "Stripe 客户对象", "防止重复 Customer", "Stripe 用户映射"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Customer 是保存客户账单相关信息的重要对象，可能关联 PaymentMethod、Subscription、Invoice 和付款记录。应用内部的用户或企业账户则由自己的数据库管理。两者要建立稳定映射，否则客户在多个设备结账时可能生成多个 Stripe Customer，导致支付方式分散、账单历史不完整，客服也难以判断哪一个对象才是正确客户。

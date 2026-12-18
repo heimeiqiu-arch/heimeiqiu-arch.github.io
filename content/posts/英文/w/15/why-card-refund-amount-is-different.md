@@ -11,6 +11,7 @@ tags:
   - partial refund
   - currency conversion
   - payment fees
+slug: "why-card-refund-amount-is-different"
 ---
 
 You return an item, cancel a service or receive confirmation that a merchant has issued a refund. But when the money appears in your account, the amount is different from what you originally paid.

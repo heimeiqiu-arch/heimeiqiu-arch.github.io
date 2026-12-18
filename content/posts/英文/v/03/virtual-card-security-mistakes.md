@@ -13,6 +13,7 @@ tags:
   - virtual card mistakes
   - secure online payments
   - card security
+description: "Avoid ten common virtual card security mistakes, from sharing card numbers and CVVs to unsafe account, device, and online transaction habits."
 ---
 
 Virtual cards can make online payments easier to manage, but the technology itself does not eliminate every security risk.

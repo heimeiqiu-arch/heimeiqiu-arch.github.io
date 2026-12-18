@@ -11,6 +11,7 @@ tags:
   - address verification
   - AVS
   - online card payments
+slug: "why-online-card-payments-ask-for-billing-address"
 ---
 
 When paying online, you may be asked to enter a billing address even when the merchant only needs to deliver a digital product or subscription. This can seem unnecessary, especially if you are not providing a shipping address.

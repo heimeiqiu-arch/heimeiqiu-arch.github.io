@@ -14,6 +14,8 @@ keywords:
   - Stripe confirmPayment return_url
   - PaymentIntent redirect_to_url
   - Stripe 支付状态恢复
+categories:
+  - "支付开发"
 ---
 
 Payment Element 可以展示适用于当前交易的多种付款方式，其中一些方式可能需要把客户带到银行、钱包或支付方式提供方的页面完成授权。付款结束后，客户通常会回到商户提供的 return URL。若前端只实现银行卡表单后直接展示“支付成功”，就可能遗漏重定向方式的返回结果、客户中途关闭页面、浏览器重复加载以及付款状态仍在处理中等情况。

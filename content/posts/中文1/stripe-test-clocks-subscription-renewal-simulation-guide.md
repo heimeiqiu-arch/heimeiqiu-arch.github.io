@@ -5,6 +5,8 @@ description: "介绍 Stripe Test Clocks 在沙盒中模拟订阅时间的方式�
 slug: "stripe-test-clocks-subscription-renewal-simulation-guide"
 tags: [ "Test Clocks", "Stripe Billing", "订阅测试"]
 keywords: ["Stripe Test Clocks", "Stripe 订阅测试", "模拟续费", "Stripe 测试时钟", "Billing sandbox"]
+categories:
+  - "支付开发"
 ---
 
 订阅系统通常按月、按年或按试用期计费，很多问题要等到日期推进后才会出现。只在开发环境等真实时间过去，测试效率很低，也容易漏掉续费、发票生成、试用结束和套餐切换等边界情况。Stripe Test Clocks 可以在沙盒中模拟时间推进，并观察订阅和相关对象在模拟期间的变化。

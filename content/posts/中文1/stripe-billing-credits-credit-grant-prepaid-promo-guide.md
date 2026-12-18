@@ -5,6 +5,8 @@ description: "解释 Stripe Billing Credits 的 Credit Grant 状态、适用 Met
 slug: "stripe-billing-credits-credit-grant-prepaid-promo-guide"
 tags: ["Stripe Billing", "Billing Credits", "Credit Grant", "Meter", "Invoice"]
 keywords: ["Stripe Billing Credits", "Stripe Credit Grant", "Stripe 预付额度", "Stripe 促销额度", "customer invoice balance 区别"]
+categories:
+  - "支付与账单"
 ---
 
 按量计费的产品常见两种收费体验：客户先购买一笔额度，再逐步消耗；或者商家赠送一笔试用额度，让新用户体验服务。Stripe Billing Credits 可用于这类预付或促销用量额度，Credit Grant 对象记录分配给客户的 billing credits，并在符合条件时抵扣发票。它与 Customer invoice balance（客户发票余额调整）和 Cash Balance（银行转账资金余额）是不同的机制，不能因为它们都表现为余额就混为一谈。[Stripe Billing Credits 指南](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)。

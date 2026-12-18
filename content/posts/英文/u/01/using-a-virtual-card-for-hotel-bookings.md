@@ -13,6 +13,7 @@ tags:
   - card authorization hold
   - travel payments
   - virtual card acceptance
+description: "Learn why a virtual card accepted for an online hotel booking may be declined for check-in deposits or verification, and plan backups."
 ---
 
 A virtual card can be convenient when booking a hotel online. It lets you pay without entering the details of your physical card, and it can help separate travel expenses from everyday spending.

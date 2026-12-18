@@ -15,6 +15,7 @@ tags:
   - card security
   - secure online shopping
   - ecommerce payments
+description: "Learn how virtual cards separate digital details from your physical card, where merchants accept them, and what to check before shopping online."
 ---
 
 Online shopping has become a normal part of everyday life. From clothing and electronics to digital products and online services, consumers can complete purchases without visiting a physical store.

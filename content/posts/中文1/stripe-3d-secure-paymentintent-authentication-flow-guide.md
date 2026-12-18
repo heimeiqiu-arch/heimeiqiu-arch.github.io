@@ -5,6 +5,8 @@ description: "介绍 Stripe 3D Secure 的触发场景、PaymentIntent 认证状�
 slug: "stripe-3d-secure-paymentintent-authentication-flow-guide"
 tags: [ "3D Secure", "PaymentIntent", "银行卡认证"]
 keywords: ["Stripe 3D Secure", "Stripe 3DS", "PaymentIntent 认证", "银行卡验证", "Stripe SCA"]
+categories:
+  - "支付开发"
 ---
 
 银行卡付款有时需要客户通过发卡行完成额外认证。3D Secure（3DS）是常见的银行卡认证流程，客户可能需要在银行页面、手机应用或弹窗中确认交易。Stripe 可以在适用的付款流程中处理认证交互，但商家的前端和后端仍需正确管理 PaymentIntent 状态、返回页面和异步结果。

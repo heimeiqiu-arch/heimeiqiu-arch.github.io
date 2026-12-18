@@ -5,6 +5,8 @@ description: "介绍 Stripe Webhook 的事件投递机制、签名校验、重�
 slug: "stripe-webhook-signature-idempotency-retry-guide"
 tags: [ "Webhook", "支付集成", "后端开发"]
 keywords: ["Stripe Webhook", "Webhook 签名验证", "Stripe webhook 重复事件", "Stripe webhook 重试", "支付状态同步"]
+categories:
+  - "支付开发"
 ---
 
 Stripe Webhook 是支付系统与业务后端之间的重要通知机制。当付款成功、退款更新、订阅续费或争议状态改变时，Stripe 可以向你配置的 HTTPS 地址发送事件。服务端收到通知后，再更新订单、开通服务、发送邮件或触发对账。正确处理 Webhook 能让业务系统及时知道 Stripe 侧发生了什么，但它不是一个“只要收到请求就改订单”的简单接口。

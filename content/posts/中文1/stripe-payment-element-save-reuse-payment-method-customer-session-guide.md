@@ -5,6 +5,8 @@ description: "介绍 Stripe Payment Element 如何在客户明确同意后保存
 slug: "stripe-payment-element-save-reuse-payment-method-customer-session-guide"
 tags: [ "Payment Element", "CustomerSession", "支付方式"]
 keywords: ["Stripe 保存支付方式", "Payment Element 复用卡片", "CustomerSession 配置", "SetupIntent off_session", "Stripe 客户支付体验"]
+categories:
+  - "支付开发"
 ---
 
 让客户在下一次结账时不用重新填写卡号，可以减少重复操作，但“保存支付方式”不是把卡号复制到自己的数据库。正确做法是让 Stripe 托管敏感支付信息，并把支付方式与正确的 Customer 关联；页面清楚说明用途，由客户主动选择是否保存；后续扣款则根据是否需要客户在场，采用合适的确认和认证流程。本文围绕 Stripe Payment Element 的保存、展示、移除和再次使用，说明各对象的分工、配置思路和常见问题。

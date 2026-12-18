@@ -5,6 +5,8 @@ description: "介绍 Stripe ACH Direct Debit 的适用场景、银行账户验�
 slug: "stripe-ach-direct-debit-bank-account-verification-webhook-guide"
 tags: [ "ACH Direct Debit", "银行扣款", "支付集成"]
 keywords: ["Stripe ACH Direct Debit", "Stripe ACH 付款", "银行账户验证", "ACH Webhook", "美国银行扣款"]
+categories:
+  - "支付开发"
 ---
 
 ACH Direct Debit 是美国银行账户扣款方式之一，客户授权后，商家可以从银行账户发起付款。与银行卡即时授权体验相比，ACH 付款可能需要更长时间才能得到最终结果，因此产品不能把“客户已提交银行付款”当作“资金已经确认”。商家需要处理银行账户验证、扣款授权、异步通知、失败或退回、客户沟通以及对账。

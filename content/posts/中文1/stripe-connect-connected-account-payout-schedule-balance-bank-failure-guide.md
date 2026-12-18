@@ -12,6 +12,8 @@ keywords:
 tags:
   - Connect
   - 商户打款
+categories:
+  - "支付与账单"
 ---
 
 在 Stripe Connect 平台中，客户付款成功、平台向 connected account 转入资金、Stripe 将可用资金打到商户银行账户，是三个不同环节。商户看到“订单已支付”并不代表银行卡已经收到款项；平台账面显示 transfer 成功，也不代表 payout 已经到达外部银行。把这些阶段混为一谈，会引发商户工单、重复打款和平台账务差异。

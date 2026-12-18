@@ -13,6 +13,7 @@ tags:
   - virtual card payments
   - cross-border payments
   - international transactions
+description: "How virtual cards work for international online payments, what details to verify before checkout, and why cross-border charges may still decline."
 ---
 International online payments are now common for software subscriptions, digital services, online shopping, travel bookings, and business expenses. However, paying on websites based in another country can sometimes be more complicated than making a local card payment.
 

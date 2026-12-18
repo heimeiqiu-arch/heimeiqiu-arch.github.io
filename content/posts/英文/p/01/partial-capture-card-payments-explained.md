@@ -6,6 +6,7 @@ draft: false
 description: "Learn how partial capture works, why merchants capture less than the authorised amount, and what it means for your card balance."
 categories: ["Payment Guides"]
 tags: ["partial capture", "card authorization", "card payments", "payment processing"]
+slug: "partial-capture-card-payments-explained"
 ---
 
 Have you ever noticed that a merchant initially authorised one amount but later completed a transaction for a smaller amount? This can happen when the merchant uses a payment process known as **partial capture**.

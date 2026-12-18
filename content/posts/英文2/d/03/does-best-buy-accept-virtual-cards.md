@@ -12,6 +12,7 @@ tags:
   - Electronics Shopping
   - Online Shopping
   - Payment Declines
+description: "Review Best Buy checkout options, card type rules, and issuer checks before buying electronics online with a virtual Visa, Mastercard, or prepaid card."
 ---
 
 A virtual card may work for an online Best Buy purchase if the checkout system accepts the card and the issuer approves the transaction. However, acceptance is not guaranteed for every virtual Visa, Mastercard, prepaid card, product, or order.

@@ -5,6 +5,8 @@ description: "梳理 Stripe PaymentIntent 的创建、确认、认证、处理�
 slug: "stripe-payment-intent-lifecycle-confirmation-status-retry-guide"
 tags: [ "PaymentIntent", "支付集成", "API"]
 keywords: ["Stripe PaymentIntent", "PaymentIntent 状态", "Stripe 付款确认", "PaymentIntent webhook", "Stripe 支付重试"]
+categories:
+  - "支付开发"
 ---
 
 Stripe PaymentIntent 用于表示一次付款意图及其处理过程。它不仅是一条“支付成功或失败”的记录，还跟踪客户付款从创建、确认、额外认证到最终结果的生命周期。对接 Stripe 的后端和前端必须正确配合 PaymentIntent 的状态：页面显示成功不能替代服务器端确认，创建对象也不代表资金已经收取。

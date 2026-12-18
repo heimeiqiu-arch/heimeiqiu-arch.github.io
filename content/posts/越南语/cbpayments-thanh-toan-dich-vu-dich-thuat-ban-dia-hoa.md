@@ -5,6 +5,7 @@ date: 2026-10-28
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "dịch thuật trực tuyến", "bản địa hóa", "thanh toán quốc tế"]
+description: "Cách phân biệt dịch thuật với bản địa hóa ngày tháng, tiền tệ, thuật ngữ giao diện và xác định cách tính phí theo số từ, ngôn ngữ trước khi nhận báo giá."
 ---
 
 Khi mở rộng website, ứng dụng hoặc hoạt động kinh doanh sang thị trường mới, doanh nghiệp thường cần dịch nội dung và điều chỉnh cách diễn đạt cho phù hợp với ngôn ngữ, văn hóa và thói quen của người dùng địa phương. Dịch vụ dịch thuật và bản địa hóa có thể tính phí theo số từ, số tài liệu, số ngôn ngữ hoặc phạm vi dự án.

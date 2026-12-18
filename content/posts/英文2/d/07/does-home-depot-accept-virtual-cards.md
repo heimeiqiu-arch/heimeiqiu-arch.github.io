@@ -12,6 +12,7 @@ tags:
   - home improvement shopping
   - online payments
   - payment troubleshooting
+description: "Find out what to check before using a virtual card at Home Depot, including checkout methods, card features, and common reasons for declines."
 ---
 
 If you are buying tools, building materials, appliances, or home improvement supplies online, you may want to pay with a virtual card instead of using your everyday payment card. Whether that works at Home Depot depends on the checkout method, the card's features, and the issuer's authorization decision.

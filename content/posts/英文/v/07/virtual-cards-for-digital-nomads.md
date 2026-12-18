@@ -13,6 +13,7 @@ tags:
   - international payments
   - online payments
   - remote work
+description: "Manage recurring subscriptions and online travel expenses across countries using virtual cards separated from your physical wallet."
 ---
 
 Working remotely from different countries sounds flexible, but managing payments while traveling can be surprisingly complicated.

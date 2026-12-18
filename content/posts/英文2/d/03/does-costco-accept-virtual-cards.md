@@ -12,6 +12,7 @@ tags:
   - online shopping
   - membership shopping
   - payment troubleshooting
+description: "Learn how Costco online checkout rules differ from warehouse payments, what card types to check, and how to fix virtual card declines."
 ---
 
 If you want to buy groceries, household essentials, electronics, or other products from Costco, you may be wondering whether a virtual card can be used at checkout. The answer depends on the payment methods available for your specific purchase, the type of card you have, and the issuer's authorization rules.

@@ -5,6 +5,7 @@ date: 2026-11-01
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "tour du lịch", "hoạt động trải nghiệm", "thanh toán quốc tế"]
+description: "Hướng dẫn chuẩn bị đặt tour và hoạt động ở nước ngoài: kiểm tra điểm tập trung, chính sách hủy, đồng tiền thanh toán và loại thẻ được chấp nhận."
 ---
 
 ## Đặt tour và hoạt động trải nghiệm trực tuyến cần chuẩn bị gì?

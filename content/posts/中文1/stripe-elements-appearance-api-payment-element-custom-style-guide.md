@@ -5,6 +5,8 @@ description: "介绍 Stripe Elements Appearance API 的样式设计思路，涵�
 slug: "stripe-elements-appearance-api-payment-element-custom-style-guide"
 tags: [ "Elements", "Payment Element", "前端开发"]
 keywords: ["Stripe Appearance API", "Stripe Elements 样式", "Payment Element 定制", "Stripe 支付表单设计", "Stripe Elements 字体"]
+categories:
+  - "支付开发"
 ---
 
 支付表单通常是客户完成购买前的最后一步。若 Stripe Payment Element 的字体、颜色、输入框和网站整体风格差异过大，用户可能觉得进入了不熟悉的流程；如果为了视觉统一而过度覆盖组件行为，又可能降低可读性或让认证提示难以辨认。Stripe Elements Appearance API 允许开发者调整一些外观属性，使预置支付组件融入应用品牌，同时保留 Stripe 负责的支付资料收集和本地化体验。

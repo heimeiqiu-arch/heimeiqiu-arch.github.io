@@ -11,6 +11,7 @@ tags:
   - online donations
   - crowdfunding
   - payment security
+description: "Learn what to check before using a virtual card for online donations or crowdfunding, including platform acceptance, processing, and protection limits."
 ---
 
 Online donations and crowdfunding platforms make it possible to support charities, community projects, creative work, and individuals across different regions. Before contributing, however, it is important to understand who receives the money, how the platform processes payments, and whether your chosen payment method is accepted.

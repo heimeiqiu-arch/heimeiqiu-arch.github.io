@@ -17,6 +17,7 @@ tags:
   - recurring payments
   - expense management
   - online business payments
+description: "How virtual cards help businesses structure recurring software payments across multiple currencies, billing cycles, and usage-based pricing models."
 ---
 
 Business software has become a major part of modern operating expenses. Companies use online tools for communication, project management, customer relationship management, accounting, marketing, design, cloud computing, and automation.

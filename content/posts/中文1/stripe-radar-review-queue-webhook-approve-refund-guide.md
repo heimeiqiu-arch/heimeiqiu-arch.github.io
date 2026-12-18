@@ -5,6 +5,8 @@ description: "介绍 Stripe Radar Review 的人工复核流程、review.opened �
 slug: "stripe-radar-review-queue-webhook-approve-refund-guide"
 tags: ["Stripe Radar", "Review", "Webhook", "欺诈管理", "支付运营"]
 keywords: ["Stripe Radar Review", "review.opened", "review.closed", "Stripe 人工审核队列", "Radar 退款标记欺诈"]
+categories:
+  - "支付问题"
 ---
 
 自动风控可以评估大量交易，但有些订单仍需要人工结合业务背景判断。Stripe Radar Review 为支持的付款提供 Dashboard 审核队列，团队可查看交易风险线索和业务上下文，并决定批准、退款或退款并标记欺诈。它适合作为自动化风控之外的一层复核，尤其适用于金额较高、国家异常、客户信息可疑或需要人工确认的订单。[Stripe Review payments 指南](https://docs.stripe.com/radar/transaction-reviews)。

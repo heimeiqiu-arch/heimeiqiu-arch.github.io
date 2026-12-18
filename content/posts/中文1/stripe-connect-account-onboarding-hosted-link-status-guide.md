@@ -5,6 +5,8 @@ description: "介绍 Stripe Connect 关联账户入驻流程，比较托管入�
 slug: "stripe-connect-account-onboarding-hosted-link-status-guide"
 tags: [ "Stripe Connect", "关联账户", "平台开发"]
 keywords: ["Stripe Connect 入驻", "Stripe Hosted Onboarding", "Connected Account onboarding", "账户验证", "Connect capability"]
+categories:
+  - "支付开发"
 ---
 
 搭建市场平台或多方服务产品时，商家要先完成 Stripe Connect 关联账户入驻，平台才能根据账户能力设计收款和出款流程。入驻不仅是填写邮箱和银行资料，还可能涉及身份信息、企业资料、代表人验证、税务信息和后续补充要求。不同国家、账户类型和业务模型需要收集的资料不同，因此平台不能把入驻页面当作一次性表单，提交后就假设账户已经可以完整收款。

@@ -13,6 +13,8 @@ tags:
   - Stripe Tax
   - 税务
   - Invoicing
+categories:
+  - "支付与账单"
 ---
 
 Stripe 商家服务企业客户时，经常会遇到客户提交 VAT 或其他税号，并要求发票不再收取某项销售税的情况。Stripe Customer 对象提供税务豁免状态，例如 none、exempt 和 reverse；Stripe Tax 的交易记录中也能看到 none、customer_exempt 或 reverse_charge 等税务覆盖结果。与此同时，客户税号本身是另一类数据，用来记录客户提交的身份标识。

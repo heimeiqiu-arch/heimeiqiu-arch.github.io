@@ -10,7 +10,7 @@ tags:
   - giấy phép hình ảnh
   - tài nguyên sáng tạo
   - bản quyền nội dung
-
+description: "Cách phân biệt tải miễn phí và mua quyền sử dụng, kiểm tra giấy phép thương mại, điều kiện gia hạn và lưu chứng từ khi mua kho tài nguyên quốc tế."
 ---
 
 Nhà thiết kế, người làm video, chủ website và đội ngũ marketing thường cần ảnh, video, nhạc nền, phông chữ hoặc mẫu thiết kế từ các thư viện tài nguyên quốc tế. Một số thư viện cho phép tải miễn phí với điều kiện nhất định; số khác bán từng tài nguyên, cung cấp gói thuê bao hoặc cấp giấy phép cho mục đích thương mại.

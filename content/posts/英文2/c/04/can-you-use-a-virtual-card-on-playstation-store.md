@@ -12,6 +12,7 @@ tags:
   - Gaming Payments
   - Digital Purchases
   - Payment Declines
+description: "Check PlayStation Store regional card rules for virtual cards, how wallet top-ups work, and how to troubleshoot a rejected payment method."
 ---
 
 If you want to buy a game, download add-on content, or add funds to your PlayStation Store wallet with a virtual card, the key question is whether PlayStation accepts your card for your account's country or region.

@@ -14,6 +14,8 @@ keywords:
   - Stripe payment_failed
   - authentication_required
   - Stripe 重试策略
+categories:
+  - "支付问题"
 ---
 
 客户在结账时看到“银行卡被拒”，并不一定说明商家系统出错。发卡行会根据卡片资料、账户状态、余额、交易行为和验证结果决定是否授权。Stripe 会把它能够获得的错误信息展示在 Dashboard 和 API 对象中，但有时发卡行只返回笼统原因，商家无法从一个代码还原全部决策过程。

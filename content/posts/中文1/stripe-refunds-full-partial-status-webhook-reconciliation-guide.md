@@ -5,6 +5,8 @@ description: "详解 Stripe 退款的创建流程、全额与部分退款、异�
 slug: "stripe-refunds-full-partial-status-webhook-reconciliation-guide"
 tags: [ "退款", "支付集成", "财务对账"]
 keywords: ["Stripe 退款", "Stripe 部分退款", "Stripe 退款状态", "退款 Webhook", "Stripe 退款对账"]
+categories:
+  - "支付与账单"
 ---
 
 退款不是简单地把订单金额改成零。Stripe 中的退款是与一笔已发生付款相关联的独立对象，可能有自己的处理状态和失败原因；商家系统还需要同步订单、库存、订阅权益、商家分账和客户通知。若退款逻辑只在页面上显示“已退款”，却没有正确记录 Stripe 退款对象和资金变化，后续可能出现客户已收到款项但后台仍显示未退款，或商家余额与平台账本无法核对的问题。

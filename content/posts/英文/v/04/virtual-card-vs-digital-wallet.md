@@ -13,6 +13,7 @@ tags:
   - online payments
   - mobile payments
   - digital payment methods
+description: "Learn how virtual cards and digital wallets differ, how they work together at checkout, and when to use card details directly online."
 ---
 
 Virtual cards and digital wallets are both widely used for online payments, but they are not the same thing.

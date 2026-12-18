@@ -13,6 +13,8 @@ tags:
   - 发票
   - Stripe Tax
   - 故障排查
+categories:
+  - "支付问题"
 ---
 
 Stripe 发票从草稿变成可收取或发送给客户的正式发票前，需要经过定稿（finalization）。如果定稿失败，发票会停留在无法正常推进的状态，客户可能收不到正式账单，订阅收款也可能因此延迟。Stripe 提供 invoice.finalization_failed 事件，并在 Invoice 对象中记录 last_finalization_error，帮助商家定位上一次定稿失败的原因。

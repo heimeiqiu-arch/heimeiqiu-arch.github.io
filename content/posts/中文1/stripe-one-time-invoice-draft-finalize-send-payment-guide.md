@@ -5,6 +5,8 @@ description: "介绍 Stripe 手动 Invoice 的创建、Invoice Item、草稿审�
 slug: "stripe-one-time-invoice-draft-finalize-send-payment-guide"
 tags: [ "Invoice", "账单收款", "支付集成"]
 keywords: ["Stripe Invoice", "Stripe 手动发票", "Stripe Invoice Item", "定稿发票", "Stripe 发送账单"]
+categories:
+  - "支付与账单"
 ---
 
 咨询服务、项目交付、企业采购或账后收费常常需要先确认工作内容，再向客户发送账单。Stripe Invoicing 可以管理客户账单、行项目和付款状态。与 Checkout 一次性收款不同，手动 Invoice 通常先创建草稿，复核内容后定稿，再通过 Stripe 提供的方式交给客户付款。商家仍需确认合同、税务、账期和客户沟通规则。

@@ -5,6 +5,8 @@ description: "介绍 Stripe ACSS/PAD 的加拿大账户验证、CAD 与 USD 币�
 slug: "stripe-acss-canadian-preauthorized-debit-payment-guide"
 tags: [ "ACSS", "加拿大预授权借记", "银行付款"]
 keywords: ["Stripe ACSS Direct Debit", "加拿大预授权借记 Stripe", "PAD mandate", "ACSS 付款延迟", "ACSS 退款争议"]
+categories:
+  - "跨境支付"
 ---
 
 Stripe 的 Canadian pre-authorized debit（PAD）通过加拿大的 Automated Clearing Settlement System（ACSS）从客户银行账户扣款，适用于加拿大客户的银行借记付款。它可以用于一次性和定期扣款，但付款确认不是即时的。银行账户验证、mandate 授权、扣款提交和最终成功可能横跨数个工作日。

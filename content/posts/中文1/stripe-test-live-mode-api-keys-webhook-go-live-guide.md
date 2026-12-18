@@ -5,6 +5,8 @@ description: "梳理 Stripe Sandbox/测试模式与 Live Mode 的数据隔离、
 slug: "stripe-test-live-mode-api-keys-webhook-go-live-guide"
 tags: [ "Sandbox", "Live Mode", "API Keys", "Webhook"]
 keywords: ["Stripe 测试模式和正式模式", "Stripe test key live key", "Stripe Sandbox objects", "Stripe Webhook signing secret", "Stripe 上线收款"]
+categories:
+  - "支付开发"
 ---
 
 Stripe 开发集成时，可以使用 Sandbox 或测试模式创建测试付款、商品、价格、客户和订阅；准备好接收真实付款后，再切换到 Live Mode。测试环境适合验证代码和流程，但它与正式账户数据隔离。测试 Price、Customer 或 PaymentIntent 不能直接用于 Live Mode，测试环境的成功结果也不能证明正式密钥、真实银行通道、正式 webhook endpoint 和客户通知都配置正确。

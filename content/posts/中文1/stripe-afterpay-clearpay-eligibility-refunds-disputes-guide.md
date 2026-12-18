@@ -5,6 +5,8 @@ description: "说明 Stripe Afterpay/Clearpay 的国家与币种限制、结账�
 slug: "stripe-afterpay-clearpay-eligibility-refunds-disputes-guide"
 tags: [ "Afterpay", "Clearpay", "分期付款"]
 keywords: ["Stripe Afterpay 接入", "Clearpay Stripe", "Afterpay 退款", "Afterpay 争议处理", "Stripe 分期付款"]
+categories:
+  - "支付与账单"
 ---
 
 Afterpay 是一种先买后付支付方式，在英国以 Clearpay 的名称面向消费者。顾客在结账时跳转至 Afterpay 登录或创建账户、选择分期方案并授权，之后由 Afterpay 按其计划向顾客收款。商户侧通过 Stripe 处理支付接入和交易状态，支付完成后仍需处理订单履约、退款和争议。

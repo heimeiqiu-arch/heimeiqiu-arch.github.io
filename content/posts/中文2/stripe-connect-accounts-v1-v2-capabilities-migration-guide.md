@@ -15,6 +15,8 @@ tags:
   - Accounts v2
   - API 迁移
   - 平台开发
+categories:
+  - "支付指南"
 ---
 
 Stripe Connect 平台使用 Account 对象代表连接账户。随着 Accounts v2 API 的推出，平台可以用更统一的身份模型管理不同账户，并通过配置为账户增加收款、付款或资金接收等功能。v1 与 v2 的对象结构、能力声明和部分 API 参数不同，现有平台不能只把请求路径从 v1 换成 v2，就认为迁移完成。

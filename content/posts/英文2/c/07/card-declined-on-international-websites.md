@@ -14,6 +14,7 @@ tags:
   - virtual card
   - overseas websites
   - payment troubleshooting
+description: "Learn why international websites decline working local cards and how to check issuer restrictions, currency rules, and billing details."
 ---
 You may sometimes encounter a frustrating situation: your card works normally for local purchases, but an international website suddenly declines the payment.
 

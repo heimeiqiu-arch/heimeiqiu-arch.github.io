@@ -5,6 +5,7 @@ date: 2026-11-02
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "dịch vụ pháp lý quốc tế", "công chứng trực tuyến", "thanh toán quốc tế", "thanh toán thẻ"]
+description: "Cách xác minh nhà cung cấp, kiểm tra phạm vi dịch vụ, báo giá và cách thanh toán khi dùng dịch vụ pháp lý, công chứng trực tuyến ở nước ngoài."
 ---
 
 Khi sinh sống, học tập, làm việc hoặc kinh doanh ở nước ngoài, bạn có thể cần chuẩn bị hợp đồng, xác nhận chữ ký, công chứng tài liệu hoặc tư vấn pháp luật trực tuyến. Nhiều đơn vị hiện cho phép đặt lịch, gửi tài liệu và thanh toán qua website.

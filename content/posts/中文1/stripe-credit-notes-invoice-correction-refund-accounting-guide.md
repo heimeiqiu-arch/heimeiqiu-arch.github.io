@@ -5,6 +5,8 @@ description: "介绍 Stripe Credit Note 的用途、发票更正、退款或客�
 slug: "stripe-credit-notes-invoice-correction-refund-accounting-guide"
 tags: [ "Credit Note", "发票更正", "财务对账"]
 keywords: ["Stripe Credit Note", "Stripe 贷项通知单", "Stripe 发票更正", "Invoice 退款", "credit note webhook"]
+categories:
+  - "支付与账单"
 ---
 
 发票已经定稿或客户付款后，商家有时需要降低账单金额、取消部分服务、退还款项或修正行项目。直接在自己的数据库里把原发票金额改小，会让 Stripe 记录与商家账本不一致，也会丢失调整原因。Stripe Credit Note（贷项通知单）用于关联已定稿发票记录一定的贷项调整；它与退款、发票作废和新建一张发票不是同一个动作。

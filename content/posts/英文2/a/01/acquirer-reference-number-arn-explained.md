@@ -6,6 +6,7 @@ draft: false
 description: "Learn what an acquirer reference number is, how ARN helps trace card refunds and transactions, and where to find it when contacting your card provider."
 categories: ["Payment Guides"]
 tags: ["acquirer reference number", "ARN", "card refunds", "payment tracking"]
+slug: "acquirer-reference-number-arn-explained"
 ---
 
 When a merchant tells you that a card refund has been processed, you may still need to wait before the money appears in your account. If you contact your card provider, it may ask for an **Acquirer Reference Number (ARN)** to help trace the transaction.

@@ -5,6 +5,8 @@ description: "介绍 Stripe Billing 用量计费的产品设计、计量事件�
 slug: "stripe-usage-based-billing-meter-events-invoice-reconciliation-guide"
 tags: [ "Stripe Billing", "用量计费", "Meter"]
 keywords: ["Stripe 用量计费", "Stripe Billing Meter", "用量事件", "按量收费", "订阅用量对账"]
+categories:
+  - "支付与账单"
 ---
 
 按量计费适合 API 调用、存储量、消息发送、活跃席位、处理时长或其他会随使用量变化的服务。与固定月费不同，商家需要持续记录客户用量，并在计费周期结束时将使用数据汇总成发票。Stripe Billing 提供 Meter 和用量事件相关能力，但它不能替代产品自身的计量系统。平台仍需准确记录使用事实、处理重复事件、向客户解释费用，并检查最终发票。

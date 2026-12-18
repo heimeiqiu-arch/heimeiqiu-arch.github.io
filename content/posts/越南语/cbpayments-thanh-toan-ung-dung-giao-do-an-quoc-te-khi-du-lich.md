@@ -10,6 +10,7 @@ tags:
   - đặt đồ ăn trực tuyến
   - thanh toán khi du lịch
   - thẻ thanh toán quốc tế
+description: "Hướng dẫn dùng ứng dụng giao đồ ăn ở nước ngoài: xử lý đăng ký tài khoản, xác minh số điện thoại, nhập địa chỉ và thanh toán bằng thẻ quốc tế."
 ---
 
 Khi đi du lịch nước ngoài, không phải lúc nào bạn cũng có thời gian tìm nhà hàng hoặc di chuyển đến địa điểm ăn uống. Sau một ngày tham quan dài, đặt đồ ăn qua ứng dụng có thể là lựa chọn thuận tiện hơn.

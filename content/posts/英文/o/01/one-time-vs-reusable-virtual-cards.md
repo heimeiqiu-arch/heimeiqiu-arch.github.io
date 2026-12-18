@@ -13,6 +13,7 @@ tags:
   - disposable virtual card
   - online payments
   - subscription payments
+description: "Compare one-time and reusable virtual cards to see when each fits single purchases or recurring subscriptions and avoid billing issues."
 ---
 
 Not all virtual cards are designed to work in the same way.

@@ -9,7 +9,7 @@ tags:
   - bảo mật thông tin
   - an toàn thẻ
   - mua hàng trực tuyến
-
+description: "Hướng dẫn đánh giá rủi ro khi website đòi ảnh thẻ, mã CVV hoặc giấy tờ cá nhân và cách phân biệt yêu cầu xác minh hợp lệ với dấu hiệu bất thường."
 ---
 Khi đăng ký dịch vụ hoặc thanh toán trực tuyến, bạn có thể gặp một trang web yêu cầu tải ảnh thẻ, gửi mã bảo mật hoặc cung cấp thêm giấy tờ cá nhân. Không phải mọi yêu cầu xác minh đều là lừa đảo, nhưng gửi quá nhiều thông tin có thể làm tăng nguy cơ bị đánh cắp dữ liệu.
 

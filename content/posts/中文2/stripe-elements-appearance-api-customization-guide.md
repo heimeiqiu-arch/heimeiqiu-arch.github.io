@@ -15,6 +15,8 @@ tags:
   - Stripe Elements
   - Payment Element
   - 前端支付
+categories:
+  - "支付指南"
 ---
 
 将付款表单嵌入自己的网站时，设计团队常希望输入框、按钮、字体和页面品牌保持一致。Stripe Elements 提供 Appearance API，让集成方在不自行重做支付控件的情况下调整主题、颜色、字体、间距、边框和部分组件状态。它适用于使用 Payment Intents API 的 Elements 集成；如果使用 Checkout Sessions API 的内嵌 UI，需要按 Checkout 专属的外观设置文档配置。

@@ -16,6 +16,8 @@ tags:
   - 预付费充值
   - 自动充值
   - 余额管理
+categories:
+  - "支付指南"
 ---
 
 OpenAI API 账户出现余额不足、自动充值失败或账单记录不清楚时，第一步应该确认使用的是哪个 API organization，以及账号当前采用预付费还是其他计费方式。很多人把 ChatGPT Plus/Pro 订阅与 API 余额当成同一项服务，实际上两者账单分开管理：订阅 ChatGPT 付费套餐，并不意味着 API organization 自动获得可用 API 余额。

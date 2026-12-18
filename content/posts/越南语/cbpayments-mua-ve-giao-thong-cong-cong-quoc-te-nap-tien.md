@@ -5,6 +5,7 @@ date: 2026-11-02
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: [ "vé giao thông công cộng", "thẻ đi tàu điện", "nạp tiền giao thông", "thanh toán quốc tế"]
+description: "Hướng dẫn chọn đúng loại vé giao thông công cộng ở nước ngoài, mua vé trực tuyến, nạp số dư thẻ và xử lý lỗi khi thanh toán quốc tế."
 ---
 
 Khi đến một thành phố nước ngoài, việc hiểu hệ thống xe buýt, tàu điện ngầm, tàu ngoại ô và các loại vé có thể khiến bạn mất khá nhiều thời gian. Có nơi bán vé lượt tại máy tự động, có nơi sử dụng thẻ giao thông có thể nạp tiền, còn một số thành phố cho phép mua vé hoặc quét mã QR ngay trên ứng dụng.

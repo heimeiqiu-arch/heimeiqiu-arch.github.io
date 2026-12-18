@@ -9,7 +9,7 @@ tags:
   - hạn mức thẻ
   - thanh toán online
   - giao dịch bị từ chối
-
+description: "Giải thích các loại hạn mức thẻ khiến thanh toán online thất bại dù đủ số dư và cách kiểm tra, xử lý giới hạn giao dịch trước khi thử lại."
 ---
 Bạn có đủ tiền trong thẻ nhưng vẫn không thanh toán được một đơn hàng trực tuyến? Một nguyên nhân có thể là giao dịch đã vượt hạn mức được áp dụng cho thẻ hoặc tài khoản thanh toán.
 

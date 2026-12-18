@@ -14,6 +14,8 @@ tags:
   - App Marketplace
   - 数据安全
   - Connect
+categories:
+  - "支付开发"
 ---
 
 Stripe Apps 可以将应用功能集成到 Stripe Dashboard，帮助商家查看或操作支付、客户、订单、发票等业务数据，也可以将 Stripe 数据同步到其他系统。企业可以从 Stripe App Marketplace 选择应用，开发者则可以构建供自己账户使用或面向其他 Stripe 用户分发的应用。

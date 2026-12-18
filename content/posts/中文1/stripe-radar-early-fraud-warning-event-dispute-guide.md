@@ -5,6 +5,8 @@ description: "介绍 radar.early_fraud_warning.created 的处理方式、actiona
 slug: "stripe-radar-early-fraud-warning-event-dispute-guide"
 tags: ["Stripe Radar", "Early Fraud Warning", "Dispute", "Webhook", "欺诈管理"]
 keywords: ["Stripe Early Fraud Warning", "radar.early_fraud_warning.created", "Stripe 欺诈预警退款", "Early Fraud Warning actionable", "Stripe 争议监控"]
+categories:
+  - "支付问题"
 ---
 
 Early Fraud Warning（EFW，早期欺诈警告）是发卡网络报告的一种信息，表示某笔付款可能与持卡人未授权的交易有关。它不是正式 Chargeback，也不是银行已经裁定客户胜诉；但它值得尽快检查，因为同一笔付款之后可能出现正式争议。Stripe 提供 `radar.early_fraud_warning.created` 事件与 Early Fraud Warning 对象，关联到原 Charge 和 PaymentIntent，并提供 `fraud_type`、`actionable` 和 livemode 等字段。[Early Fraud Warning 对象](https://docs.stripe.com/api/radar/early_fraud_warnings/object)；[Stripe Events API](https://docs.stripe.com/api/events/types)。

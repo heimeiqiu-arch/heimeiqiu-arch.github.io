@@ -5,6 +5,8 @@ description: "梳理 Stripe Express Checkout Element 的快速结账架构、钱
 slug: "stripe-express-checkout-element-wallet-domain-browser-guide"
 tags: [ "Express Checkout Element"]
 keywords: ["Stripe Express Checkout Element", "Apple Pay Stripe 域名注册", "Google Pay Stripe 浏览器", "Stripe 钱包按钮不显示", "Stripe Express Checkout 集成"]
+categories:
+  - "支付开发"
 ---
 
 Express Checkout Element 可以在 Stripe Elements 集成中提供 Apple Pay、Google Pay、Link、PayPal、Klarna 等快速结账入口。它的价值是让已在设备或钱包中保存付款信息的客户少填一些表单，但按钮并不是所有用户、浏览器和设备上都固定出现。网站域名注册、浏览器能力、钱包账户状态、Stripe 账户可用性、页面嵌入方式和支付金额等因素都会影响可见选项。本文从接入设计和故障排查角度说明如何把该组件放进一个可维护的支付流程。

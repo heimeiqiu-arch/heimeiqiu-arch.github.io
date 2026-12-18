@@ -14,6 +14,8 @@ keywords:
   - Stripe Invoice 退款
   - Stripe 客户余额
   - Stripe 部分退款
+categories:
+  - "支付与账单"
 ---
 
 客户要求退还部分费用、商家发现账单金额需要冲减，或者已经发出的 Invoice 出现错误时，Stripe 用户常会遇到 Credit Note（贷项通知单）。它与退款有关，但两者不是同一个对象：退款会处理一笔支付资金，Credit Note 则用于对已最终化的 Invoice 作金额调整，并记录调整原因和对应的账务影响。若只创建退款而不更新账单记录，财务报表和客户账单可能对不上；若只开 Credit Note，也不能默认客户银行卡已经收到退款。

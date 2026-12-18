@@ -5,6 +5,8 @@ description: "介绍 Stripe 余额与 Payout 的区别、自动和手动出款�
 slug: "stripe-payout-status-bank-transfer-failure-reconciliation-guide"
 tags: [ "Payout", "出款", "财务对账"]
 keywords: ["Stripe Payout", "Stripe 提现", "Stripe 出款状态", "payout.failed", "Stripe 余额"]
+categories:
+  - "支付与账单"
 ---
 
 商家看到 Stripe 账户中有余额，不代表这笔钱已经进入银行账户。余额可用、创建 Payout、出款处理中、银行预计收到和出款失败是不同阶段。客服若把“余额可用”描述成“已经到账”，可能让客户误判资金状态；财务若只看 Dashboard 的一个总数，也难以解释延迟或失败原因。

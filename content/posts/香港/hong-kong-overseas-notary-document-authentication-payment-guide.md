@@ -5,6 +5,7 @@ draft: false
 slug: "hong-kong-overseas-notary-document-authentication-payment-guide"
 categories: ["海外支付"]
 tags: ["海外公证", "文件认证", "跨境文件服务", "海外支付"]
+description: "说明办理海外公证、文件认证或 Apostille 时如何区分服务范围与费用明细，并提供银行卡跨境交易与 3-D Secure 验证失败的排查顺序。"
 ---
 
 办理海外公证、文件认证或 Apostille（附加证明书）时，付款失败往往会耽误文件寄送、预约或申请进度。问题未必只在银行卡：服务类型选错、费用项目不清、账单资料不匹配，或付款平台未能完成验证，都可能导致交易无法完成。

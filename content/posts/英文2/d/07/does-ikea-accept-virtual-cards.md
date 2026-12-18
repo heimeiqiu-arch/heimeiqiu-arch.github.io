@@ -12,6 +12,7 @@ tags:
   - furniture shopping
   - online shopping
   - payment troubleshooting
+description: "Check how country-specific IKEA websites, accepted payment methods, and card rules affect virtual card checkout, and how to fix payment issues."
 ---
 
 If you are buying furniture, lighting, kitchen accessories, storage products, or home decorations from IKEA, you may be wondering whether you can pay with a virtual card.

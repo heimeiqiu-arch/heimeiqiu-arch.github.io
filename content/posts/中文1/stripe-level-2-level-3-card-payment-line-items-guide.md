@@ -14,6 +14,8 @@ keywords:
   - PaymentIntent amount_details line_items
   - Stripe 企业卡交易数据
   - Stripe 卡支付订单参考
+categories:
+  - "支付开发"
 ---
 
 企业采购、商业卡和采购卡交易有时需要随付款提交比普通卡交易更详细的订单信息，例如订单参考、税额、商品名称、数量、单价和商品代码。Stripe PaymentIntent 提供 amount_details 等字段承载部分行业数据，用于在适用的卡交易流程中传递交易细节。开发者常把这类数据称为 Level 2 或 Level 3 信息。

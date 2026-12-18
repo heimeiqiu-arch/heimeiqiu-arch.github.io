@@ -16,6 +16,8 @@ tags:
   - 订阅续费
   - 银行卡
   - 账单排查
+categories:
+  - "支付问题"
 ---
 
 Netflix 显示“Your account is on hold because of a problem with your last payment”，或出现 E101、NQM.407 等付款提示时，通常表示平台没有成功处理最近一次订阅扣款。常见原因包括可用余额不足、卡片过期、发卡机构拒绝循环扣费、账单资料与银行记录不一致，或银行卡不适用于当前账单地区。

@@ -14,6 +14,8 @@ keywords:
   - Stripe Payment Link customer_creation
   - Stripe client_reference_id
   - Stripe Payment Links 订单关联
+categories:
+  - "支付与账单"
 ---
 
 Payment Links 适合用一个可分享的付款页面快速收款，但业务系统通常还需要回答更具体的问题：这笔付款对应哪位注册用户？用户提交的邮箱能否用来查找已有 Customer？支付成功后，本地订单如何安全地更新？如果把这几个问题都交给“客户邮箱”字段，后续经常会遇到同一人重复建档、订单匹配失败或无法解释付款链接来源的情况。

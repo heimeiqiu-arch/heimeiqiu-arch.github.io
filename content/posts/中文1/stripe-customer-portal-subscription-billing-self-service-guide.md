@@ -5,6 +5,8 @@ description: "介绍 Stripe Billing Customer Portal 的配置、会话创建、�
 slug: "stripe-customer-portal-subscription-billing-self-service-guide"
 tags: [ "Stripe Billing", "Customer Portal", "订阅管理"]
 keywords: ["Stripe Customer Portal", "Stripe Billing Portal", "客户账单门户", "订阅自助管理", "Stripe 更新支付方式"]
+categories:
+  - "支付与账单"
 ---
 
 订阅型产品的客服工作，很大一部分来自账单请求：用户想更新银行卡、下载发票、查看续费时间、切换套餐或取消自动续费。如果所有操作都要联系人工，客户等待时间会变长，团队也会重复处理相同问题。Stripe Billing Customer Portal 提供一个托管的客户自助页面，让用户在一定范围内管理自己的账单和订阅。

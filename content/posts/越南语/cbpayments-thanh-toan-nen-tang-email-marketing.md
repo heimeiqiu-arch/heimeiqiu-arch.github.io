@@ -5,6 +5,7 @@ date: 2026-10-29
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["nền tảng email marketing", "quản lý chiến dịch email", "thanh toán quốc tế"]
+description: "Cách đánh giá nền tảng email marketing, kiểm tra cách tính phí theo tổng hay liên hệ hoạt động, giới hạn gửi, phân quyền và kiểm soát chi phí."
 ---
 
 Một nền tảng email marketing thường là nơi quản lý chiến dịch, mẫu thư, danh sách người đăng ký, báo cáo và tích hợp với công cụ kinh doanh khác. Khi chọn dịch vụ cho tổ chức, bạn cần cân nhắc không chỉ phí gửi email mà còn khả năng quản lý dữ liệu, phân quyền và theo dõi hiệu quả theo thời gian.

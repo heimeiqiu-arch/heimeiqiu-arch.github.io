@@ -11,6 +11,7 @@ tags:
   - authorisation hold
   - available balance
   - card payments
+slug: "card-preauthorisation-hold-explained"
 ---
 
 Have you ever checked your banking app after booking a hotel, renting a car or paying for a service and noticed that your available balance had decreased, even though the merchant had not completed the final charge?

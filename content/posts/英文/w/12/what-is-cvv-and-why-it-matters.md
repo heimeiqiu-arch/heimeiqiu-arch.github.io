@@ -13,6 +13,7 @@ tags:
   - card verification
   - digital payment
   - payment safety
+description: "Learn what CVV (Card Verification Value) means, how this security code verifies online card payments, and why websites require it at checkout."
 ---
 
 When making online payments, users are usually required to provide several pieces of card information.

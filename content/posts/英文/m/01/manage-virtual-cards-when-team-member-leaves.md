@@ -7,6 +7,11 @@ slug: "manage-virtual-cards-when-team-member-leaves"
 url: "/posts/英文/manage-virtual-cards-when-team-member-leaves/"
 categories:
   - Virtual Card
+tags:
+  - "virtual cards"
+  - "employee offboarding"
+  - "recurring billing"
+  - "payment security"
 ---
 
 When an employee or contractor leaves a business, removing their access to company systems is only part of the offboarding process. If they were responsible for software subscriptions, advertising accounts, cloud services, or other online purchases, their payment methods also need attention.

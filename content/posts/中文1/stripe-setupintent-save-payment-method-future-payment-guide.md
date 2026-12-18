@@ -5,6 +5,8 @@ description: "说明 Stripe SetupIntent 的用途、Customer 与 PaymentMethod �
 slug: "stripe-setupintent-save-payment-method-future-payment-guide"
 tags: [ "SetupIntent", "PaymentMethod", "支付集成"]
 keywords: ["Stripe SetupIntent", "保存银行卡", "Stripe 保存支付方式", "未来扣款", "PaymentMethod"]
+categories:
+  - "支付开发"
 ---
 
 许多产品需要在客户付款前或当前付款结束后保存支付方式，以便订阅续费、使用量计费、补缴费用或下次快速结账。Stripe SetupIntent 用于设置未来付款所需的支付方式和必要授权。它与立即收取款项的 PaymentIntent 目标不同：SetupIntent 完成表示设置流程成功，并不代表客户此时已经支付订单，也不保证之后每次扣款都会成功。

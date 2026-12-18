@@ -9,6 +9,7 @@ tags:
   - VPN订阅
   - 海外付款
   - 银行卡被拒
+description: "按错误提示分类排查海外 VPN 订阅付款失败原因，涵盖卡种与发卡地区限制、3D Secure 验证、余额与预授权不足及续费授权问题，避免频繁重试导致重复扣款。"
 ---
 
 海外 VPN 服务订阅时，明明银行卡资料填写正确，却出现 Payment declined、Your payment method was rejected 或无法完成续费的提示，并不一定代表卡内余额不足。付款失败可能与发卡地区、商户的支付规则、3D Secure 验证、账单地址或周期性扣款设置有关。

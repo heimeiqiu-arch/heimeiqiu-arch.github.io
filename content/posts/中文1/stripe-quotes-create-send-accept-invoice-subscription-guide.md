@@ -5,6 +5,8 @@ description: "介绍 Stripe Quotes 报价单的创建、客户预览、过期与
 slug: "stripe-quotes-create-send-accept-invoice-subscription-guide"
 tags: [ "Quotes", "Stripe Billing", "B2B 收款"]
 keywords: ["Stripe Quotes", "Stripe 报价单", "Stripe 报价转发票", "接受 Stripe Quote", "报价订阅"]
+categories:
+  - "支付与账单"
 ---
 
 B2B 销售和定制服务常常需要先确认商品、数量、折扣和服务期限，再让客户批准后付款。Stripe Quotes 提供报价对象和客户可访问的报价页面；客户接受后，Stripe 可以根据报价生成 Invoice、Subscription 或相关订阅计划对象。它能连接报价和计费流程，但不能替代平台的销售审批、合同管理或履约系统。

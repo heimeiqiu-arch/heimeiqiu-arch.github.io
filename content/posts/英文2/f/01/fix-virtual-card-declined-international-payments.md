@@ -11,6 +11,7 @@ tags:
   - "International Payments"
   - "Card Verification"
   - "Online Payments"
+description: "Troubleshoot virtual card declines on overseas payments by pinpointing merchant blocks, issuer rules, billing mismatches, or failed checks."
 ---
 
 A virtual card may work for domestic online purchases but fail when you try to pay an overseas merchant. This can be frustrating when paying for software, digital subscriptions, cloud services, or international shopping.

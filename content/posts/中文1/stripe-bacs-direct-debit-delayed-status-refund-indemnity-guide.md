@@ -5,6 +5,8 @@ description: "说明 Stripe Bacs Direct Debit 的 4 至 7 个工作日确认周�
 slug: "stripe-bacs-direct-debit-delayed-status-refund-indemnity-guide"
 tags: [ "Bacs Direct Debit", "英国收款", "退款对账"]
 keywords: ["Stripe Bacs Direct Debit", "Bacs 延迟付款", "Bacs 退款 double credit", "Bacs Direct Debit dispute", "checkout.session.async_payment_succeeded"]
+categories:
+  - "支付问题"
 ---
 
 Bacs Direct Debit 是英国银行账户扣款方式，适合经客户授权后进行一次性或定期收款。它与银行卡即时支付的重要区别在于：提交扣款后，付款可能仍需数个工作日才能确认成功或失败。若订单系统在客户提交授权表单后立刻发货，可能出现款项最终失败但订单已履约的情况。

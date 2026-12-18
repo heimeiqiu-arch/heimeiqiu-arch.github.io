@@ -6,6 +6,7 @@ draft: false
 description: "Learn what a payment facilitator is, how PayFac services help businesses accept payments, and how a payment facilitator differs from a payment gateway and processor."
 categories: ["Payment Guides"]
 tags: ["payment facilitator", "PayFac", "payment processing", "merchant payments"]
+slug: "payment-facilitator-payfac-explained"
 ---
 
 A business that wants to accept card payments needs more than a checkout page. It also needs a way to connect to the payment system, meet relevant requirements, and receive its funds. A **payment facilitator**, often shortened to **PayFac**, is one model that can help eligible businesses do this.

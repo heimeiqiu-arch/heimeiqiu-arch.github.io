@@ -14,6 +14,7 @@ tags:
   - troubleshooting
   - card payment issues
   - international payments
+description: "Learn why virtual card payments get declined despite an active balance, including issuer, processor, and security checks plus balance shortfalls."
 ---
 
 A virtual card can make online payments more convenient, but it does not guarantee that every transaction will be approved. A payment may be declined even when the card appears active and has enough available balance.

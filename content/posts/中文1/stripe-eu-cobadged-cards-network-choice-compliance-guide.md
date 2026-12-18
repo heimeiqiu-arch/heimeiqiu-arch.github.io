@@ -14,6 +14,8 @@ tags:
   - 欧盟支付
   - Cartes Bancaires
   - Payment Element
+categories:
+  - "跨境支付"
 ---
 
 在欧洲，消费者可能持有同时带有多个支付网络标识的银行卡，例如法国本地 Cartes Bancaires 与 Visa 或 Mastercard 联名的卡片。付款时，交易可能可以通过不同网络处理。Stripe 的 co-badged cards 文档说明，相关欧盟规则要求在使用联名卡付款时，让消费者能够选择偏好的卡网络。具体要做什么取决于商家采用的 Stripe 集成方式。

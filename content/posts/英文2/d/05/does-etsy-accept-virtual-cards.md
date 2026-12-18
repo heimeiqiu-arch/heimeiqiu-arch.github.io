@@ -11,6 +11,7 @@ tags:
   - Etsy Payments
   - Online Shopping
   - Card Payments
+description: "Verify Etsy payment methods, card restrictions, and billing details, plus what to do if a virtual card shows a charge without order confirmation."
 ---
 
 A virtual card may work for an Etsy purchase if it is accepted as an eligible card by Etsy's checkout system and approved by the card issuer. However, not every virtual card is guaranteed to work for every buyer, seller, or transaction.

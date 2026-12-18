@@ -5,6 +5,7 @@ date: 2026-10-25
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["thanh toán ngoại tệ", "chuyển đổi tiền tệ", "DCC"]
+description: "So sánh thanh toán bằng nội tệ hay ngoại tệ trên web và POS nước ngoài, giải thích bên thực hiện quy đổi và tỷ giá ảnh hưởng đến số tiền bị ghi nợ."
 ---
 
 Khi mua hàng trên website nước ngoài hoặc thanh toán tại cửa hàng khi đi du lịch, bạn có thể gặp một lựa chọn tưởng như đơn giản: trả bằng tiền tệ của người bán hay để hệ thống chuyển sang tiền tệ quen thuộc của mình. Ví dụ, website niêm yết giá bằng USD nhưng trang thanh toán đề nghị hiển thị tổng tiền bằng một loại tiền khác. Tại máy POS ở nước ngoài, nhân viên cũng có thể hỏi bạn muốn thanh toán bằng nội tệ hay đồng tiền của quốc gia nơi bạn phát hành thẻ.

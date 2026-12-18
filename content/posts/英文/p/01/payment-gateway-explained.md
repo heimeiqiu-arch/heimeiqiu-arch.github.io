@@ -6,6 +6,7 @@ draft: false
 description: "Learn what a payment gateway does, how it protects online card payments, and how it differs from a payment processor."
 categories: ["Payment Guides"]
 tags: ["payment gateway", "online payments", "payment processing", "card payments"]
+slug: "payment-gateway-explained"
 ---
 
 When you pay for a subscription, book a hotel, or purchase something from an online store, you may see a secure checkout page asking for your card details. Behind that simple form, several systems work together to send payment information, request authorisation, and return a result.

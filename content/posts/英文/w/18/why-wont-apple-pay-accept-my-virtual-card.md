@@ -11,6 +11,7 @@ tags:
   - Apple Wallet
   - Card Verification
   - Payment Troubleshooting
+description: "See why an online-capable virtual card may fail in Apple Pay, including participating issuer support, eligibility, and card verification checks."
 ---
 
 Trying to add a virtual card to Apple Wallet, only to see an error message, can be frustrating. The card may work for online purchases but still fail when you try to set it up for Apple Pay.

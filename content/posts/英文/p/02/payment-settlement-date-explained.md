@@ -6,6 +6,7 @@ draft: false
 description: "Understand what a payment settlement date means, how settlement differs from authorisation and posting, and why card payment timelines vary."
 categories: ["Payment Guides"]
 tags: ["payment settlement", "settlement date", "card payments", "payment processing"]
+slug: "payment-settlement-date-explained"
 ---
 
 When you check a card transaction, you may see a purchase date, a pending status, a posting date, or a settlement date. These terms are related, but they do not always refer to the same event.

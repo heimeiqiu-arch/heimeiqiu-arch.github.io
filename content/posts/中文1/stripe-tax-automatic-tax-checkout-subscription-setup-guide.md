@@ -5,6 +5,8 @@ description: "说明 Stripe Tax 在 Checkout、订阅和发票中的配置准备
 slug: "stripe-tax-automatic-tax-checkout-subscription-setup-guide"
 tags: [ "Stripe Tax", "Checkout", "订阅计费"]
 keywords: ["Stripe Tax", "Stripe 自动税务计算", "Checkout 税费", "订阅税费", "产品税码"]
+categories:
+  - "支付与账单"
 ---
 
 向多个地区销售商品或数字服务时，税额会影响结账总价、发票和后续账务。Stripe Tax 可以在支持的支付流程中帮助计算交易税费，但开启自动计算并不代表商家已经完成税务登记、申报和缴纳义务。准确结果仍依赖产品分类、客户所在地、登记资料和具体交易配置。上线前应让财务或专业顾问确认业务义务，再由工程团队把已确认规则落实到 Stripe。

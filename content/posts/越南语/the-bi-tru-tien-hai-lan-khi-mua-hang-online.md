@@ -9,7 +9,7 @@ tags:
   - trừ tiền hai lần
   - giao dịch trùng lặp
   - thanh toán thẻ
-
+description: "Hướng dẫn kiểm tra khi thấy hai khoản trừ tiền giống nhau trên thẻ, phân biệt giao dịch trùng lặp với khoản tạm giữ và cách xử lý phù hợp."
 ---
 Bạn đặt hàng trực tuyến và thấy hai khoản tiền giống nhau trên ứng dụng thẻ? Trước khi lo lắng hoặc thanh toán thêm, hãy kiểm tra xem đó thực sự là hai giao dịch đã hoàn tất hay chỉ là một giao dịch cùng một khoản tạm giữ.
 

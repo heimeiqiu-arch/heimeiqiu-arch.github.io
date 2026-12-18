@@ -5,6 +5,7 @@ date: 2026-11-02
 draft: false
 categories: ["Thanh toán quốc tế"]
 tags: ["tài nguyên thiết kế","font chữ bản quyền","giấy phép thương mại","thanh toán quốc tế"]
+description: "Hướng dẫn chọn mua font chữ, ảnh stock, mẫu thiết kế từ nền tảng quốc tế, kiểm tra phân biệt giấy phép cá nhân hay thương mại và thanh toán online."
 ---
 
 Nhà thiết kế, người làm nội dung và doanh nghiệp thường cần mua tài nguyên kỹ thuật số từ các nền tảng quốc tế. Những sản phẩm này có thể bao gồm font chữ, biểu tượng, mẫu giao diện, ảnh stock, đồ họa vector, mockup và các bộ tài nguyên phục vụ thiết kế.

@@ -14,6 +14,8 @@ keywords:
   - Stripe ownership_refresh 状态
   - Stripe 金融账户权限
   - financial_connections.account.refreshed_ownership
+categories:
+  - "支付开发"
 ---
 
 使用 Stripe Financial Connections 获取金融账户信息时，团队可能需要了解关联账户的所有权资料，以支持银行账户核对、欺诈风险判断或其他经客户授权的业务流程。所有权信息并不会因为账户已经完成连接就自动随时可用：集成需要请求相应的数据权限，触发刷新，等待异步处理完成，再读取结果。

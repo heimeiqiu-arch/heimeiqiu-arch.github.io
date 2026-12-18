@@ -6,6 +6,7 @@ draft: false
 description: "Understand card-present and card-not-present transactions, how online payments differ from in-person purchases, and why the distinction matters."
 categories: ["Payment Guides"]
 tags: ["card-present", "card-not-present", "online payments", "payment security"]
+slug: "card-present-vs-card-not-present-transactions"
 ---
 
 A card payment at a supermarket checkout is different from paying for a streaming subscription online, even when both transactions use the same Visa or Mastercard.

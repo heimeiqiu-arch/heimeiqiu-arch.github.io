@@ -5,6 +5,8 @@ description: "介绍 Stripe Boleto 的巴西账户资格、付款凭证有效期
 slug: "stripe-boleto-voucher-expiration-async-payment-fulfillment-guide"
 tags: [ "Boleto", "巴西支付", "异步付款"]
 keywords: ["Stripe Boleto", "Boleto 付款凭证", "Boleto 支付状态", "Stripe Boleto Webhook", "巴西凭证付款"]
+categories:
+  - "跨境支付"
 ---
 
 Boleto 是巴西常见的凭证式付款方式。客户在 Stripe Checkout 或其他支持的页面生成付款凭证，再通过银行、ATM、授权代理点或网上银行完成付款。生成凭证并不代表订单已经付款；只有客户实际支付并且 Stripe 异步确认后，商户才能将订单更新为已付款。

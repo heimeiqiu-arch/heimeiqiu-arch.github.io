@@ -15,6 +15,7 @@ tags:
   - card authorization
   - payment processing
   - payment status
+description: "Find out why a virtual card payment stays pending after authorization, how to avoid duplicate charges, and when a transaction needs action."
 ---
 
 When using a virtual card for an online purchase, subscription, or digital service, the transaction may sometimes appear as **pending** instead of completed or declined.

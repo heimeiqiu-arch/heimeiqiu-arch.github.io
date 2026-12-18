@@ -11,6 +11,7 @@ tags:
   - Airline Tickets
   - Travel Payments
   - Online Payments
+description: "Check airline billing, issuing country, and authentication rules before paying for flights, baggage, or seat extras with a virtual card."
 ---
 
 Booking flights online is convenient, but the payment process can involve more than entering a card number. Airlines and travel booking platforms may check billing details, issuing country, authentication status, and eligibility for international transactions. Optional purchases such as baggage, seat selection, and ticket changes can also be processed differently from the original booking.

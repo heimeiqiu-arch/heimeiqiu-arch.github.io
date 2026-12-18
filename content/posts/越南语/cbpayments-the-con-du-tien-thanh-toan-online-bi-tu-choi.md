@@ -9,7 +9,7 @@ tags:
   - thanh toán bị từ chối
   - số dư khả dụng
   - lỗi thanh toán thẻ
-
+description: "Giải thích vì sao thẻ còn tiền vẫn bị từ chối: kiểm tra số dư khả dụng, hạn mức, loại giao dịch, xác thực và tránh thử lại gây thêm lệnh chờ."
 ---
 Bạn kiểm tra ứng dụng và thấy thẻ vẫn còn tiền, nhưng khi mua hàng hoặc thanh toán một dịch vụ trực tuyến, website lại báo giao dịch thất bại. Nếu chỉ nhìn vào số dư, bạn có thể nghĩ hệ thống đang gặp lỗi. Trên thực tế, **có đủ tiền không đồng nghĩa với việc mọi giao dịch đều được chấp nhận**.
 

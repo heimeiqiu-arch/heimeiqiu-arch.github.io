@@ -5,6 +5,8 @@ description: "说明银行卡网络自动更新机制如何影响 Stripe Payment
 slug: "stripe-payment-method-automatic-card-updater-subscription-guide"
 tags: [ "PaymentMethod", "订阅续费", "Webhook", "Revenue Recovery"]
 keywords: ["payment_method.automatically_updated", "Stripe 自动更新银行卡", "Stripe Card Updater", "customer.source.expiring", "Stripe 订阅续费恢复"]
+categories:
+  - "支付开发"
 ---
 
 订阅客户更换银行卡、卡号更新或有效期变更时，如果商家长期只保存原始付款资料，后续续费就可能失败。银行卡网络和发卡行提供的卡片更新能力可以在符合条件时自动更新部分 PaymentMethod 信息，帮助商家减少因卡资料变化造成的付款中断。自动更新不是所有卡片、国家或失败原因都保证有效的修复手段；商家仍需要处理发票付款状态、客户通知和替代支付方式。
