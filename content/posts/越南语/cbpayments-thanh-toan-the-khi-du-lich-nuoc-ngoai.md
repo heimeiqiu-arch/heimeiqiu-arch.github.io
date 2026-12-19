@@ -4,119 +4,80 @@ slug: "cbpayments-thanh-toan-the-khi-du-lich-nuoc-ngoai"
 date: 2026-10-25
 draft: false
 categories:
-  - Thanh Toán Quốc Tế
+  - "Thanh Toán Quốc Tế"
 tags:
-  - thanh toán khi du lịch
-  - phí chuyển đổi ngoại tệ
-  - giao dịch quốc tế
-description: "Hướng dẫn kiểm tra thẻ trước chuyến đi, tính phí chuyển đổi ngoại tệ, lưu ý hạn mức, khoản đặt cọc và phòng tránh khóa thẻ khi ở nước ngoài."
+  - "thanh toán khi du lịch"
+  - "phí chuyển đổi ngoại tệ"
+  - "giao dịch quốc tế"
+description: "Hướng dẫn kiểm tra thẻ trước chuyến đi, tính phí ngoại tệ, chọn đồng tiền thanh toán, xử lý đặt cọc và tránh khóa thẻ khi ở nước ngoài."
 ---
-Bạn chuẩn bị đi du lịch nước ngoài và dự định dùng thẻ để đặt khách sạn, mua vé, thanh toán tại nhà hàng hoặc chi trả cho các dịch vụ trực tuyến. Nhưng khi giao dịch bằng ngoại tệ, số tiền cuối cùng có thể khác với giá bạn nhìn thấy ban đầu.
 
-Ngoài phí chuyển đổi ngoại tệ, bạn còn cần chú ý đến hạn mức, khoản đặt cọc, quy tắc của người bán và khả năng khóa thẻ khi có sự cố. Chuẩn bị trước chuyến đi giúp bạn chủ động hơn và tránh phải xử lý lỗi thanh toán vào thời điểm không thuận tiện.
+Để thanh toán bằng thẻ ở nước ngoài suôn sẻ và tránh phí phát sinh ngoài dự tính, bạn cần kiểm tra ba việc ngay trước ngày bay: xác nhận thẻ đã bật giao dịch quốc tế và còn đủ hạn mức trong suốt chuyến đi, đọc biểu phí chuyển đổi ngoại tệ của đơn vị phát hành, và luôn kiểm tra đồng tiền thanh toán trước khi bấm xác nhận trên máy POS hoặc website. Cách chuẩn bị này áp dụng cho cả thẻ vật lý lẫn thẻ ảo, dù bạn chi trả cho khách sạn, nhà hàng hay dịch vụ trực tuyến. Nếu cần đặt vé hoặc dịch vụ trên trang nước ngoài trước khi đi, bạn có thể xem thêm hướng dẫn [cần kiểm tra gì trước khi thanh toán online trên website nước ngoài](/posts/越南语/cbpayments-kiem-tra-truoc-khi-thanh-toan-website-nuoc-ngoai/).
 
-## 1. Kiểm tra thẻ trước khi khởi hành
+## Các khoản phí phát sinh khi thanh toán bằng ngoại tệ
 
-Đừng đợi đến khi ở nước ngoài mới kiểm tra xem thẻ có sử dụng được hay không. Trước chuyến đi, hãy mở ứng dụng hoặc tài liệu chính thức của đơn vị phát hành và xác nhận các điều kiện sau:
+Khi thanh toán bằng đồng tiền khác với đồng tiền gốc của thẻ, số tiền thực tế bị trừ thường khác với con số bạn tự nhẩm theo tỷ giá tìm thấy trên mạng. Tổng chi phí cuối cùng có thể gồm nhiều thành phần khác nhau tùy từng sản phẩm thẻ và từng người bán.
 
-- Thẻ còn hiệu lực trong toàn bộ chuyến đi.
-- Số dư khả dụng hoặc hạn mức đủ cho các khoản dự kiến.
-- Giao dịch quốc tế và giao dịch trực tuyến được hỗ trợ nếu bạn cần sử dụng.
-- Bạn biết cách xem lịch sử giao dịch và nhận thông báo thanh toán.
-- Bạn có thể liên hệ bộ phận hỗ trợ hoặc khóa thẻ qua kênh chính thức.
+| Thành phần chi phí | Bên áp dụng | Điều cần kiểm tra trước khi thanh toán |
+| --- | --- | --- |
+| Tỷ giá chuyển đổi | Mạng lưới thanh toán, đơn vị phát hành hoặc bên cung cấp dịch vụ quy đổi tại điểm bán | Tỷ giá xử lý giao dịch có thể khác tỷ giá tham khảo trên công cụ tìm kiếm |
+| Phí giao dịch quốc tế | Đơn vị phát hành thẻ | Mức phí và điều kiện áp dụng nằm trong biểu phí riêng của từng sản phẩm thẻ |
+| Phụ phí người bán | Khách sạn, hãng thuê xe, cửa hàng hoặc cổng thanh toán | Các khoản phí bổ sung cần được công bố trước khi bạn xác nhận giao dịch |
 
-Không phải mọi thẻ đều có cùng tính năng hoặc cài đặt. Nếu không thấy tùy chọn bật thanh toán quốc tế, hãy hỏi đơn vị phát hành thay vì giả định rằng tính năng đó luôn có sẵn.
+Khi mua một món hàng niêm yết bằng ngoại tệ, số tiền trừ thực tế sẽ phụ thuộc vào giá bán gốc, tỷ giá áp dụng, phí ngoại tệ của thẻ nếu có và phụ phí được người bán công bố. Thay vì chỉ lấy giá niêm yết nhân với tỷ giá thị trường rồi cho rằng đó là chi phí cuối cùng, bạn nên đọc trước biểu phí của đơn vị phát hành và đối chiếu lại lịch sử giao dịch thực tế sau khi thanh toán xong.
 
-Nếu dự kiến thuê xe hoặc đặt khách sạn, hãy kiểm tra thêm yêu cầu về thẻ và tiền đặt cọc. Một số nhà cung cấp áp dụng điều kiện khác với giao dịch mua hàng thông thường.
+## Nên chọn đồng tiền địa phương hay đồng tiền của thẻ?
 
-## 2. Hiểu các khoản phí khi thanh toán bằng ngoại tệ
+Tại nhiều máy POS ở nước ngoài hoặc website quốc tế, hệ thống cho phép bạn chọn trả bằng đồng tiền địa phương hay đồng tiền của thẻ. Phương án quy đổi ngay tại điểm bán được gọi là Dynamic Currency Conversion (DCC). Nếu chọn DCC, màn hình sẽ hiện sẵn số tiền quy đổi sang đồng tiền của thẻ, nhưng tỷ giá và điều kiện chuyển đổi lại do đơn vị cung cấp dịch vụ chuyển đổi quy định.
 
-Khi thanh toán bằng đồng tiền khác với đồng tiền của thẻ, tổng chi phí có thể bao gồm nhiều thành phần:
+| Tiêu chí so sánh | Chọn đồng tiền địa phương | Chọn đồng tiền của thẻ (DCC) |
+| --- | --- | --- |
+| Bên thực hiện quy đổi | Mạng lưới thanh toán và đơn vị phát hành thẻ | Đơn vị cung cấp dịch vụ chuyển đổi tại máy POS hoặc website |
+| Hiển thị số tiền | Tính theo tiền tệ nơi bán hàng; số tiền quy đổi xem lại trên ứng dụng thẻ | Hiện sẵn số tiền quy đổi trên màn hình trước khi bấm xác nhận |
+| Cách đánh giá chi phí | Đối chiếu tỷ giá và phí ngoại tệ trong biểu phí của thẻ | Kiểm tra tỷ giá và phụ phí được ghi kèm trên màn hình thanh toán |
 
-**Tỷ giá chuyển đổi:** Số tiền được quy đổi theo tỷ giá áp dụng cho giao dịch. Tỷ giá tham khảo bạn tìm thấy trên mạng có thể không giống tỷ giá cuối cùng được sử dụng.
+Không có lựa chọn nào luôn rẻ hơn trong mọi giao dịch. Trước khi đồng ý, hãy làm rõ đồng tiền đang được chọn, xem tỷ giá hiển thị nếu có, đọc mọi phụ phí được công bố và so sánh tổng số tiền của từng phương án. Nếu máy POS không hiển thị rõ con số cuối cùng hoặc nhân viên giục chọn nhanh mà không giải thích, hãy đề nghị xem lại màn hình trước khi tiếp tục. Với các khoản chi trả trực tuyến, bạn có thể đọc thêm bài [nên chọn thanh toán bằng nội tệ hay ngoại tệ trên website nước ngoài](/posts/越南语/cbpayments-chon-noi-te-hay-ngoai-te-khi-thanh-toan/).
 
-**Phí giao dịch quốc tế:** Tùy sản phẩm thẻ, đơn vị phát hành có thể áp dụng khoản phí cho một số giao dịch ngoại tệ hoặc giao dịch quốc tế. Điều kiện cụ thể cần được kiểm tra trong biểu phí.
+## Xử lý khoản đặt cọc tại khách sạn và dịch vụ thuê xe
 
-**Phí do người bán hoặc đơn vị liên quan thu:** Một số người bán có thể công bố phụ phí riêng hoặc áp dụng điều kiện thanh toán riêng. Khoản này không nhất thiết giống phí của đơn vị phát hành thẻ.
+Thanh toán tại nhà hàng hay cửa hàng thường xử lý như một giao dịch mua hàng thông thường, còn nhận phòng khách sạn và thuê xe lại có quy tắc riêng. Nhà cung cấp có thể yêu cầu đặt cọc hoặc tạm giữ trước một khoản tiền để bảo đảm dịch vụ. Đừng mặc định rằng thẻ dùng tốt ở quán ăn thì cũng sẽ được chấp nhận cho tiền đặt cọc ở quầy lễ tân hoặc hãng xe.
 
-Ví dụ, bạn mua một món hàng niêm yết bằng ngoại tệ. Để dự tính chi phí, bạn cần xem số tiền bằng đồng tiền của người bán, tỷ giá áp dụng, phí của thẻ nếu có và mọi khoản phí được công bố trước khi xác nhận.
+Trước khi giao thẻ làm thủ tục đặt cọc, hãy hỏi rõ những thông tin sau:
 
-Đừng chỉ so sánh giá niêm yết với tỷ giá thị trường rồi kết luận rằng đó chắc chắn là số tiền cuối cùng. Hãy đối chiếu biểu phí và thông tin giao dịch thực tế sau khi thanh toán.
+- Số tiền đặt cọc là bao nhiêu và tính bằng đồng tiền nào.
+- Khoản tiền này bị trừ ngay hay chỉ tạm giữ hạn mức.
+- Thời điểm dự kiến khoản giữ tiền được giải phóng sau khi trả phòng hoặc trả xe.
+- Điều kiện và mức phí nếu bạn hủy đặt phòng hoặc thay đổi lịch trả xe.
+- Loại thẻ bạn đang sử dụng có được chấp nhận cho khoản đặt cọc hay không.
 
-## 3. Chọn đồng tiền thanh toán tại máy POS hoặc website
+Sau khi hoàn tất thủ tục, giữ lại biên nhận và email xác nhận đặt chỗ. Nếu quá thời gian nhà cung cấp hoặc đơn vị phát hành hướng dẫn mà khoản giữ tiền vẫn chưa được giải phóng, hãy liên hệ họ kèm chứng từ để kiểm tra trạng thái. Nếu có kế hoạch tự lái xe khi đi du lịch, hướng dẫn [cách thuê xe ô tô ở nước ngoài và thanh toán tiền đặt cọc trực tuyến](/posts/越南语/cbpayments-thue-xe-o-to-nuoc-ngoai-thanh-toan-tien-dat-coc/) sẽ giúp bạn kiểm tra trước các yêu cầu về thẻ.
 
-Khi thanh toán ở nước ngoài, máy POS hoặc website đôi khi cho phép bạn chọn giữa đồng tiền địa phương và đồng tiền của thẻ. Tùy lựa chọn, việc chuyển đổi có thể do những bên khác nhau thực hiện.
+## Cách xử lý khi thẻ bị từ chối hoặc có giao dịch lạ
 
-Tùy chọn chuyển đổi tiền tệ ngay tại điểm bán thường được gọi là **Dynamic Currency Conversion (DCC)**. Nếu chọn phương án này, màn hình có thể hiển thị số tiền đã quy đổi sang đồng tiền của thẻ, nhưng tỷ giá và các điều kiện liên quan có thể do đơn vị cung cấp dịch vụ chuyển đổi quy định.
+Nếu giao dịch thất bại, hãy giữ bình tĩnh và đừng quẹt lại liên tục. Một thông báo lỗi có thể xuất phát từ hạn mức, loại thẻ không được người bán chấp nhận, kết nối mạng của máy thanh toán hoặc bước xác thực chưa hoàn tất. Xử lý lần lượt theo các bước sau:
 
-Nếu chọn đồng tiền địa phương, việc chuyển đổi thường được xử lý theo quy trình của mạng lưới thanh toán và đơn vị phát hành thẻ.
+1. Ghi lại nội dung thông báo lỗi hiện trên máy POS hoặc màn hình website.
+2. Mở ứng dụng quản lý thẻ để kiểm tra số dư khả dụng, hạn mức và trạng thái giao dịch mới nhất.
+3. Nếu thấy có khoản đang chờ xử lý, hỏi lại người bán hoặc đơn vị phát hành trước khi thanh toán lại.
+4. Liên hệ bộ phận hỗ trợ qua ứng dụng hoặc kênh chính thức của đơn vị phát hành để hỏi nguyên nhân từ chối.
+5. Chuyển sang phương thức thanh toán dự phòng được người bán chấp nhận, và chỉ thử lại khi đã xác nhận tình trạng giao dịch trước.
 
-Không có lựa chọn nào luôn rẻ hơn trong mọi tình huống. Trước khi xác nhận, hãy:
+Trường hợp phát hiện giao dịch không phải do mình thực hiện, hãy báo cáo ngay qua kênh chính thức và hỏi cách khóa thẻ hoặc xử lý giao dịch đáng ngờ. Để bảo mật, không lưu ảnh chụp toàn bộ số thẻ, mã CVV hoặc mã bảo mật ở thư viện ảnh hay những nơi dễ bị truy cập. Nếu làm mất thẻ, khóa thẻ ngay qua kênh chính thức rồi làm theo hướng dẫn của đơn vị phát hành.
 
-1. Xem đồng tiền đang được sử dụng.
-2. Kiểm tra tỷ giá được hiển thị nếu có.
-3. Đọc mọi khoản phí hoặc phụ phí được công bố.
-4. So sánh tổng số tiền của các lựa chọn.
-5. Chỉ xác nhận khi bạn hiểu số tiền mình đồng ý thanh toán.
+## Chuẩn bị phương án dự phòng và bảng kiểm tra trước chuyến đi
 
-Nếu máy POS không hiển thị rõ tổng tiền hoặc nhân viên yêu cầu bạn chọn nhanh mà không giải thích, hãy đề nghị xem lại thông tin trước khi tiếp tục.
+Dù đã kiểm tra kỹ trước khi đi, sự cố từ hệ thống người bán, đường truyền mạng hoặc giới hạn của sản phẩm thẻ vẫn có thể xảy ra. Bạn nên chuẩn bị thêm một phương thức thanh toán khác được chấp nhận tại điểm đến kèm một khoản tiền mặt hợp lý. Nếu thường xuyên đi du lịch hoặc trả tiền cho nhà cung cấp nước ngoài, hãy chọn sản phẩm thẻ theo nhu cầu thực tế, dựa trên loại thẻ, mạng lưới thanh toán, khả năng dùng quốc tế, hạn mức, phí ngoại tệ và quy tắc đối với khoản đặt cọc.
 
-## 4. Cẩn thận với khoản đặt cọc tại khách sạn và dịch vụ thuê xe
+Trước khi khởi hành, rà soát bảng kiểm tra dưới đây để chủ động hơn trong suốt chuyến đi:
 
-Khi nhận phòng khách sạn hoặc thuê xe, nhà cung cấp có thể yêu cầu đặt cọc hoặc giữ trước một khoản tiền để bảo đảm cho dịch vụ. Khoản này không phải lúc nào cũng được xử lý giống một giao dịch mua hàng thông thường.
+| Hạng mục kiểm tra | Việc cần xác nhận cụ thể |
+| --- | --- |
+| Hiệu lực và hạn mức | Kiểm tra ngày hết hạn, số dư khả dụng và hạn mức chi tiêu có đủ cho các khoản dự kiến |
+| Quyền giao dịch quốc tế | Xác nhận trên ứng dụng hoặc với đơn vị phát hành rằng thẻ hỗ trợ giao dịch quốc tế và giao dịch trực tuyến nếu bạn cần dùng |
+| Biểu phí ngoại tệ | Đọc biểu phí chính thức và nắm cách chuyển đổi ngoại tệ của sản phẩm thẻ |
+| Điều kiện đặt cọc | Kiểm tra yêu cầu loại thẻ và tiền cọc riêng của khách sạn hoặc hãng thuê xe |
+| Theo dõi giao dịch | Bật thông báo thanh toán và chắc chắn bạn xem được lịch sử giao dịch khi ở nước ngoài |
+| Kênh hỗ trợ khẩn cấp | Lưu kênh liên hệ chính thức để hỏi lỗi hoặc khóa thẻ ngay khi cần |
+| Phương án dự phòng | Mang theo phương thức thanh toán khác được chấp nhận và lượng tiền mặt phù hợp điểm đến |
 
-Trước khi đồng ý, hãy hỏi:
-
-- Số tiền đặt cọc là bao nhiêu và bằng đồng tiền nào?
-- Khoản tiền được thu ngay hay chỉ được giữ tạm thời?
-- Khi nào khoản giữ tiền dự kiến được giải phóng?
-- Có điều kiện hoặc phí nào khi hủy đặt phòng hay trả xe không?
-- Loại thẻ của bạn có được chấp nhận cho khoản đặt cọc không?
-
-Sau giao dịch, hãy giữ lại biên nhận và xác nhận đặt chỗ. Nếu khoản giữ tiền chưa được giải phóng sau thời gian mà nhà cung cấp hoặc đơn vị phát hành hướng dẫn, hãy liên hệ họ để kiểm tra trạng thái.
-
-Đừng mặc định rằng thẻ dùng được ở nhà hàng thì cũng sẽ được chấp nhận cho đặt cọc khách sạn hoặc thuê xe. Những giao dịch này có thể có yêu cầu khác nhau.
-
-## 5. Làm gì khi thẻ bị từ chối ở nước ngoài?
-
-Nếu giao dịch thất bại, trước tiên hãy giữ bình tĩnh và tránh thử lại liên tục. Một thông báo lỗi có thể xuất phát từ hạn mức, loại thẻ không được chấp nhận, kết nối thanh toán hoặc bước xác thực chưa hoàn tất.
-
-Thực hiện lần lượt:
-
-1. **Kiểm tra thông báo lỗi.** Ghi lại nội dung hiển thị trên máy POS hoặc website.
-2. **Xem ứng dụng thẻ.** Kiểm tra số dư khả dụng, hạn mức và trạng thái giao dịch.
-3. **Xác nhận giao dịch trước.** Nếu thấy một khoản đang chờ xử lý, hỏi người bán hoặc đơn vị phát hành trước khi thanh toán lại.
-4. **Liên hệ đơn vị phát hành.** Dùng ứng dụng hoặc thông tin liên hệ chính thức để hỏi nguyên nhân từ chối.
-5. **Dùng phương thức dự phòng nếu cần.** Chọn một phương thức được người bán chấp nhận và chỉ thử lại khi đã xác nhận tình trạng giao dịch trước.
-
-Nếu phát hiện giao dịch không phải do bạn thực hiện, hãy báo cáo ngay qua kênh chính thức và hỏi về cách khóa thẻ hoặc xử lý giao dịch đáng ngờ.
-
-## 6. Chuẩn bị phương án dự phòng
-
-Ngay cả khi đã kiểm tra kỹ, bạn vẫn có thể gặp sự cố do hệ thống người bán, kết nối mạng hoặc giới hạn của sản phẩm thẻ. Vì vậy, nên có phương án dự phòng phù hợp với điểm đến.
-
-Bạn có thể cân nhắc mang theo một phương thức thanh toán khác được chấp nhận, chuẩn bị lượng tiền mặt hợp lý và lưu thông tin hỗ trợ của đơn vị phát hành. Bật thông báo giao dịch cũng giúp bạn phát hiện khoản thanh toán bất thường sớm hơn.
-
-Không nên lưu ảnh chứa toàn bộ số thẻ, CVV hoặc mã bảo mật ở nơi dễ bị truy cập. Nếu làm mất thẻ, hãy sử dụng kênh chính thức để khóa thẻ và làm theo hướng dẫn của đơn vị phát hành.
-
-## 7. Chọn thẻ cho nhu cầu thanh toán quốc tế
-
-Nếu bạn thường xuyên đi du lịch hoặc mua dịch vụ từ nhà cung cấp ở nước ngoài, hãy chọn phương thức thanh toán dựa trên nhu cầu thực tế. Các yếu tố nên xem xét gồm loại thẻ, mạng lưới thanh toán, khả năng sử dụng quốc tế, hạn mức, phí ngoại tệ và quy tắc đối với khoản đặt cọc.
-
-## Checklist trước chuyến đi
-
-Trước khi khởi hành, hãy hoàn thành danh sách sau:
-
-- Kiểm tra hạn sử dụng, số dư khả dụng và hạn mức.
-- Xác nhận thẻ hỗ trợ loại giao dịch bạn cần.
-- Đọc biểu phí và tìm hiểu cách chuyển đổi ngoại tệ.
-- Kiểm tra điều kiện đặt cọc của khách sạn hoặc dịch vụ thuê xe.
-- Lưu kênh liên hệ chính thức của đơn vị phát hành.
-- Chuẩn bị phương thức thanh toán dự phòng.
-- Bật thông báo giao dịch và lưu biên nhận quan trọng.
-
-## Kết luận
-
-Thanh toán bằng thẻ ở nước ngoài không chỉ là vấn đề có đủ tiền hay không. Bạn cần hiểu tỷ giá, các loại phí, điều kiện của người bán và cách xử lý khoản đặt cọc hoặc giao dịch bị từ chối.
-
-## Bài viết liên quan
+Không phải mọi sản phẩm thẻ đều mở sẵn tính năng thanh toán giống nhau. Nếu ứng dụng không hiển thị tùy chọn bật giao dịch quốc tế, hãy liên hệ trực tiếp đơn vị phát hành thay vì giả định tính năng đó luôn sẵn sàng khi bạn hạ cánh.
