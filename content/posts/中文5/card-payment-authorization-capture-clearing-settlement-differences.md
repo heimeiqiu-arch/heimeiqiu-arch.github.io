@@ -61,11 +61,11 @@ Clearing 还可能涉及授权金额与最终清算金额的匹配。某些行�
 5. **网络结算并更新账户记录。** 持卡人银行可能将交易由待处理转为正式入账；收单服务按其安排更新商户余额。
 6. **平台向商户打款。** 如果服务商使用独立 payout 批次，商户还需要等待其账户打款并核对银行入账。
 
-这只是便于理解的简化图景。不同支付方式和商户集成可能把多个步骤合并、自动化或以不同名称呈现。Stripe 的 PaymentIntent 状态也用于反映支付对象的不同处理阶段；要了解开发接口中的状态字段，可参阅[Stripe PaymentIntent 状态说明](/posts/中文5/stripe-paymentintent-status-requires-action-processing-succeeded-guide/)。
+这只是便于理解的简化图景。不同支付方式和商户集成可能把多个步骤合并、自动化或以不同名称呈现。Stripe 的 PaymentIntent 状态也用于反映支付对象的不同处理阶段；要了解开发接口中的状态字段，可参阅Stripe PaymentIntent 状态说明。
 
 ## 付款人和商户怎样核对状态
 
-**持卡人：** 查看银行 App 中交易是待处理还是正式入账，再对照商户订单、收据和金额。如果商户称付款成功但订单未更新，提供订单号让商户查处理状态；若银行出现重复的待处理或已入账记录，可参阅[银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)和[重复授权与重复入账核对指南](/posts/中文5/duplicate-card-charges-pending-authorizations-posted-transactions-guide/)。
+**持卡人：** 查看银行 App 中交易是待处理还是正式入账，再对照商户订单、收据和金额。如果商户称付款成功但订单未更新，提供订单号让商户查处理状态；若银行出现重复的待处理或已入账记录，可参阅[银行卡待处理授权与额度占用说明](/posts/中文/overseas-payment-stuck-in-pending-status/)和[重复授权与重复入账核对指南](/posts/中文/overseas-online-order-duplicate-card-charges/)。
 
 **商户：** 在支付处理后台查看授权、capture、清算和 payout 的不同对象或事件，不要只看网页上的“付款成功”提示。对账时关联订单号、支付对象 ID、capture 记录、清算批次、退款和 payout 记录。
 
@@ -80,7 +80,7 @@ Clearing 还可能涉及授权金额与最终清算金额的匹配。某些行�
 授权批准不代表 capture、清算和结算都已完成。商户还可能没有完成后续步骤，或交易还处于处理阶段。
 
 **Capture 后能否直接取消付款？**  
-这取决于处理时点与支付服务商流程。若尚未完成后续处理，可能适用撤销或取消；如果已入账，通常需要走退款流程。撤销、授权释放和退款不是完全相同的操作，可参阅[授权撤销与退款的区别](/posts/中文5/card-payment-cancelled-authorization-reversal-vs-refund-guide/)。
+这取决于处理时点与支付服务商流程。若尚未完成后续处理，可能适用撤销或取消；如果已入账，通常需要走退款流程。撤销、授权释放和退款不是完全相同的操作，可参阅[授权撤销与退款的区别](/posts/中文/overseas-website-refund-not-received/)。
 
 **商户说已结算，为什么我还没看到银行入账？**  
 商户后台的状态可能指其支付服务商或收单侧某个处理节点，发卡行账单更新又由另一套系统处理。让商户提供交易参考信息，再向发卡行核对对应记录。

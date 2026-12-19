@@ -2,7 +2,7 @@
 title: "跨境支付主题指南"
 date: 2026-12-04T19:55:00+08:00
 url: "/guides/"
-description: "按银行卡支付、国际电汇、海外 SaaS 账单和 AI API 费用管理主题，整理常见问题与实用核对指南。"
+description: "按银行卡支付、海外 SaaS 账单和 AI API 费用管理主题，整理常见问题与实用核对指南。"
 draft: false
 ---
 
@@ -11,7 +11,6 @@ draft: false
 ## 选择主题
 
 - [海外银行卡支付、退款与交易争议](/guides/card-payments/)：查找预授权、验证、费用、退款和争议处理资料。
-- [国际电汇费用、信息填写与到账追踪](/guides/international-wire/)：查找银行费用、受益人字段、营业日、追踪和发票对账资料。
 - [海外 SaaS 订阅、账单与费用管理](/guides/overseas-saas-billing/)：查找订阅周期、账单凭证、计费方式、团队管理和费用核对资料。
 - [AI API 计费与费用控制](/guides/ai-api-costs/)：查找 token 用量、预算告警、密钥安全和账单核对资料。
 

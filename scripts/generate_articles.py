@@ -284,7 +284,8 @@ def make_topics(existing, slugs, valid_urls):
     zh_titles = [item for item in existing if item.get("zh_linkable")]
     titles = "\n".join(f"- {row['title']} ({row['url']})" for row in zh_titles)
     prompt = f"""你是 CBPayments 中文内容策划。先联网研究近期公开信息和真实用户问题，再规划今天的 {COUNT} 个中文长文选题。
-业务范围：国际线上支付、虚拟卡的合规使用、SaaS 和 AI 服务订阅、广告平台账单、跨境电商付款、企业费用管理与常见支付故障。
+业务范围：严格聚焦虚拟卡（虚拟信用卡、虚拟借记卡、预充值/可续充虚拟卡、一次性/临时卡、企业费控虚拟卡、加密关联虚拟卡）及跨境刷卡消费排障（3DS 验证、AVS 账单地址、预授权冻结 Pending、外币交易费与 DCC、多币种卡、订阅防续费与免费试用隔离、Apple Pay/Google Wallet 绑卡、海外广告与 AI/SaaS 订阅刷卡失败排查）。
+严禁选题：禁止生成 Stripe/商户端 API/Webhook/SDK 开发文档、国际电汇/ACH/Fedwire/SWIFT/SEPA/P2P 汇款、平台卖家/房东/创作者打款提现、零售/游戏点卡礼品卡兑换码、以及非支付类跨境电商运营（选品/商标/库存/售后等）文章。
 核心原则：只做对读者真正有用、有差异化场景或实操价值的页面；严禁为了占词拆分同义页、严禁只换品牌或地区复制同一套结构、严禁重复已有文章。
 
 已有中文文章和指南（标题与路径）：

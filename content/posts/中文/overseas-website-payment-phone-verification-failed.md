@@ -41,7 +41,7 @@ categories:
 5. 尝试备用验证方式。网站若支持语音电话、邮箱验证码、身份验证器 App（TOTP）或通行密钥（Passkey），短信拥堵时可直接切换。
 6. 向平台核实覆盖情况。其他海外短信都能收到、唯独当前网站收不到，通常是其短信服务商未能正常覆盖你的号段或地区。
 
-若页面提示地区不符或号码与账户国家冲突，可参照[海外软件付款后提示账户地区不符合要求排查指南](/posts/中文/overseas-software-account-region-payment-restriction/)核对地区校验规则。
+若页面提示地区不符或号码与账户国家冲突，可参照[海外软件付款后提示账户地区不符合要求排查指南](/posts/中文/why-overseas-sites-require-postal-code-for-card-payment/)核对地区校验规则。
 
 ## 号码提示“不受支持”或无法通过格式校验
 

@@ -35,8 +35,8 @@ categories:
 商家侧的收单通道和地区准入同样会触发报错。若提示伴随权限拒付或地区冲突，可以对照排查具体拦截开关：
 
 - 发卡方关闭了境外扣款权限，参考[海外软件付款时提示银行卡不支持跨境交易怎么办？](/posts/中文/overseas-software-card-cross-border-transaction-not-supported/)。
-- 账单国家、发卡地与销售地区冲突，参考[海外网站付款时提示银行卡国家不匹配怎么办？](/posts/中文/overseas-website-card-country-mismatch/)。
-- 卡片支持该币种但未开线上无卡支付，参考[海外网站付款时提示银行卡不支持电子商务交易怎么办？](/posts/中文/overseas-website-card-ecommerce-transaction-not-supported/)。
+- 账单国家、发卡地与销售地区冲突，参考[海外网站付款时提示银行卡国家不匹配怎么办？](/posts/中文/why-overseas-sites-require-postal-code-for-card-payment/)。
+- 卡片支持该币种但未开线上无卡支付，参考[海外网站付款时提示银行卡不支持电子商务交易怎么办？](/posts/中文/overseas-card-online-transaction-not-enabled/)。
 
 为了绕开地区或币种限制去填写虚假国家、邮编或账单地址，很容易与发卡信息冲突，触发风控复核、人工审核甚至订单取消后资金长期占用。保留真实资料并选择商家明确开放的结算方式更稳妥。
 

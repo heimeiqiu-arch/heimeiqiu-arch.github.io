@@ -40,7 +40,7 @@ Review your order history and email receipts, comparing the transaction date and
 
 Recurring payments can be difficult to recognise when the descriptor differs from the service's product name. Software may be billed by its operating company, while purchases made through an app store may appear under the app store's billing entity.
 
-Check active subscriptions, account billing pages and previous invoices. Do not assume a charge is legitimate simply because it repeats monthly. For more information, see [What Is a Merchant-Initiated Transaction?](/posts/英文/what-is-a-merchant-initiated-transaction/).
+Check active subscriptions, account billing pages and previous invoices. Do not assume a charge is legitimate simply because it repeats monthly. For more information, see What Is a Merchant-Initiated Transaction?.
 
 ## 5. The Descriptor Is Abbreviated
 

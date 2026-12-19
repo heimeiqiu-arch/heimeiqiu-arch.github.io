@@ -54,11 +54,11 @@ categories:
 
 ### 按订阅来源完成正式退订与状态验证
 
-取消免费试用必须回到原始签约通道操作，具体路径差异可对照 [海外软件订阅如何取消](/posts/中文/cancel-overseas-software-subscription/) 核对。通过浏览器在官网直接绑卡的软件，需要登录账号进入 Subscription、Billing 或 Manage Plan 页面；使用托管账单系统的工具，需打开注册收据邮件，点击其中的“Manage Subscription”链接进入独立账单页。
+取消免费试用必须回到原始签约通道操作，具体路径差异可对照 海外软件订阅如何取消 核对。通过浏览器在官网直接绑卡的软件，需要登录账号进入 Subscription、Billing 或 Manage Plan 页面；使用托管账单系统的工具，需打开注册收据邮件，点击其中的“Manage Subscription”链接进入独立账单页。
 
 提交取消时，页面常连续弹出延长试用、半价挽留或暂停套餐的提示框，需逐一跳过并点击最终确认按钮。操作后必须查看页面状态是否刷新为 Canceled、Will expire on 具体日期或 Auto-renew Off，随手截图并检查收件箱是否收到退订确认信。
 
-通过苹果 App Store 或 Google Play 开通的试用，软件官网后台一般不提供控制开关。苹果设备需进入系统设置的“订阅”列表关闭，安卓设备需前往 Google Play 的“付款和订阅”栏位取消。通过 PayPal 开通的订阅，在官网退订后还应登录 PayPal 后台的“自动付款（Automatic Payments）”页面，核实该商户协议状态变为已取消或非活动。如果确认完成上述流程却在账单日继续扣款，可参照 [海外软件订阅取消后仍然扣款怎么办](/posts/中文/overseas-software-charged-after-subscription-cancelled/) 排查是否误开了关联账号或重复协议。
+通过苹果 App Store 或 Google Play 开通的试用，软件官网后台一般不提供控制开关。苹果设备需进入系统设置的“订阅”列表关闭，安卓设备需前往 Google Play 的“付款和订阅”栏位取消。通过 PayPal 开通的订阅，在官网退订后还应登录 PayPal 后台的“自动付款（Automatic Payments）”页面，核实该商户协议状态变为已取消或非活动。如果确认完成上述流程却在账单日继续扣款，可参照 [海外软件订阅取消后仍然扣款怎么办](/posts/中文4/paypal-automatic-payment-canceled-subscription-merchant-billing-guide/) 排查是否误开了关联账号或重复协议。
 
 ### 为什么删卡、锁卡、卸载应用不能替代退订
 
@@ -72,7 +72,7 @@ categories:
 
 ## 五、试用期结束已被扣款后的止损处理顺序
 
-发现账户已经产生续费扣款时，按以下顺序处理能降低损失，更多退款情景也可结合 [海外软件试用期结束被扣款怎么办](/posts/中文/overseas-software-free-trial-ended-and-charged/) 排查。
+发现账户已经产生续费扣款时，按以下顺序处理能降低损失，更多退款情景也可结合 海外软件试用期结束被扣款怎么办 排查。
 
 第一步是立刻通过原始渠道退订并截图留存终止状态，先截断下一周期续费。退订后停止继续登录消耗付费额度或生成新文件，保留账单生成后没有实际使用记录的状态，协商退款时更有说服力。
 

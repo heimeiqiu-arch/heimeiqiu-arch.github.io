@@ -10,25 +10,25 @@ draft: false
 
 ## 支付授权与身份验证
 
-- [海外卡付款日期和入账日期为何不同？](/posts/中文5/overseas-card-payment-authorization-posting-settlement-dates/)区分授权、商户请款和正式入账。
-- [海外网站弹出 3D Secure 验证怎么办？](/posts/中文5/3d-secure-authentication-overseas-card-payment-guide/)介绍在线支付验证与失败排查。
-- [海外网站要求账单地址和邮编，AVS 如何验证？](/posts/中文5/overseas-card-billing-address-postal-code-avs-guide/)说明地址信息核对。
+- [海外卡付款日期和入账日期为何不同？](/posts/中文/overseas-payment-stuck-in-pending-status/)区分授权、商户请款和正式入账。
+- [海外网站弹出 3D Secure 验证怎么办？](/posts/中文/overseas-payment-3ds-authentication-failed/)介绍在线支付验证与失败排查。
+- [海外网站要求账单地址和邮编，AVS 如何验证？](/posts/中文/why-overseas-sites-require-postal-code-for-card-payment/)说明地址信息核对。
 - [CVV/CVC、安全码、PIN 和验证码有什么区别？](/posts/中文5/cvv-cvc-card-security-code-vs-pin-otp-online-payment/)帮助区分不同验证信息。
-- [支付令牌与真实银行卡号有什么区别？](/posts/中文5/payment-token-vs-card-number-online-card-storage-guide/)说明线上保存卡片时的令牌化概念。
+- [支付令牌与真实银行卡号有什么区别？](/posts/中文5/payment-tokenization-vs-virtual-card-number-wallet-token-guide/)说明线上保存卡片时的令牌化概念。
 
 ## 汇率、费用与取现
 
-- [海外刷卡选择当地货币还是本币？](/posts/中文5/dynamic-currency-conversion-dcc-local-or-home-currency-guide/)介绍动态货币转换 DCC。
-- [境外交易费、商户附加费和 DCC 有何区别？](/posts/中文5/overseas-card-extra-fees-foreign-transaction-fee-surcharge-dcc/)区分不同收费来源。
-- [海外 ATM 取现会有哪些费用？](/posts/中文5/overseas-atm-withdrawal-local-currency-dcc-fees-cash-advance-guide/)说明取现、换汇与现金预借的核对点。
+- [海外刷卡选择当地货币还是本币？](/posts/中文/overseas-card-payment-currency-conversion-fees-guide/)介绍动态货币转换 DCC。
+- [境外交易费、商户附加费和 DCC 有何区别？](/posts/中文/overseas-card-payment-currency-conversion-fees-guide/)区分不同收费来源。
+- [海外 ATM 取现会有哪些费用？](/posts/中文/overseas-card-payment-currency-conversion-fees-guide/)说明取现、换汇与现金预借的核对点。
 
 ## 退款与交易争议
 
-- [海外银行卡退款没到账，怎样查 ARN？](/posts/中文5/overseas-card-refund-not-received-arn-tracking-guide/)侧重退款状态追踪。
-- [原卡换新或过期后，退款会退到哪里？](/posts/中文5/refund-to-expired-or-replaced-card-overseas-payment-guide/)侧重换卡后的退款查询。
+- [海外银行卡退款没到账，怎样查 ARN？](/posts/中文/overseas-website-refund-not-received/)侧重退款状态追踪。
+- [原卡换新或过期后，退款会退到哪里？](/posts/中文/overseas-website-refund-not-received/)侧重换卡后的退款查询。
 - [退款与拒付有什么区别？](/posts/中文5/overseas-card-refund-vs-dispute-chargeback-guide/)说明商户退款和发卡行争议流程。
 - [银行卡消费争议需要准备哪些证据？](/posts/中文5/overseas-card-transaction-dispute-evidence-checklist/)提供记录和材料清单。
-- [海外退款金额为什么与原扣款不同？](/posts/中文5/overseas-card-refund-amount-currency-exchange-rate-dcc-guide/)帮助核对币种和汇率因素。
+- [海外退款金额为什么与原扣款不同？](/posts/中文/overseas-website-refund-not-received/)帮助核对币种和汇率因素。
 
 ## 阅读顺序建议
 

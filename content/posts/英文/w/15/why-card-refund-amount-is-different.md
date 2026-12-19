@@ -64,7 +64,7 @@ While processing is underway, your banking app may show a pending credit, an inc
 
 Check whether the refund is pending or posted. If the merchant has supplied a refund reference or other transaction details, keep them available when contacting your card issuer.
 
-For general guidance on tracing card refunds, see [What Is an Acquirer Reference Number (ARN)?](/posts/英文/acquirer-reference-number-arn-explained/).
+For general guidance on tracing card refunds, see What Is an Acquirer Reference Number (ARN)?.
 
 ## 6. The Original Payment Was Adjusted or Reversed
 

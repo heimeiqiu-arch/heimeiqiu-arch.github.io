@@ -24,7 +24,7 @@ PCI Security Standards Council（PCI SSC）将令牌化描述为用替代值 tok
 
 用户在网站保存卡片后，商户或其支付服务商可能以一个替代标识记录付款凭证，之后在商户账户中引用该标识处理续费。具体令牌格式、如何映射到原始卡资料及谁能调用，取决于服务商实现。消费者通常不会直接看到该令牌本身。
 
-这种商户存卡凭证可能用于后续循环付款，但不意味着商户能够随意在所有场景扣款。后续付款仍受持卡人授权、商户规则、支付网络要求和发卡机构授权流程影响。关于后续订阅扣款的常见流程，可阅读[海外 SaaS 卡片存储与商户发起循环付款说明](/posts/中文5/saas-card-on-file-merchant-initiated-recurring-payments-guide/)。
+这种商户存卡凭证可能用于后续循环付款，但不意味着商户能够随意在所有场景扣款。后续付款仍受持卡人授权、商户规则、支付网络要求和发卡机构授权流程影响。关于后续订阅扣款的常见流程，可阅读[海外 SaaS 卡片存储与商户发起循环付款说明](/posts/中文5/cit-vs-mit-cardholder-merchant-initiated-transaction-recurring-guide/)。
 
 ### 发卡方生成的虚拟卡号
 
@@ -36,7 +36,7 @@ PCI Security Standards Council（PCI SSC）将令牌化描述为用替代值 tok
 
 EMVCo 的支付令牌框架描述了由注册 Token Service Provider（TSP）创建的支付令牌，它可在支付交易中代替原始 PAN 使用。令牌系统可以配合动态密码或使用域限制等控制，让某个令牌只在特定设备、商户或交易场景中使用，具体控制取决于项目与实现。[EMVCo：Payment Tokenisation use cases](https://www.emvco.com/emv-technologies/payment-tokenisation/)
 
-将卡加入 Apple Pay 或 Google Wallet 后，钱包可能使用不同于实体卡原始卡号的凭证处理交易。用户在设备上看到的卡片不一定暴露底层 PAN 给每个参与环节，但具体令牌机制、适用设备和商户场景由钱包、卡组织和发卡方共同支持。添加钱包凭证与创建一张可独立使用的虚拟卡不是同一件事。钱包添加失败排查见[虚拟卡添加 Apple Pay 或 Google Wallet 的指南](/posts/中文5/virtual-card-cannot-add-apple-pay-google-wallet-troubleshooting-guide/)。
+将卡加入 Apple Pay 或 Google Wallet 后，钱包可能使用不同于实体卡原始卡号的凭证处理交易。用户在设备上看到的卡片不一定暴露底层 PAN 给每个参与环节，但具体令牌机制、适用设备和商户场景由钱包、卡组织和发卡方共同支持。添加钱包凭证与创建一张可独立使用的虚拟卡不是同一件事。钱包添加失败排查见[虚拟卡添加 Apple Pay 或 Google Wallet 的指南](/posts/中文2/apple-pay-card-payment-declined-checklist/)。
 
 ## 类型对比
 

@@ -36,7 +36,7 @@ Visa 的开发者文档把响应代码 05 列为“Do not honor”；Visa Pay �
 
 **它不自动说明 3D Secure 验证失败。** 需要额外验证与支付授权结果属于流程中的不同环节。交易可能在认证之前、认证之后或其他授权步骤中被拒绝。若页面明确提示验证失败，可按照商户的正规支付流程排查；若只有 05，则不应擅自把它归因于 3DS。
 
-**它也不说明款项已经正式扣除。** 授权拒绝与账户流水中的待处理记录是两个需要分别核对的事项。某些交易可能先产生待处理授权显示，商户订单仍未成功；具体资金状态由商户的交易记录和发卡机构账务信息共同确认。可参阅[银行卡待处理授权与额度占用说明](/posts/中文2/card-pending-transaction-authorization-vs-charge-guide/)以及[银行卡重复授权与重复入账核对指南](/posts/中文5/duplicate-card-charges-pending-authorizations-posted-transactions-guide/)。
+**它也不说明款项已经正式扣除。** 授权拒绝与账户流水中的待处理记录是两个需要分别核对的事项。某些交易可能先产生待处理授权显示，商户订单仍未成功；具体资金状态由商户的交易记录和发卡机构账务信息共同确认。可参阅[银行卡待处理授权与额度占用说明](/posts/中文/overseas-payment-stuck-in-pending-status/)以及[银行卡重复授权与重复入账核对指南](/posts/中文/overseas-online-order-duplicate-card-charges/)。
 
 ## 持卡人遇到 Do Not Honor 05 时怎么做
 

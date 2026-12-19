@@ -42,7 +42,7 @@ Console 还可设置自动充值：余额达到用户设定的阈值时，系统
 
 例如，用户购买消费者订阅后仍通过某个应用使用 API，该应用的 API key 可能由开发组织持有，API 使用会根据 Console 账单安排计费；反过来，Console 预付 credits 也不等于 Claude 网页订阅已经开通。核对前先确认每项消费的账户、组织、使用入口和付款来源，避免只凭模型名称或商户描述判断重复收费。
 
-可把两类费用分别记录：消费者订阅按账户计划与账期核对，Console 费用按组织的 credits 购买、用量和发票核对。企业团队还应由管理员确认各项目使用的 API key 对应哪个组织，避免个人账号和公司 Console 的费用混在一起。ChatGPT 账户订阅与 API 平台账单也有类似的产品分账概念，可参考[ChatGPT 订阅与 API 账单区别说明](/posts/中文5/chatgpt-subscription-vs-api-billing-separate-charges-guide/)。
+可把两类费用分别记录：消费者订阅按账户计划与账期核对，Console 费用按组织的 credits 购买、用量和发票核对。企业团队还应由管理员确认各项目使用的 API key 对应哪个组织，避免个人账号和公司 Console 的费用混在一起。ChatGPT 账户订阅与 API 平台账单也有类似的产品分账概念，可参考ChatGPT 订阅与 API 账单区别说明。
 
 ## 遇到两笔费用时的核对步骤
 

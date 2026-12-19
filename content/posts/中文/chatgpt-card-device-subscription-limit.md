@@ -26,7 +26,7 @@ categories:
 | 提示银行卡被拒（card declined） | 发卡行、卡组织或结账风控 | 卡面信息、账单地址、余额、跨境与定期扣款权限、3D Secure 验证 | 未查发卡行拦截原因就反复点击付款 |
 | 银行显示已扣款，但账户仍为 Free 或受限 | 收款渠道与账号权益未对齐 | 订单所属平台、收据编号、登录邮箱与第三方授权方式 | 为测试是否生效而再次发起新订阅 |
 
-若页面明确显示银行卡被拒，对照 [OpenAI 的银行卡拒付排查说明](https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined) 检查发卡行和账单资料，也可查看 [ChatGPT Plus 或 Pro 续费付款失败怎么办：银行卡拒付、账单与地区排查](/posts/中文2/chatgpt-plus-pro-renewal-payment-failed-troubleshooting-guide/)。若已扣款但界面仍显示免费版，可先参考 [ChatGPT Plus 已扣款仍显示 Free 怎么办？找回原账号并恢复订阅](/posts/中文4/chatgpt-subscription-paid-still-free-account-restore-guide/) 核对登录邮箱与历史收据。
+若页面明确显示银行卡被拒，对照 [OpenAI 的银行卡拒付排查说明](https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined) 检查发卡行和账单资料，也可查看 ChatGPT Plus 或 Pro 续费付款失败怎么办：银行卡拒付、账单与地区排查。若已扣款但界面仍显示免费版，可先参考 ChatGPT Plus 已扣款仍显示 Free 怎么办？找回原账号并恢复订阅 核对登录邮箱与历史收据。
 
 ## 哪些情况容易触发卡片或设备关联限制
 
@@ -56,7 +56,7 @@ OpenAI 没有公开具体的风控规则或每张卡允许关联的订阅上限�
 
 ### 已经扣款时，先查清收款平台
 
-只要银行短信、手机银行或电子钱包出现扣款提醒，就先停下新订单。确认商户名称与订单状态，分清这次收费发生在网页端、Apple App Store 还是 Google Play。三个渠道的账单相互独立，在网页端再付一次不会自动衔接应用商店里的订单。怀疑重复扣费时，可按 [ChatGPT 被重复扣费怎么办：检查网页、Apple 与 Google Play 订阅](/posts/中文2/chatgpt-duplicate-subscription-charges-platform-check-guide/) 的步骤核对。
+只要银行短信、手机银行或电子钱包出现扣款提醒，就先停下新订单。确认商户名称与订单状态，分清这次收费发生在网页端、Apple App Store 还是 Google Play。三个渠道的账单相互独立，在网页端再付一次不会自动衔接应用商店里的订单。怀疑重复扣费时，可按 ChatGPT 被重复扣费怎么办：检查网页、Apple 与 Google Play 订阅 的步骤核对。
 
 ### 提示银行卡被拒时，再查银行与地区
 
