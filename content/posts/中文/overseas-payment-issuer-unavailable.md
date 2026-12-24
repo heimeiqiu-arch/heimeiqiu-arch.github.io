@@ -9,7 +9,7 @@ tags:
   - "银行卡授权"
   - "海外支付失败"
   - "预授权"
-draft: false
+draft: true
 categories:
   - "海外支付问题"
 ---

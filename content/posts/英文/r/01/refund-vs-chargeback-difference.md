@@ -3,7 +3,7 @@ title: "Refund vs Chargeback: What Is the Difference in Card Payments?"
 slug: "refund-vs-chargeback-difference"
 url: "/posts/英文/refund-vs-chargeback-difference/"
 date: 2026-10-17
-draft: false
+draft: true
 categories:
   - "Online Payments"
 tags:

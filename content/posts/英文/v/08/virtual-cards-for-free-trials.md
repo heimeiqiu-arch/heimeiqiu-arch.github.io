@@ -3,7 +3,7 @@ title: "Can Virtual Cards Be Used for Free Trials and Trial Subscriptions?"
 slug: "virtual-cards-for-free-trials"
 url: "/posts/英文/virtual-cards-for-free-trials/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

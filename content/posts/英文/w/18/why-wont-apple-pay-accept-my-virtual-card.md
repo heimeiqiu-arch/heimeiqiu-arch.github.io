@@ -3,7 +3,7 @@ title: "Why Won't Apple Pay Accept My Virtual Card?"
 slug: "why-wont-apple-pay-accept-my-virtual-card"
 url: "/posts/英文/why-wont-apple-pay-accept-my-virtual-card/"
 date: 2026-10-15
-draft: false
+draft: true
 categories:
   - "Payment Guides"
 tags:

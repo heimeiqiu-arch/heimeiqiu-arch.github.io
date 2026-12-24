@@ -3,7 +3,7 @@ title: "バーチャルカードの支払いが二重になる原因｜二重決
 slug: "how-to-avoid-duplicate-virtual-card-payments"
 date: 2026-10-07
 description: "バーチャルカードの利用明細に同額の取引が2件並んでも、PendingとCompletedが混在していれば1件の請求で済む場合があります。二重決済の原因と利用明細の照合項目、2件とも確定した後の問い合わせと返金確認の手順を確かめられます。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

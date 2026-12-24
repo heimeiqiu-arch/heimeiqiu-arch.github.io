@@ -2,7 +2,7 @@
 title: "Cách Thanh Toán Trợ Lý Lập Trình AI Quốc Tế"
 slug: "cbpayments-thanh-toan-tro-ly-lap-trinh-ai"
 date: 2026-10-30
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
 tags:

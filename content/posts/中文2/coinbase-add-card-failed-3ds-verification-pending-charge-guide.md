@@ -8,7 +8,7 @@ tags:
   - "银行卡验证"
   - "3D Secure"
   - "支付排障"
-draft: false
+draft: true
 categories:
   - "支付指南"
 keywords:

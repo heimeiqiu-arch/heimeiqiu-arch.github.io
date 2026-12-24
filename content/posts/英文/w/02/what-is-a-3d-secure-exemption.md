@@ -3,7 +3,7 @@ title: "What Is a 3-D Secure Exemption?"
 slug: "what-is-a-3d-secure-exemption"
 url: "/posts/英文/what-is-a-3d-secure-exemption/"
 date: 2026-11-03
-draft: false
+draft: true
 categories:
   - "Payment Regulations"
 tags:

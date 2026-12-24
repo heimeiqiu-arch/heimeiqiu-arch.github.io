@@ -2,7 +2,7 @@
 title: "海外網站只接受指定國家信用卡，香港用戶如何排查與處理？"
 slug: "hong-kong-overseas-website-card-issuing-country-restriction-guide"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "海外付款"
 tags:

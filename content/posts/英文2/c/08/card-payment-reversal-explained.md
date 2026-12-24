@@ -3,7 +3,7 @@ title: "What Is a Card Payment Reversal? How Reversed Transactions Work"
 slug: "card-payment-reversal-explained"
 url: "/posts/英文/card-payment-reversal-explained/"
 date: 2026-10-17
-draft: false
+draft: true
 categories:
   - "Payment Troubleshooting"
 tags:

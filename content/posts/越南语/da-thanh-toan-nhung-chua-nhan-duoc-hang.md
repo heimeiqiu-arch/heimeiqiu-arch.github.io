@@ -2,7 +2,7 @@
 title: "Đã Thanh Toán Bằng Thẻ Nhưng Chưa Nhận Được Hàng? Hướng Dẫn Xử Lý"
 slug: "da-thanh-toan-nhung-chua-nhan-duoc-hang"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

@@ -2,7 +2,7 @@
 title: "Địa Chỉ Thanh Toán Không Khớp Khi Mua Hàng Online: Cách Sửa"
 slug: "dia-chi-thanh-toan-khong-khop"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

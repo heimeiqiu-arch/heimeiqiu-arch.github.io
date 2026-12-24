@@ -8,7 +8,7 @@ tags:
   - "旧卡扣款"
   - "付款方式更换"
   - "自动续费"
-draft: false
+draft: true
 categories:
   - "海外订阅支付"
 ---

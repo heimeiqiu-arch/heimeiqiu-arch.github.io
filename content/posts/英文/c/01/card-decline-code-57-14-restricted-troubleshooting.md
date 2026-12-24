@@ -3,7 +3,7 @@ title: "Card Decline Code 57, Code 14, and Card Restricted: Causes and Fixes"
 slug: "card-decline-code-57-14-restricted-troubleshooting"
 url: "/posts/英文/card-decline-code-57-14-restricted-troubleshooting/"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Virtual Cards"
   - "Payments"

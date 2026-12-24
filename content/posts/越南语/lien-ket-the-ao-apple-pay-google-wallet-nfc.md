@@ -2,7 +2,7 @@
 title: "Cách liên kết thẻ ảo với Apple Pay và Google Wallet để thanh toán NFC tại cửa hàng"
 slug: "lien-ket-the-ao-apple-pay-google-wallet-nfc"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Thẻ ảo"
   - "Thanh toán quốc tế"

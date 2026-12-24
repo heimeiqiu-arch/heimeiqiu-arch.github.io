@@ -8,7 +8,7 @@ tags:
   - "虚拟卡"
   - "海外网站"
   - "银行卡受理"
-draft: false
+draft: true
 categories:
   - "卡片选择"
 ---

@@ -3,7 +3,7 @@ title: "バーチャルカードで海外ATMは使える？現金引き出しの
 slug: "virtual-card-atm-withdrawal-guide"
 date: 2026-10-08
 description: "一般的なバーチャルカードは海外ATMでの現金引き出しに対応していないケースが多くあります。ATMが使える条件、手数料と現地通貨・自国通貨の選び方、出金できないときの切り分け手順を整理しました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

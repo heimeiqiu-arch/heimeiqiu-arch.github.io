@@ -8,7 +8,7 @@ tags:
   - "CVC"
   - "银行卡安全码"
   - "海外支付失败"
-draft: false
+draft: true
 categories:
   - "海外支付问题"
 ---

@@ -2,7 +2,7 @@
 title: "香港虛擬卡付款被拒但沒有通知？原因排查及安全重試指南"
 slug: "hong-kong-virtual-card-payment-declined-no-notification"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

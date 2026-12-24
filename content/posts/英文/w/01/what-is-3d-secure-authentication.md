@@ -3,7 +3,7 @@ title: "What Is 3D Secure Authentication and Why Does It Matter?"
 slug: "what-is-3d-secure-authentication"
 url: "/posts/英文/what-is-3d-secure-authentication/"
 date: 2026-09-23
-draft: false
+draft: true
 categories:
   - "Payment Guide"
 tags:

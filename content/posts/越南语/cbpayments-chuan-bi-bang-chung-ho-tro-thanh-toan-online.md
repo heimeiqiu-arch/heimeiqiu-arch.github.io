@@ -2,7 +2,7 @@
 title: "Cách Chuẩn Bị Bằng Chứng Khi Gửi Yêu Cầu Hỗ Trợ Thanh Toán Online"
 slug: "cbpayments-chuan-bi-bang-chung-ho-tro-thanh-toan-online"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Hỗ trợ thanh toán"
 tags:

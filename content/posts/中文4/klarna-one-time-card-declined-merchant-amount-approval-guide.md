@@ -9,7 +9,7 @@ tags:
   - "BNPL"
   - "付款被拒"
   - "结账问题"
-draft: false
+draft: true
 categories:
   - "支付问题"
 keywords:

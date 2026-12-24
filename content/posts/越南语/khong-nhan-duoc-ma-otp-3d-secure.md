@@ -2,7 +2,7 @@
 title: "Không Nhận Được Mã OTP 3D Secure Khi Thanh Toán? Cách Xử Lý"
 slug: "khong-nhan-duoc-ma-otp-3d-secure"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

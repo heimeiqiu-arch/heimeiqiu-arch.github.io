@@ -2,7 +2,7 @@
 title: "Thẻ Ảo Liên Kết Tiền Điện Tử Hoạt Động Thế Nào? Cơ Chế Quy Đổi, Phí Và KYC"
 slug: "the-ao-tien-dien-tu-co-che-thanh-toan-kyc"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
   - "Thẻ ảo"

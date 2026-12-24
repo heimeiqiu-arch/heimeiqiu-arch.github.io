@@ -2,7 +2,7 @@
 title: "法人・チーム向けバーチャルカード経費管理ガイド｜カード分離・上限設定・月末照合の実務手順"
 slug: "corporate-virtual-card-expense-management-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "経費管理・法人カード"
   - "バーチャルカード"

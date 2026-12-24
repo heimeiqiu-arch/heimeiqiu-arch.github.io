@@ -8,7 +8,7 @@ tags:
   - "银行卡付款"
   - "支付方式"
   - "商户规则"
-draft: false
+draft: true
 categories:
   - "支付指南"
 ---

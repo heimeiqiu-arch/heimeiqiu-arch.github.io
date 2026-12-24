@@ -2,7 +2,7 @@
 title: "Hết Thời Gian Dùng Thử Miễn Phí Nhưng Bị Trừ Tiền? Cách Kiểm Tra"
 slug: "het-thoi-gian-dung-thu-mien-phi-bi-tru-tien"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh Toán Trực Tuyến"
 tags:

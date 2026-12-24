@@ -3,7 +3,7 @@ title: "バーチャルカードの支払いをキャンセルする方法｜決
 slug: "how-to-cancel-a-virtual-card-payment"
 date: 2026-10-07
 description: "バーチャルカードの支払いをキャンセルする手順を、決済前・Pending・Completedの状態別に整理。注文のキャンセルと残高への返金反映が別になる点や、サブスク解約・カード削除時の注意点も確認できます。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

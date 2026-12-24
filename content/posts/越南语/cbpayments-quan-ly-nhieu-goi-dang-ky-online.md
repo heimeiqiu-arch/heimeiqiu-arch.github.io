@@ -2,7 +2,7 @@
 title: "Cách Quản Lý Nhiều Gói Đăng Ký Online Để Tránh Bị Trừ Tiền Bất Ngờ"
 slug: "cbpayments-quan-ly-nhieu-goi-dang-ky-online"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

@@ -2,7 +2,7 @@
 title: "暗号資産連動バーチャルカードの決済仕組みと規制上の注意点｜換算タイミング・手数料・返金・KYCを整理"
 slug: "crypto-virtual-card-settlement-kyc-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "暗号資産決済"

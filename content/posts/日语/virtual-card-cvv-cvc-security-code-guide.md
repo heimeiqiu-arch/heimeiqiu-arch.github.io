@@ -3,7 +3,7 @@ title: "バーチャルカードのCVV・CVCとは？入力時の注意点"
 slug: "virtual-card-cvv-cvc-security-code-guide"
 date: 2026-10-19
 description: "バーチャルカードのCVV・CVCの役割と確認手順、決済画面に入力する際の注意点を整理しました。カード番号や暗証番号との違い、コードを入れても決済できないときの切り分け方法まで確認できます。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "オンライン決済"

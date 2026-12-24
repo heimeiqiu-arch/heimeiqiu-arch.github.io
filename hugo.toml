@@ -5,6 +5,7 @@ title = 'CBPayments｜跨境支付知识分享'
 theme = 'PaperMod'
 
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 enableEmoji = true
 buildDrafts = false
 buildFuture = false
@@ -84,24 +85,6 @@ CBPayments 是个人运营的跨境支付与线上服务付款知识分享项目
   name = '归档'
   url = '/archives/'
   weight = 20
-
-[[menu.main]]
-  identifier = 'guides'
-  name = '主题指南'
-  url = '/guides/'
-  weight = 25
-
-[[menu.main]]
-  identifier = 'categories'
-  name = '分类'
-  url = '/categories/'
-  weight = 30
-
-[[menu.main]]
-  identifier = 'tags'
-  name = '标签'
-  url = '/tags/'
-  weight = 40
 
 [[menu.main]]
   identifier = 'search'

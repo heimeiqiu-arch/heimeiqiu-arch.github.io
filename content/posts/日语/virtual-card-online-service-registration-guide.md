@@ -3,7 +3,7 @@ title: "バーチャルカードでオンラインサービスを登録すると
 slug: "virtual-card-online-service-registration-guide"
 date: 2026-10-07
 description: "バーチャルカードでAIツールやSaaSを登録する前に確認したいブランド・定期決済・残高・限度額・本人認証の条件を整理。無料トライアル後の自動課金や海外サービスの住所入力、エラー時の切り分け、解約時の扱いまで紹介します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "オンライン決済"

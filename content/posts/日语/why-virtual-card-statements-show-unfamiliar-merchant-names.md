@@ -3,7 +3,7 @@ title: "バーチャルカードの利用履歴に知らない加盟店名が表
 slug: "why-virtual-card-statements-show-unfamiliar-merchant-names"
 date: 2026-10-08
 description: "バーチャルカードの利用明細に知らない加盟店名が出る理由を、運営会社名・決済代行会社名・海外表記・アプリ課金・仮承認（Pending）の仕組みから整理し、日時や金額の照合手順と不正利用時の対応基準をまとめました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

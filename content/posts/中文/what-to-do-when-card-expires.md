@@ -8,7 +8,7 @@ tags:
   - "卡片更换"
   - "自动续费"
   - "卡片管理"
-draft: false
+draft: true
 categories:
   - "卡片管理"
 ---

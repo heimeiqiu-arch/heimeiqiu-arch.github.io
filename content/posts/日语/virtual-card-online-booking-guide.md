@@ -3,7 +3,7 @@ title: "バーチャルカードでオンライン予約をするときの注意
 slug: "virtual-card-online-booking-guide"
 date: 2026-10-08
 description: "ホテル・航空券・レンタカーのオンライン予約でバーチャルカードを使う前に確かめたい条件を整理。事前決済と現地決済の違い、デポジット、後日請求、外貨手数料、決済エラーの切り分け方をまとめました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

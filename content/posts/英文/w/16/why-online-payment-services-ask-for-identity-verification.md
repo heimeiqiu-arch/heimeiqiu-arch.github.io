@@ -3,7 +3,7 @@ title: "Why Do Online Payment Services Ask for Identity Verification?"
 slug: "why-online-payment-services-ask-for-identity-verification"
 url: "/posts/英文/why-online-payment-services-ask-for-identity-verification/"
 date: 2026-11-05
-draft: false
+draft: true
 categories:
   - "Payment Guides"
 tags:

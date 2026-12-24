@@ -2,7 +2,7 @@
 title: "海外 SaaS 免費試用到期被扣款？取消訂閱與退款處理指南"
 slug: "hong-kong-saas-free-trial-auto-renewal-refund-guide"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "訂閱付款指南"
 tags:

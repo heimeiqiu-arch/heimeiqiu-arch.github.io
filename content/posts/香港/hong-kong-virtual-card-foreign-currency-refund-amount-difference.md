@@ -2,7 +2,7 @@
 title: "香港虛擬卡外幣退款與原付款金額不同？匯率、手續費及差額拆解"
 slug: "hong-kong-virtual-card-foreign-currency-refund-amount-difference"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

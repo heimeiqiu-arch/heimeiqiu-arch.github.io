@@ -3,7 +3,7 @@ title: "無料トライアルにバーチャルカードを登録するときの
 slug: "virtual-card-free-trial-payment-guide"
 date: 2026-10-19
 description: "無料トライアルでバーチャルカードを使う際の対応条件や少額の承認処理、有料プランへの自動移行による請求を防ぐ管理・解約手順、カード停止だけでは解約できない理由と請求発生時の確認先が分かります。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

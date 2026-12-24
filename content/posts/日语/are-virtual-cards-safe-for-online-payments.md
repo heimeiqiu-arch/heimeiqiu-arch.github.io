@@ -3,7 +3,7 @@ title: "バーチャルカードは安全？オンライン決済のセキュリ
 slug: "are-virtual-cards-safe-for-online-payments"
 date: 2026-10-07
 description: "バーチャルカードは本人認証や通知機能を備えたサービスを選び、カード情報や利用履歴を管理すれば安全に使えます。偽サイトや公共Wi-Fi対策、流出時の停止手順、選び方の基準をまとめました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

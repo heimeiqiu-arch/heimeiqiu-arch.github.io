@@ -2,7 +2,7 @@
 title: "Thẻ Ghi Nợ Ảo Miễn Phí Cấp Nhanh Là Gì? So Sánh Và Bảng Kiểm Tra Phí Ẩn"
 slug: "the-ghi-no-ao-mien-phi-cap-nhanh-la-gi"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Thanh Toán Quốc Tế"
   - "Thẻ Ảo & Ngân Hàng Số"

@@ -3,7 +3,7 @@ title: "バーチャルカードでアプリストアの支払いをする方法
 slug: "virtual-card-app-store-payment-guide"
 date: 2026-10-19
 description: "アプリストアやアプリ内課金でバーチャルカードを使うときは、登録先がストアか提供会社かによって決済条件が変わります。登録前の照合項目や定期購入の注意点、決済エラー時の切り分け手順を整理しました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

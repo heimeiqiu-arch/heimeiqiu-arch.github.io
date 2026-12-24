@@ -3,7 +3,7 @@ title: "バーチャルカードのオフライン利用はできる？実店舗
 slug: "virtual-card-offline-payment-guide"
 date: 2026-10-08
 description: "バーチャルカードはデジタルウォレットとタッチ決済に対応し、発行会社と店舗側の条件がそろえばコンビニなどの実店舗でも使えます。オンライン決済との違いや店頭で拒否される原因、海外利用の注意点、決済前の確認手順を整理します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

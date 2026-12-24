@@ -3,7 +3,7 @@ title: "How to Interpret Common Card Decline Response Codes"
 slug: "how-to-interpret-card-decline-response-codes"
 url: "/posts/英文/how-to-interpret-card-decline-response-codes/"
 date: 2026-11-03
-draft: false
+draft: true
 categories:
   - "Payment Troubleshooting"
 tags:

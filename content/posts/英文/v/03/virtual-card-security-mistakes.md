@@ -3,7 +3,7 @@ title: "Virtual Card Security: 10 Mistakes That Can Put Your Payments at Risk"
 slug: "virtual-card-security-mistakes"
 url: "/posts/英文/virtual-card-security-mistakes/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

@@ -3,7 +3,7 @@ title: "Can You Use a Virtual Card for Apple App Store Purchases?"
 slug: "can-you-use-a-virtual-card-for-apple-app-store-purchases"
 url: "/posts/英文/can-you-use-a-virtual-card-for-apple-app-store-purchases/"
 date: 2026-10-15
-draft: false
+draft: true
 categories:
   - "Payment Guides"
 tags:

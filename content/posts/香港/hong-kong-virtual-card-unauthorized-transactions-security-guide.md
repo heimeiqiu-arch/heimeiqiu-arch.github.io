@@ -2,7 +2,7 @@
 title: "香港虛擬卡被盜刷點算？凍結止損、異常核查與爭議申訴指南"
 slug: "hong-kong-virtual-card-unauthorized-transactions-security-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

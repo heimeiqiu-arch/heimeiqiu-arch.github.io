@@ -3,7 +3,7 @@ title: "オンラインカード決済で請求先住所が求められる理由
 slug: "why-online-card-payments-ask-for-billing-address"
 date: 2026-10-19
 description: "オンラインカード決済で請求先住所（Billing Address）が求められる理由を、請求管理・不正対策・税務や地域判定の3点から整理。バーチャルカード利用時の注意点と、決済失敗時の切り分け手順も具体的に示します。"
-draft: false
+draft: true
 categories:
   - "オンライン決済"
   - "バーチャルカード"

@@ -2,7 +2,7 @@
 title: "Cách Thanh Toán Bằng Thẻ Khi Du Lịch Nước Ngoài Và Tránh Phí Không Mong Muốn"
 slug: "cbpayments-thanh-toan-the-khi-du-lich-nuoc-ngoai"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh Toán Quốc Tế"
 tags:

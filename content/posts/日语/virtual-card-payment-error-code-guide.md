@@ -3,7 +3,7 @@ title: "バーチャルカードのオンライン決済でエラーコードが
 slug: "virtual-card-payment-error-code-guide"
 date: 2026-10-08
 description: "バーチャルカードのオンライン決済でエラーコードが出たときの確認手順。再決済前に見るべき明細と注文履歴、決済拒否・エラー・タイムアウトの違い、残高・限度額・3Dセキュア・海外制限の切り分け基準が分かります。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

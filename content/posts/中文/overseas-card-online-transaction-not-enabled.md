@@ -8,7 +8,7 @@ tags:
   - "海外网站付款"
   - "卡片交易权限"
   - "虚拟卡"
-draft: false
+draft: true
 categories:
   - "海外支付指南"
 ---

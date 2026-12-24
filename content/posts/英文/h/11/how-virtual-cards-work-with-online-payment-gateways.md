@@ -3,7 +3,7 @@ title: "How Virtual Cards Work With Online Payment Gateways"
 slug: "how-virtual-cards-work-with-online-payment-gateways"
 url: "/posts/英文/how-virtual-cards-work-with-online-payment-gateways/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

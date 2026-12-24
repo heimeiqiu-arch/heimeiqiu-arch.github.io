@@ -2,7 +2,7 @@
 title: "加密货币关联虚拟卡结算机制与合规边界：USDT/USDC 清算、点差拆算与退款排查指南"
 slug: "crypto-virtual-card-settlement-spread-compliance-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "跨境支付"
   - "虚拟卡指南"

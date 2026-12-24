@@ -3,7 +3,7 @@ title: "How Crypto-Linked Virtual Cards Settle at Checkout: Timing, Fees, and Co
 slug: "how-crypto-virtual-cards-work-settlement-compliance"
 url: "/posts/英文/how-crypto-virtual-cards-work-settlement-compliance/"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Payments"
   - "Virtual Cards"

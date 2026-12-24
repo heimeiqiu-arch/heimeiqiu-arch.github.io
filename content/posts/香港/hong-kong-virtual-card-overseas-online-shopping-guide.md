@@ -2,7 +2,7 @@
 title: "海外網購用虛擬卡付款指南：拒付原因、外幣費用與退款實務"
 slug: "hong-kong-virtual-card-overseas-online-shopping-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

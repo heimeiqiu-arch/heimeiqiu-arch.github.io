@@ -3,7 +3,7 @@ title: "Virtual Card Payment Verification: Why Some Online Transactions Need Ext
 slug: "virtual-card-payment-verification-online-transactions"
 url: "/posts/英文/virtual-card-payment-verification-online-transactions/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

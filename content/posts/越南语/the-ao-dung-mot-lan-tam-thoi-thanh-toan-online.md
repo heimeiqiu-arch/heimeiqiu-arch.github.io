@@ -2,7 +2,7 @@
 title: "Thẻ Ảo Dùng Một Lần Và Thẻ Tạm Thời: Cơ Chế Tự Hủy, Rủi Ro Và Cách Nhận Hoàn Tiền"
 slug: "the-ao-dung-mot-lan-tam-thoi-thanh-toan-online"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
   - "Thẻ ảo và bảo mật thanh toán"

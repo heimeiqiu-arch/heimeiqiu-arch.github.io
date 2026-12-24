@@ -2,7 +2,7 @@
 title: "香港虛擬卡付款被拒後幾耐可以再試？重新付款及風控限制指南"
 slug: "hong-kong-virtual-card-declined-when-to-retry-payment"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

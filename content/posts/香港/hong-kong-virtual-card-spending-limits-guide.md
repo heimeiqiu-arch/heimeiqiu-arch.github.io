@@ -2,7 +2,7 @@
 title: "香港虛擬卡消費限額設定指南：單筆、每日限額計算及預算管理"
 slug: "hong-kong-virtual-card-spending-limits-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

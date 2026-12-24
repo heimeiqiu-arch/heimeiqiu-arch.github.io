@@ -2,7 +2,7 @@
 title: "Giao Dịch Thẻ Pending Quá Lâu? Cách Kiểm Tra Trạng Thái Thanh Toán"
 slug: "giao-dich-the-pending-qua-lau"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

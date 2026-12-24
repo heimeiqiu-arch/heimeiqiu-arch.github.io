@@ -3,7 +3,7 @@ title: "Why Do Software Platforms Require a Backup Payment Method?"
 slug: "why-software-platforms-require-a-backup-payment-method"
 url: "/posts/英文/why-software-platforms-require-a-backup-payment-method/"
 date: 2026-10-19
-draft: false
+draft: true
 categories:
   - "SaaS Subscriptions"
 tags:

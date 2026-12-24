@@ -3,7 +3,7 @@ title: "バーチャルカードで海外サービスを利用するときの本
 slug: "virtual-card-kyc-card-verification-guide"
 date: 2026-10-08
 description: "海外サービスでバーチャルカードを使う際に発生するKYC・カード認証・3Dセキュアの違いを整理。確認が求められるタイミングや公式画面での手順、認証失敗・決済拒否時の切り分け方法まで実務目線で案内します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

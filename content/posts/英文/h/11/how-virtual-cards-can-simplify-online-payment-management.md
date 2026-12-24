@@ -3,7 +3,7 @@ title: "How Virtual Cards Can Simplify Online Payment Management"
 slug: "how-virtual-cards-can-simplify-online-payment-management"
 url: "/posts/英文/how-virtual-cards-can-simplify-online-payment-management/"
 date: 2026-10-07
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

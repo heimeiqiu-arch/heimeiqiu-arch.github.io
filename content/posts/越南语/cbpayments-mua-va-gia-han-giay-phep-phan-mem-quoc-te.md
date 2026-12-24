@@ -2,7 +2,7 @@
 title: "Cách mua và gia hạn giấy phép phần mềm quốc tế trực tuyến"
 slug: "cbpayments-mua-va-gia-han-giay-phep-phan-mem-quoc-te"
 date: 2026-11-02
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
 tags:

@@ -7,7 +7,7 @@ tags:
   - "Apple Pay"
   - "手机支付"
   - "银行卡"
-draft: false
+draft: true
 categories:
   - "支付问题"
 keywords:

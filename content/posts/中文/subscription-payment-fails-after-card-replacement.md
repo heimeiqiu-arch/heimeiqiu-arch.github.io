@@ -8,7 +8,7 @@ tags:
   - "银行卡更换"
   - "订阅扣款"
   - "付款方式"
-draft: false
+draft: true
 categories:
   - "订阅管理"
 ---

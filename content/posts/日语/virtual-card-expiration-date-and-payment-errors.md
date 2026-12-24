@@ -3,7 +3,7 @@ title: "バーチャルカードの有効期限とは？期限切れによる決
 slug: "virtual-card-expiration-date-and-payment-errors"
 date: 2026-10-07
 description: "バーチャルカードの有効期限が切れると、新規決済やサブスクリプションの自動更新が承認されません。アプリでの確認方法や更新時の再登録手順、期限切れ以外のエラー原因、返金完了まで古いカードを残す判断基準が分かります。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

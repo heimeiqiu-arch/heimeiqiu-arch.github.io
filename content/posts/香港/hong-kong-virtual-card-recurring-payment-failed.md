@@ -2,7 +2,7 @@
 title: "香港虛擬卡自動續費失敗點算？訂閱中斷原因及排查方法"
 slug: "hong-kong-virtual-card-recurring-payment-failed"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

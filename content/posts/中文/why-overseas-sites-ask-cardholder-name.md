@@ -8,7 +8,7 @@ tags:
   - "账单资料"
   - "海外网站"
   - "银行卡验证"
-draft: false
+draft: true
 categories:
   - "支付指南"
 ---

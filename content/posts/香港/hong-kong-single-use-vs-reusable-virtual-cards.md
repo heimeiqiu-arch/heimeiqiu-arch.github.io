@@ -2,7 +2,7 @@
 title: "一次性虛擬卡 vs 可重複使用虛擬卡：選擇與使用指南"
 slug: "hong-kong-single-use-vs-reusable-virtual-cards"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

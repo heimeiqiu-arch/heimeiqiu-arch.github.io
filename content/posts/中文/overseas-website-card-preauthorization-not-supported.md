@@ -9,7 +9,7 @@ tags:
   - "银行卡支付"
   - "线上支付"
   - "付款问题"
-draft: false
+draft: true
 categories:
   - "海外支付指南"
 ---

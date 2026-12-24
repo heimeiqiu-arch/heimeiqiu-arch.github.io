@@ -2,7 +2,7 @@
 title: "シンガポール・香港向けZero FX・多通貨バーチャルカードの仕組みと選び方"
 slug: "singapore-hong-kong-zero-fx-virtual-card-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "海外決済"

@@ -8,7 +8,7 @@ tags:
   - "订阅绑定"
   - "付款方式"
   - "海外订阅"
-draft: false
+draft: true
 categories:
   - "订阅支付指南"
 ---

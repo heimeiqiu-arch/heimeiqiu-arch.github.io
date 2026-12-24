@@ -2,7 +2,7 @@
 title: "香港虛擬卡可以支付海外 App Store 及 Google Play 費用嗎？地區限制與付款方法"
 slug: "hong-kong-virtual-card-app-store-google-play-payment-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

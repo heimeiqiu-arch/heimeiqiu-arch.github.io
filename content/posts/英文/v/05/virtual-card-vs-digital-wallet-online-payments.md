@@ -3,7 +3,7 @@ title: "Virtual Card vs Digital Wallet: Which Is Better for Online Payments?"
 slug: "virtual-card-vs-digital-wallet-online-payments"
 url: "/posts/英文/virtual-card-vs-digital-wallet-online-payments/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

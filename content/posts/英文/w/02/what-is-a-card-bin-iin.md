@@ -3,7 +3,7 @@ title: "What Is a Card BIN? Understanding the First Digits of a Card Number"
 slug: "what-is-a-card-bin-iin"
 url: "/posts/英文/what-is-a-card-bin-iin/"
 date: 2026-10-17
-draft: false
+draft: true
 categories:
   - "Card Payments"
 tags:

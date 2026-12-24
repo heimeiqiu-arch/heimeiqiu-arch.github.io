@@ -2,7 +2,7 @@
 title: "香港海外網站付款手續費點計？外幣匯率、DCC 與隱藏成本解析"
 slug: "hong-kong-overseas-payment-fees-and-currency-conversion"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

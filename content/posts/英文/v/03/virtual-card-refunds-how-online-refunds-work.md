@@ -3,7 +3,7 @@ title: "Virtual Card Refunds: How Online Refunds Work and What to Expect"
 slug: "virtual-card-refunds-how-online-refunds-work"
 url: "/posts/英文/virtual-card-refunds-how-online-refunds-work/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

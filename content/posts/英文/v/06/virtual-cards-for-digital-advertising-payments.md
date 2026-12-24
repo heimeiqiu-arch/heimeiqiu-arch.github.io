@@ -3,7 +3,7 @@ title: "Virtual Cards for Digital Advertising Payments: What Businesses Should K
 slug: "virtual-cards-for-digital-advertising-payments"
 url: "/posts/英文/virtual-cards-for-digital-advertising-payments/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

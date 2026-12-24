@@ -2,7 +2,7 @@
 title: "Thanh Toán Online Vượt Hạn Mức Giao Dịch? Cách Kiểm Tra Và Xử Lý"
 slug: "thanh-toan-online-vuot-han-muc-giao-dich"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh Toán Trực Tuyến"
 tags:

@@ -2,7 +2,7 @@
 title: "免費即時虛擬扣賬卡與電子扣賬卡指南：運作原理、開卡門檻與隱藏收費核對"
 slug: "hk-instant-free-virtual-debit-electronic-debit-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "香港"
   - "虛擬卡"

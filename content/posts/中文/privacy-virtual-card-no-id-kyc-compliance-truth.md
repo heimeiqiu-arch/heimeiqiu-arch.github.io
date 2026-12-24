@@ -2,7 +2,7 @@
 title: "匿名虚拟卡与「免实名」虚拟借记卡合规真相：隐私遮蔽与 KYC 边界拆解"
 slug: "privacy-virtual-card-no-id-kyc-compliance-truth"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "跨境支付"
   - "支付安全"

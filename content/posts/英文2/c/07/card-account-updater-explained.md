@@ -3,7 +3,7 @@ title: "What Is a Card Account Updater? How Saved Payments Stay Current"
 slug: "card-account-updater-explained"
 url: "/posts/英文/card-account-updater-explained/"
 date: 2026-10-17
-draft: false
+draft: true
 categories:
   - "Payment Guides"
 tags:

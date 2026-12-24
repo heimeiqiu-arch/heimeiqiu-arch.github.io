@@ -2,7 +2,7 @@
 title: "Cách Thuê Xe Ô Tô Ở Nước Ngoài Và Thanh Toán Tiền Đặt Cọc Trực Tuyến"
 slug: "cbpayments-thue-xe-o-to-nuoc-ngoai-thanh-toan-tien-dat-coc"
 date: 2026-11-02
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
 tags:

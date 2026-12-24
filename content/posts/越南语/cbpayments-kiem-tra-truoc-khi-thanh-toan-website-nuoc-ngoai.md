@@ -2,7 +2,7 @@
 title: "Cần Kiểm Tra Gì Trước Khi Thanh Toán Online Trên Website Nước Ngoài?"
 slug: "cbpayments-kiem-tra-truoc-khi-thanh-toan-website-nuoc-ngoai"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
 tags:

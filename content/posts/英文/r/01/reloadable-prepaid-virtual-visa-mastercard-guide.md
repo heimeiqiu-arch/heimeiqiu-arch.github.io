@@ -3,7 +3,7 @@ title: "Reloadable Prepaid Virtual Visa and Mastercard: Activation, AVS, Limits,
 slug: "reloadable-prepaid-virtual-visa-mastercard-guide"
 url: "/posts/英文/reloadable-prepaid-virtual-visa-mastercard-guide/"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Virtual Cards"
   - "Payments"

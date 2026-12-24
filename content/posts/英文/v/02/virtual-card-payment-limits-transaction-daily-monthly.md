@@ -3,7 +3,7 @@ title: "Virtual Card Payment Limits: Transaction, Daily, and Monthly Caps"
 slug: "virtual-card-payment-limits-transaction-daily-monthly"
 url: "/posts/英文/virtual-card-payment-limits-transaction-daily-monthly/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

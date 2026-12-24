@@ -3,7 +3,7 @@ title: "Why Online Payments Ask You to Verify Your Card More Than Once"
 slug: "why-online-payments-ask-to-verify-card-more-than-once"
 url: "/posts/英文/why-online-payments-ask-to-verify-card-more-than-once/"
 date: 2026-10-19
-draft: false
+draft: true
 categories:
   - "Payment Troubleshooting"
 tags:

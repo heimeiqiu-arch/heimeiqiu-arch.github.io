@@ -3,7 +3,7 @@ title: "バーチャルカードの利用明細を整理する方法｜支払い
 slug: "how-to-organize-virtual-card-payment-records"
 date: 2026-10-07
 description: "バーチャルカードの利用明細を決済ステータス別に仕分け、用途別カードの使い分けやサブスクリプションの棚卸し、外貨決済と不正請求を点検する手順です。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

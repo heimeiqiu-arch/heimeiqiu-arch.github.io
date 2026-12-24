@@ -2,7 +2,7 @@
 title: "海外網站必填郵政編碼，香港用戶應該點填？"
 slug: "hong-kong-overseas-website-postcode-payment-guide"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "海外付款"
 tags:

@@ -3,7 +3,7 @@ title: "バーチャルカードのカードブランドとは？Visa・Masterca
 slug: "virtual-card-brands-visa-mastercard-guide"
 date: 2026-10-08
 description: "バーチャルカードのVisaとMastercardは加盟店の対応ブランドで選びます。発行会社ごとに異なる利用条件や、海外決済・継続課金が拒否されるときの確認項目がわかります。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

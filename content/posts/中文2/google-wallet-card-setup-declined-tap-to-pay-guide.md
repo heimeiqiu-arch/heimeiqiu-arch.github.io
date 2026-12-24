@@ -7,7 +7,7 @@ tags:
   - "Google Wallet"
   - "手机支付"
   - "银行卡验证"
-draft: false
+draft: true
 categories:
   - "跨境支付"
 keywords:

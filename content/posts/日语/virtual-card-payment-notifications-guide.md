@@ -3,7 +3,7 @@ title: "バーチャルカードの決済通知とは？支払いをリアルタ
 slug: "virtual-card-payment-notifications-guide"
 date: 2026-10-08
 description: "バーチャルカードの決済通知は、支払いをリアルタイムで把握し不正利用や不要な課金に気づく機能です。利用明細との違い、通知が届かないときの確認先、PendingやRefundの見方、不審な通知への対処を整理しています。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

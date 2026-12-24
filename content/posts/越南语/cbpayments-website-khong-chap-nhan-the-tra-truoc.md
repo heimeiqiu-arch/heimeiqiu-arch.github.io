@@ -2,7 +2,7 @@
 title: "Vì Sao Website Không Chấp Nhận Thẻ Trả Trước?"
 slug: "cbpayments-website-khong-chap-nhan-the-tra-truoc"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh Toán Trực Tuyến"
 tags:

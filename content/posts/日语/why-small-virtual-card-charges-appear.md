@@ -3,7 +3,7 @@ title: "バーチャルカードで少額決済が発生する理由｜認証請
 slug: "why-small-virtual-card-charges-appear"
 date: 2026-10-08
 description: "バーチャルカードで少額決済や見慣れない請求が表示される理由を、認証請求・仮押さえ（オーソリ）と本決済の違いから整理。保留中（Pending）の扱いや海外サービスでの挙動、不正利用を見分ける確認手順をまとめた実用ガイドです。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

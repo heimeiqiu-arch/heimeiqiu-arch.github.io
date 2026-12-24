@@ -2,7 +2,7 @@
 title: "英國、加拿大、澳洲與歐洲（EEA）虛擬卡付款規則對比：結算、SCA、AVS 與 BIN 指南"
 slug: "hk-uk-canada-australia-europe-virtual-card-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "香港"
   - "跨境支付"

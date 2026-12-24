@@ -3,7 +3,7 @@ title: "What Is a Card Transaction Velocity Limit? Why Repeated Payments Get Dec
 slug: "card-transaction-velocity-limits-explained"
 url: "/posts/英文/card-transaction-velocity-limits-explained/"
 date: 2026-10-17
-draft: false
+draft: true
 categories:
   - "Payment Troubleshooting"
 tags:

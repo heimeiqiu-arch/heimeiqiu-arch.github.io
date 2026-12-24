@@ -2,7 +2,7 @@
 title: "Website Yêu Cầu Ảnh Thẻ Hoặc Thông Tin Nhạy Cảm? Cách Đánh Giá Rủi Ro"
 slug: "website-yeu-cau-anh-the-hoac-thong-tin-nhay-cam"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "An Toàn Thanh Toán"
 tags:

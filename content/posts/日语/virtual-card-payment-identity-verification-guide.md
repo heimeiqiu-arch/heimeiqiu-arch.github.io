@@ -3,7 +3,7 @@ title: "バーチャルカードのオンライン決済で本人確認が必要
 slug: "virtual-card-payment-identity-verification-guide"
 date: 2026-10-08
 description: "バーチャルカードのオンライン決済で追加認証が求められる条件と、3Dセキュアの認証手順、コード未着や画面停止時の切り分けを整理しました。認証成功後に決済が通らない原因やフィッシング画面の判断基準まで、実務で確認したい要点をまとめています。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

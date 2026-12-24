@@ -3,7 +3,7 @@ title: "バーチャルカードで海外サブスクリプションを支払う
 slug: "virtual-card-international-subscription-guide"
 date: 2026-10-08
 description: "バーチャルカードで海外サブスクリプションを支払う際の条件、登録手順、初回決済後に更新で失敗する原因、外貨請求や無料トライアルの管理方法、決済失敗時の切り分け手順を実務目線で整理します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

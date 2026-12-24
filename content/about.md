@@ -13,3 +13,11 @@ CBPayments 是个人运营的跨境支付与线上服务付款知识分享项目
 联系运营者：[Telegram @CBPaymentsHelp2](https://t.me/CBPaymentsHelp2) 或发送邮件至 [yuc037187@gmail.com](mailto:yuc037187@gmail.com)。
 
 本站与 Visa、Mastercard、Discover、Google、OpenAI、Stripe 等品牌及其权利人无官方合作、授权、赞助或背书。详见[运营者信息](/disclosures/)、[隐私与数据说明](/privacy/)和[免责声明](/disclaimer/)。
+
+## 站点说明与免责声明
+
+本站仅整理跨境支付公开费率与实操流程，不提供金融咨询服务。
+
+- 文章内容基于各平台公开的官方帮助文档与条款整理，费率、限额、到账时间会随平台政策调整，请以官方页面和你本人账户内的显示为准。
+- 本站不对任何付款、投资或开户决定负责，文中的排查步骤不构成法律、税务或金融建议。
+- 发现内容过期或有误，欢迎通过上方联系方式告知，核实后会更新。

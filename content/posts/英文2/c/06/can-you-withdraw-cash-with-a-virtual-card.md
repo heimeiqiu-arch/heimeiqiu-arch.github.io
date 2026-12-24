@@ -3,7 +3,7 @@ title: "Can You Withdraw Cash With a Virtual Card? What You Should Know"
 slug: "can-you-withdraw-cash-with-a-virtual-card"
 url: "/posts/英文/can-you-withdraw-cash-with-a-virtual-card/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

@@ -2,7 +2,7 @@
 title: "香港網購不接受預付卡或虛擬卡？付款前要檢查的 6 個重點"
 slug: "hong-kong-online-store-prepaid-virtual-card-not-accepted"
 date: 2026-10-24
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

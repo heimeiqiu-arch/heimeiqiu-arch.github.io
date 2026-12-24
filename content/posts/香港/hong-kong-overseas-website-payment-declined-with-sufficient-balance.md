@@ -2,7 +2,7 @@
 title: "海外網站付款被拒但帳戶有錢？香港用戶逐步排查方法"
 slug: "hong-kong-overseas-website-payment-declined-with-sufficient-balance"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

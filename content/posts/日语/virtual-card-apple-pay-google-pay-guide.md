@@ -3,7 +3,7 @@ title: "バーチャルカードをApple PayやGoogle Payに登録できる？�
 slug: "virtual-card-apple-pay-google-pay-guide"
 date: 2026-10-08
 description: "バーチャルカードをApple PayやGoogle Payに登録するための発行会社・地域・端末の条件と追加できない原因を整理しました。オンライン決済と実店舗のタッチ決済の違いや端末紛失時の対処も把握できます。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

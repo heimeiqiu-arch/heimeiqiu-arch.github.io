@@ -8,7 +8,7 @@ tags:
   - "AVS"
   - "账单地址"
   - "银行卡验证"
-draft: false
+draft: true
 categories:
   - "支付指南"
 ---

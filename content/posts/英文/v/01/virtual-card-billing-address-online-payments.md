@@ -3,7 +3,7 @@ title: "Virtual Card Billing Address: Why It Matters for Online Payments"
 slug: "virtual-card-billing-address-online-payments"
 url: "/posts/英文/virtual-card-billing-address-online-payments/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

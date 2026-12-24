@@ -8,7 +8,7 @@ tags:
   - "海外软件"
   - "银行卡限制"
   - "跨境支付"
-draft: false
+draft: true
 categories:
   - "海外支付问题"
 ---

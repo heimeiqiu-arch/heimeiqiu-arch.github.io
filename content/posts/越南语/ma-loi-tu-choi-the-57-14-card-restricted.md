@@ -2,7 +2,7 @@
 title: "Lỗi từ chối thẻ Code 57, Code 14 và Restricted: cách đọc mã và xử lý đúng thứ tự"
 slug: "ma-loi-tu-choi-the-57-14-card-restricted"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
   - "Thẻ ảo & Xử lý lỗi"

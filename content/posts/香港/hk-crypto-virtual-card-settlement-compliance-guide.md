@@ -2,7 +2,7 @@
 title: "加密貨幣關聯虛擬卡結算機制與合規邊界：穩定幣轉法幣、匯率點差及香港 KYC 界線解析"
 slug: "hk-crypto-virtual-card-settlement-compliance-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "跨境支付"
   - "虛擬卡"

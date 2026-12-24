@@ -3,7 +3,7 @@ title: "バーチャルカードの海外決済で現地通貨と日本円はど
 slug: "virtual-card-local-currency-vs-jpy-guide"
 date: 2026-10-08
 description: "バーチャルカードの海外決済で現地通貨と日本円はどちらを選ぶべきか、換算主体の違いと判断基準を整理。実質レートの計算手順、為替確定のズレ、サブスク・海外通販・ホテル予約と残高の確認項目まで扱います。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

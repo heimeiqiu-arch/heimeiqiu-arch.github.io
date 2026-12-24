@@ -3,7 +3,7 @@ title: "バーチャルカードの利用限度額とは？決済前に確認し
 slug: "virtual-card-spending-limit-explained"
 date: 2026-10-07
 description: "残高があるのにバーチャルカードで決済できない原因となる利用限度額の仕組みを解説します。残高との違い、1回・1日・月間上限、海外決済やサブスクリプション時の注意点、エラー発生時の切り分け手順と管理のコツを整理しました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

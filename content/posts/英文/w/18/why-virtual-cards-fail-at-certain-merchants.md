@@ -3,7 +3,7 @@ title: "Why Some Virtual Cards Work Online but Fail at Certain Merchants"
 slug: "why-virtual-cards-fail-at-certain-merchants"
 url: "/posts/英文/why-virtual-cards-fail-at-certain-merchants/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

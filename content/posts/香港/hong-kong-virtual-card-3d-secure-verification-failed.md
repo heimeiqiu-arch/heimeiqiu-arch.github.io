@@ -2,7 +2,7 @@
 title: "海外網站要求 3D Secure 驗證，虛擬卡付款失敗怎樣處理？"
 slug: "hong-kong-virtual-card-3d-secure-verification-failed"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "虛擬卡"
   - "海外付款"

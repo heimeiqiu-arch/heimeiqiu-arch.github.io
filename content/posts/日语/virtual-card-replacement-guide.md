@@ -3,7 +3,7 @@ title: "バーチャルカードの再発行とは？カード情報が変わる
 slug: "virtual-card-replacement-guide"
 date: 2026-10-07
 description: "バーチャルカードの再発行で変わる情報や旧カードの扱いを解説。利用停止・解約との使い分け、手続き前の明細・保留取引・返金確認、サブスク更新や決済失敗時の切り分け手順を整理します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

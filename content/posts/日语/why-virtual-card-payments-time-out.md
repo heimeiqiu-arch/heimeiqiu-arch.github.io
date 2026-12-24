@@ -3,7 +3,7 @@ title: "バーチャルカードのオンライン決済がタイムアウトす
 slug: "why-virtual-card-payments-time-out"
 date: 2026-10-08
 description: "バーチャルカードのオンライン決済がタイムアウトする原因を、通信・加盟店・決済ゲートウェイ・3Dセキュア・追加確認の別に整理しました。残高だけ減ったときの意味や、二重決済を防ぐ確認手順、決済拒否との違いも具体的に示します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

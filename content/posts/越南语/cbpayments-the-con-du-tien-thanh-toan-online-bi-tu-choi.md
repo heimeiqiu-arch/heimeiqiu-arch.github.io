@@ -2,7 +2,7 @@
 title: "Vì Sao Thẻ Còn Đủ Tiền Nhưng Thanh Toán Online Vẫn Bị Từ Chối?"
 slug: "cbpayments-the-con-du-tien-thanh-toan-online-bi-tu-choi"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh Toán Trực Tuyến"
 tags:

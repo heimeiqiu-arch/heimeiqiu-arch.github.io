@@ -2,7 +2,7 @@
 title: "Hoàn Tiền Thanh Toán Online Chậm Về? Cách Kiểm Tra Và Xử Lý"
 slug: "hoan-tien-thanh-toan-online-cham-ve"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

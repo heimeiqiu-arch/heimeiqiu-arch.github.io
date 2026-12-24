@@ -3,7 +3,7 @@ title: "バーチャルカードを解約する方法｜不要になったカー
 slug: "how-to-cancel-a-virtual-card"
 date: 2026-10-07
 description: "不要なバーチャルカードの利用停止と解約の使い分けをはじめ、解約前に確認する保留決済・返金・残高・明細の保存、サブスクリプションの支払い先切り替え手順と解約後の点検項目をまとめました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

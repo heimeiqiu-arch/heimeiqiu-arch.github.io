@@ -3,7 +3,7 @@ title: "Virtual Cards for Online Shopping: How to Use Them Safely"
 slug: "virtual-cards-for-online-shopping-safely"
 url: "/posts/英文/virtual-cards-for-online-shopping-safely/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

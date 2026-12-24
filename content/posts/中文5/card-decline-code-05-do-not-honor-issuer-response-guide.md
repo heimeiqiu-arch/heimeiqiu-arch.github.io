@@ -9,7 +9,7 @@ tags:
   - "银行卡付款失败"
   - "发卡行拒绝"
   - "跨境支付排查"
-draft: false
+draft: true
 categories:
   - "跨境支付"
 ---

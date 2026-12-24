@@ -3,7 +3,7 @@ title: "How to Prevent Subscription Lapses After Replacing a Virtual Card"
 slug: "prevent-subscription-lapses-after-replacing-a-virtual-card"
 url: "/posts/英文/prevent-subscription-lapses-after-replacing-a-virtual-card/"
 date: 2026-10-19
-draft: false
+draft: true
 categories:
   - "SaaS Subscriptions"
 tags:

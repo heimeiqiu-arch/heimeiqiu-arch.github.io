@@ -2,7 +2,7 @@
 title: "香港虛擬卡可以支付海外網上廣告費嗎？Google Ads、Meta Ads 扣款排查及預算管理"
 slug: "hong-kong-virtual-card-google-meta-ads-payment-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

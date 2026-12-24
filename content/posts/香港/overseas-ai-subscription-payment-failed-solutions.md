@@ -2,7 +2,7 @@
 title: "海外 AI 訂閱付款失敗怎麼辦？ChatGPT、Claude 及 AI 工具扣款問題排查指南"
 slug: "overseas-ai-subscription-payment-failed-solutions"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

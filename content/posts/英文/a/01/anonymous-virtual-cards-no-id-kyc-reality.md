@@ -3,7 +3,7 @@ title: "Anonymous Virtual Cards and No-ID Claims: What KYC Rules Actually Allow"
 slug: "anonymous-virtual-cards-no-id-kyc-reality"
 url: "/posts/英文/anonymous-virtual-cards-no-id-kyc-reality/"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Virtual Cards"
   - "Payments & Security"

@@ -3,7 +3,7 @@ title: "Virtual Cards for Digital Nomads: Managing Payments While Traveling"
 slug: "virtual-cards-for-digital-nomads"
 url: "/posts/英文/virtual-cards-for-digital-nomads/"
 date: 2026-09-24
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

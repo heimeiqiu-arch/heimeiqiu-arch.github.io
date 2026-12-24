@@ -3,7 +3,7 @@ title: "Virtual Card vs Debit Card: Which One Fits Different Online Payments?"
 slug: "virtual-card-vs-debit-card"
 url: "/posts/英文/virtual-card-vs-debit-card/"
 date: 2026-09-24
-draft: false
+draft: true
 categories:
   - "Card Comparison"
 tags:

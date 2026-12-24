@@ -2,7 +2,7 @@
 title: "Cách Đăng Ký Tên Miền Quốc Tế Và Thanh Toán Dịch Vụ Hosting Nước Ngoài"
 slug: "cbpayments-dang-ky-ten-mien-quoc-te-thanh-toan-hosting-nuoc-ngoai"
 date: 2026-11-02
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
 tags:

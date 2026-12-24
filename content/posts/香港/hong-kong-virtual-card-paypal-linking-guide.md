@@ -2,7 +2,7 @@
 title: "香港虛擬卡可以綁定 PayPal 嗎？驗證流程、限制及失敗排查"
 slug: "hong-kong-virtual-card-paypal-linking-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

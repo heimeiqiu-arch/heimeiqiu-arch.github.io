@@ -3,7 +3,7 @@ title: "Virtual Card vs Bank Card for Online Payments: Which Should You Use?"
 slug: "virtual-card-vs-bank-card-for-online-payments"
 url: "/posts/英文/virtual-card-vs-bank-card-for-online-payments/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

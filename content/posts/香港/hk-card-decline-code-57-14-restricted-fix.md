@@ -2,7 +2,7 @@
 title: "香港信用卡及虛擬卡 Decline Code 57、14 及 Restricted 拒付排查：發卡規則、MCC 限制與卡號格式核對"
 slug: "hk-card-decline-code-57-14-restricted-fix"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "跨境支付"
   - "付款排查"

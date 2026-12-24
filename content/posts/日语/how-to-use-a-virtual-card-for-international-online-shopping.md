@@ -3,7 +3,7 @@ title: "バーチャルカードで海外通販を利用する方法｜安全な
 slug: "how-to-use-a-virtual-card-for-international-online-shopping"
 date: 2026-10-07
 description: "海外通販でバーチャルカード決済を完了させるための利用条件、請求通貨と総支払額の確認方法、Billing Addressや3D Secureで失敗する原因、返金時の確認手順を整理します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

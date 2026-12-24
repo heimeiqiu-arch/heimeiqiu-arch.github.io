@@ -3,7 +3,7 @@ title: "Zero-FX and Multi-Currency Virtual Cards for Singapore and Hong Kong"
 slug: "singapore-hong-kong-zero-fx-multi-currency-cards"
 url: "/posts/英文/singapore-hong-kong-zero-fx-multi-currency-cards/"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Payments"
   - "Virtual Cards"

@@ -3,7 +3,7 @@ title: "使い捨て型と繰り返し使えるバーチャルカードの違い
 slug: "single-use-vs-reusable-virtual-cards"
 date: 2026-10-19
 description: "単発購入に向く使い捨て型と、継続課金向けの繰り返し使えるバーチャルカードの使い分け方を比較します。承認と本請求のずれ、停止後の返金扱い、加盟店の制限など利用前に確認したい5条件も扱います。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

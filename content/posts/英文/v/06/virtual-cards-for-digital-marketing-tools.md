@@ -3,7 +3,7 @@ title: "Virtual Cards for Digital Marketing Tools: Managing Software Subscriptio
 slug: "virtual-cards-for-digital-marketing-tools"
 url: "/posts/英文/virtual-cards-for-digital-marketing-tools/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

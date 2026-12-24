@@ -2,7 +2,7 @@
 title: "跨境電商海外付款如何對賬？交易憑證整理與財務記錄指南"
 slug: "cross-border-ecommerce-overseas-payment-reconciliation-records"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "跨境電商"
   - "海外付款"

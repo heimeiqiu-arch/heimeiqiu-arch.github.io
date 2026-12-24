@@ -2,7 +2,7 @@
 title: "海外網域名稱及網站寄存付款指南：香港虛擬卡適用條件與續費管理"
 slug: "hong-kong-virtual-card-domain-hosting-payment-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

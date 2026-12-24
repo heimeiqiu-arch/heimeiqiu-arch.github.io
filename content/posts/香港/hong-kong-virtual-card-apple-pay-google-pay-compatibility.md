@@ -2,7 +2,7 @@
 title: "香港虛擬卡可以綁定 Apple Pay 或 Google Pay 嗎？支援條件及失敗排查"
 slug: "hong-kong-virtual-card-apple-pay-google-pay-compatibility"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

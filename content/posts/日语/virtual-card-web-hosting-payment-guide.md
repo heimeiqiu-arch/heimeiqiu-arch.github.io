@@ -3,7 +3,7 @@ title: "バーチャルカードでWebサイトのホスティング料金を支
 slug: "virtual-card-web-hosting-payment-guide"
 date: 2026-10-08
 description: "バーチャルカードでレンタルサーバーやVPS、クラウドサーバーの料金を支払える条件と、継続課金・年額更新・従量課金・海外取引で決済が止まらない確認項目、エラー時の対処手順を整理しました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

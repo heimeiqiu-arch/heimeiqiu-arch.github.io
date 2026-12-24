@@ -2,7 +2,7 @@
 title: "香港虛擬卡退款幾耐到帳？退款流程、時間及查詢方法"
 slug: "hong-kong-virtual-card-refund-processing-time"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

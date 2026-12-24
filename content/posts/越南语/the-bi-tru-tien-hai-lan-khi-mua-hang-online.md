@@ -2,7 +2,7 @@
 title: "Thẻ Bị Trừ Tiền Hai Lần Khi Mua Hàng Online? Cách Xử Lý"
 slug: "the-bi-tru-tien-hai-lan-khi-mua-hang-online"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

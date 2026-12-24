@@ -2,7 +2,7 @@
 title: "香港虛擬卡可以訂酒店及機票嗎？按金預授權、付款限制與退款須知"
 slug: "hong-kong-virtual-card-hotel-flight-booking-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

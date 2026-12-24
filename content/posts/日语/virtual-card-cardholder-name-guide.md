@@ -3,7 +3,7 @@ title: "バーチャルカードのカード名義とは？海外サイトで入
 slug: "virtual-card-cardholder-name-guide"
 date: 2026-10-07
 description: "海外サイトでバーチャルカードのCardholder Nameを求められたら、カード管理画面の表示名義を英字で入力します。First・Last Nameの分け方や請求先住所との違い、名義不明時の確認手順まで整理した実務ガイドです。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

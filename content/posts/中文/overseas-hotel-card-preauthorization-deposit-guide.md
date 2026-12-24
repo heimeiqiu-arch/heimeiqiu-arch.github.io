@@ -8,7 +8,7 @@ tags:
   - "银行卡预授权"
   - "酒店押金"
   - "资金冻结"
-draft: false
+draft: true
 categories:
   - "海外旅行支付"
 ---

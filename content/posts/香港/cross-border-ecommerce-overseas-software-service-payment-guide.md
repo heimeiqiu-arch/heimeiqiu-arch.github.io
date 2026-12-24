@@ -2,7 +2,7 @@
 title: "跨境電商採購海外軟件與服務付款指南：虛擬卡、外幣費用與賬單管理"
 slug: "cross-border-ecommerce-overseas-software-service-payment-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

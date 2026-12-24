@@ -2,7 +2,7 @@
 title: "刷卡报错 Decline Code 57、14 与 Restricted 怎么排查：从卡号校验、发卡权限到风控拦截"
 slug: "card-decline-code-57-14-restricted-troubleshooting"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "支付排查"
   - "跨境支付"

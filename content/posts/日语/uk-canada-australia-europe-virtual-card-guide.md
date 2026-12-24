@@ -2,7 +2,7 @@
 title: "イギリス・カナダ・オーストラリア・欧州（EEA）のバーチャルカード利用ルール比較｜通貨・SCA認証・AVS・BIN制限の確認ポイント"
 slug: "uk-canada-australia-europe-virtual-card-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "海外決済"
   - "バーチャルカード"

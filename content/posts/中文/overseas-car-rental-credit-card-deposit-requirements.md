@@ -8,7 +8,7 @@ tags:
   - "租车信用卡"
   - "银行卡押金"
   - "预授权"
-draft: false
+draft: true
 categories:
   - "海外旅行支付"
 ---

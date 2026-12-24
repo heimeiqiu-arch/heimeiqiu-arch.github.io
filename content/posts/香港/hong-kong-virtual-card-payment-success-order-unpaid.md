@@ -2,7 +2,7 @@
 title: "香港虛擬卡付款成功但訂單仍顯示未付款？原因及排查方法"
 slug: "hong-kong-virtual-card-payment-success-order-unpaid"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

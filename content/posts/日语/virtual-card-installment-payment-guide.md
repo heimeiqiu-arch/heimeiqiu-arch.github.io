@@ -3,7 +3,7 @@ title: "バーチャルカードで分割払いはできる？オンライン決
 slug: "virtual-card-installment-payment-guide"
 date: 2026-10-08
 description: "バーチャルカードで分割払いができる条件と、利用可能枠や海外サイトで決済できない理由を整理しています。一括払いやサブスクリプション、後払い（BNPL）との違いと、エラー時の切り分け手順も確認できます。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

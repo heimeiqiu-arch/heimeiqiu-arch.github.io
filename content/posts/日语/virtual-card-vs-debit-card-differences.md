@@ -3,7 +3,7 @@ title: "バーチャルカードとデビットカードの違い｜オンライ
 slug: "virtual-card-vs-debit-card-differences"
 date: 2026-10-07
 description: "バーチャルカードとデビットカードは「提供形態」と「決済方式」が異なります。オンライン決済・海外サイト・サブスクリプションでの違いと、用途別に使い分ける判断基準を整理しました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

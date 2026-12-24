@@ -2,7 +2,7 @@
 title: "海外訂閱更換付款卡後，為甚麼舊卡仍然被扣款？"
 slug: "hong-kong-overseas-subscription-old-card-charged-after-update"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "海外付款"
 tags:

@@ -3,7 +3,7 @@ title: "How Currency Conversion Works With Virtual Cards for International Payme
 slug: "how-currency-conversion-works-with-virtual-cards"
 url: "/posts/英文/how-currency-conversion-works-with-virtual-cards/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

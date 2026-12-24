@@ -2,7 +2,7 @@
 title: "香港虛擬卡申請指南：開卡資料、費用及使用限制"
 slug: "hong-kong-virtual-card-application-requirements-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

@@ -2,7 +2,7 @@
 title: "海外網站要求信用卡賬單證明身份，香港用戶應怎樣核實與處理？"
 slug: "hong-kong-overseas-website-card-statement-verification-guide"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "海外付款"
 tags:

@@ -3,7 +3,7 @@ title: "バーチャルカードとは？仕組み・使い方・通常カード
 slug: "virtual-card-toha-shikumi-tsukaikata-merit"
 date: 2026-10-07
 description: "バーチャルカードは実物を持たずオンライン決済に使えるデジタルカードです。仕組みや発行手順、通常カードとの違い、サブスクや海外サイトでつまずきやすい条件、決済エラーの切り分け、選び方まで整理しました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

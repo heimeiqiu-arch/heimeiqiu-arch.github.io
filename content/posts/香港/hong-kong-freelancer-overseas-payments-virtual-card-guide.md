@@ -2,7 +2,7 @@
 title: "香港自由工作者海外付款指南：虛擬卡與業務開支管理"
 slug: "hong-kong-freelancer-overseas-payments-virtual-card-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

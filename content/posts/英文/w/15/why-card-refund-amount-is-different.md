@@ -3,7 +3,7 @@ title: "Why Is My Card Refund Amount Different from the Original Payment?"
 slug: "why-card-refund-amount-is-different"
 url: "/posts/英文/why-card-refund-amount-is-different/"
 date: 2026-10-17
-draft: false
+draft: true
 categories:
   - "Payment Guides"
 tags:

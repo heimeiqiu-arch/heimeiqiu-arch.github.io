@@ -2,7 +2,7 @@
 title: "匿名バーチャルカード・本人確認不要（No-ID）カードの仕組みと実務上のリスク"
 slug: "anonymous-virtual-card-no-kyc-risks-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "決済リスク・セキュリティ"

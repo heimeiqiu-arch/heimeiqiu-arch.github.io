@@ -2,7 +2,7 @@
 title: "香港虛擬卡停用後還能收到退款嗎？退款去向與排查方法"
 slug: "hong-kong-virtual-card-refund-after-card-deactivation"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

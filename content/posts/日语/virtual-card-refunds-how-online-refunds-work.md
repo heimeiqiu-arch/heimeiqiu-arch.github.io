@@ -3,7 +3,7 @@ title: "バーチャルカードの返金はどうなる？オンライン決済
 slug: "virtual-card-refunds-how-online-refunds-work"
 date: 2026-10-07
 description: "バーチャルカードで支払ったオンライン決済の返金は、対応する加盟店とカード発行会社なら受けられます。反映までの流れや取消との違い、海外決済の為替差、サブスク解約・期限切れ後の扱い、返金されないときの確認手順を整理します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

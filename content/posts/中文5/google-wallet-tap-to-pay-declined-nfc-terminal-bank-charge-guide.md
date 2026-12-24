@@ -8,7 +8,7 @@ tags:
   - "Google Pay"
   - "NFC支付"
   - "银行卡拒付"
-draft: false
+draft: true
 categories:
   - "支付问题"
 keywords:

@@ -3,7 +3,7 @@ title: "AI API 计费与费用控制指南"
 date: 2026-12-04T19:55:00+08:00
 url: "/guides/ai-api-costs/"
 description: "按 token 计费、预算告警、API 密钥安全和账单归属，整理 AI API 使用成本的估算与排查资料。"
-draft: false
+draft: true
 ---
 
 AI API 使用费用可能随着模型、输入输出内容、请求次数和功能类型变化。团队核对费用时，应把服务商的用量记录、项目归属和账单周期放在一起查看；预算提示与最终扣款记录也应分开理解。

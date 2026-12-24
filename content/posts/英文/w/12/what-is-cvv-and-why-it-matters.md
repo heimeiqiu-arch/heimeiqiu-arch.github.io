@@ -3,7 +3,7 @@ title: "What Is CVV and Why Is It Important for Online Payments?"
 slug: "what-is-cvv-and-why-it-matters"
 url: "/posts/英文/what-is-cvv-and-why-it-matters/"
 date: 2026-09-23
-draft: false
+draft: true
 categories:
   - "Payment Guide"
 tags:

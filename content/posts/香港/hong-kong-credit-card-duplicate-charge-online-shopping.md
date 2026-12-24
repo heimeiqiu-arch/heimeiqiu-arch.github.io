@@ -2,7 +2,7 @@
 title: "香港信用卡網購疑似重複扣款？預授權辨認與雙重交易處理方法"
 slug: "hong-kong-credit-card-duplicate-charge-online-shopping"
 date: 2026-10-24
-draft: false
+draft: true
 categories:
   - "香港支付"
 tags:

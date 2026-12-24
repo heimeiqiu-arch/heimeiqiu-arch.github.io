@@ -3,7 +3,7 @@ title: "Virtual Cards in the UK, Canada, Australia, and Europe: Currency, SCA, A
 slug: "virtual-cards-uk-canada-australia-europe-guide"
 url: "/posts/英文/virtual-cards-uk-canada-australia-europe-guide/"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Virtual Cards"
   - "Cross-Border Payments"

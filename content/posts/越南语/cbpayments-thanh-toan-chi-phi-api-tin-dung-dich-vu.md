@@ -2,7 +2,7 @@
 title: "Cách Thanh Toán Chi Phí API Và Tín Dụng Sử Dụng Dịch Vụ Quốc Tế"
 slug: "cbpayments-thanh-toan-chi-phi-api-tin-dung-dich-vu"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
 tags:

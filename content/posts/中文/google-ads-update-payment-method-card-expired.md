@@ -9,7 +9,7 @@ tags:
   - "付款方式"
   - "银行卡过期"
   - "广告账单"
-draft: false
+draft: true
 categories:
   - "支付指南"
 ---

@@ -187,9 +187,9 @@ jobs:
 
           count = len(urls)
           print(f"Sitemap URL count: {count}")
-          if count < 100 or count > 4500:
+          if count < 5 or count > 4500:
               errors.append(
-                  f"URL count {count} is outside the expected safety range 100-4500"
+                  f"URL count {count} is outside the expected safety range 5-4500"
               )
 
           if errors:

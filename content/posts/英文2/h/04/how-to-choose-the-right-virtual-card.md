@@ -3,7 +3,7 @@ title: "How to Choose the Right Virtual Card for Different Online Payments"
 slug: "how-to-choose-the-right-virtual-card"
 url: "/posts/英文/how-to-choose-the-right-virtual-card/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

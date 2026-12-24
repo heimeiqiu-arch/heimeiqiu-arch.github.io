@@ -3,7 +3,7 @@ title: "Soft Decline vs. Hard Decline: What Is the Difference?"
 slug: "soft-vs-hard-card-decline"
 url: "/posts/英文/soft-vs-hard-card-decline/"
 date: 2026-10-18
-draft: false
+draft: true
 categories:
   - "Payment Troubleshooting"
 tags:

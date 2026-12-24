@@ -2,7 +2,7 @@
 title: "バーチャルカードのエラーコード57・14・Restrictedの原因と切り分け手順"
 slug: "virtual-card-decline-code-57-14-restricted-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "決済トラブル"

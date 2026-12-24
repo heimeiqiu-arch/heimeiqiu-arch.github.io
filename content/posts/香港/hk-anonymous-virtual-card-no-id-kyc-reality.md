@@ -2,7 +2,7 @@
 title: "匿名虛擬卡與免實名（No-ID）虛擬卡合規真相：私隱邊界、KYC 要求與資金風險"
 slug: "hk-anonymous-virtual-card-no-id-kyc-reality"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "香港虛擬卡"
   - "合規與風險"

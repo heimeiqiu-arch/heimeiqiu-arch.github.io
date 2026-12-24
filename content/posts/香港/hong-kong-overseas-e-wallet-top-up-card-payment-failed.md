@@ -2,7 +2,7 @@
 title: "香港用戶為海外電子錢包增值，信用卡付款失敗怎麼辦？"
 slug: "hong-kong-overseas-e-wallet-top-up-card-payment-failed"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "海外付款"
 tags:

@@ -3,7 +3,7 @@ title: "バーチャルカードを複数持つメリットとは？用途別に
 slug: "benefits-of-using-multiple-virtual-cards"
 date: 2026-10-07
 description: "バーチャルカードを複数持つべきかの判断基準と、サブスク・仕事用・海外決済など用途別の分け方をまとめました。枚数が増えたときの明細や有効期限の管理手順も分かります。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

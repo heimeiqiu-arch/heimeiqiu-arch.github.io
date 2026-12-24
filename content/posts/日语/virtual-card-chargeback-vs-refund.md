@@ -3,7 +3,7 @@ title: "バーチャルカードのチャージバックとは？返金との違
 slug: "virtual-card-chargeback-vs-refund"
 date: 2026-10-19
 description: "バーチャルカード決済におけるチャージバックと通常の返金の違い、カード発行会社へ相談できる条件を整理。申請前に確かめる取引状態や期限、必要資料と、身に覚えのない請求への対応手順を案内します。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "オンライン決済"

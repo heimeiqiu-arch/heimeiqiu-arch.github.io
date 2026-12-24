@@ -3,7 +3,7 @@ title: "Visa and Mastercard Virtual Cards: What Are the Differences?"
 slug: "visa-and-mastercard-virtual-cards-differences"
 url: "/posts/英文/visa-and-mastercard-virtual-cards-differences/"
 date: 2026-09-22
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

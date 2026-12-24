@@ -2,7 +2,7 @@
 title: "香港與新加坡零外幣交易手續費（Zero FX）及多幣種虛擬卡慳費攻略：四大成本層級與避坑指南"
 slug: "hk-singapore-zero-fx-multi-currency-virtual-card"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "香港"
   - "跨境支付"

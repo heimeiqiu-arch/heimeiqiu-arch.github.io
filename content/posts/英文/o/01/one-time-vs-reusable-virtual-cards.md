@@ -3,7 +3,7 @@ title: "One-Time Virtual Cards vs Reusable Virtual Cards: Which Should You Choos
 slug: "one-time-vs-reusable-virtual-cards"
 url: "/posts/英文/one-time-vs-reusable-virtual-cards/"
 date: 2026-10-06
-draft: false
+draft: true
 categories:
   - "Virtual Card"
 tags:

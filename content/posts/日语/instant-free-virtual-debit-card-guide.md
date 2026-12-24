@@ -2,7 +2,7 @@
 title: "無料・即時発行のバーチャルデビットカードの仕組み｜口座連携型との違いと隠れコストの点検基準"
 slug: "instant-free-virtual-debit-card-guide"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "デビットカード・決済基礎"

@@ -3,7 +3,7 @@ title: "オンライン広告の支払いにバーチャルカードを使う際
 slug: "virtual-card-online-advertising-payment-guide"
 date: 2026-10-20
 description: "Google広告やSNS広告の支払いにバーチャルカードを使う前に押さえるべき請求方式、登録時の4つの条件、決済エラーの切り分け手順、明細照合と不正利用対策を実務目線で整理しました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
   - "オンライン決済"

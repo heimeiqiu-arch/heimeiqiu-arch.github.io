@@ -3,7 +3,7 @@ title: "バーチャルカードの利用停止・凍結とは？安全にカー
 slug: "virtual-card-freeze-and-suspension-guide"
 date: 2026-10-07
 description: "バーチャルカードの一時停止・凍結と解約・削除の使い分けから、停止後も処理が進む取引やサブスクリプションへの影響、情報漏洩時の対処手順、普段の管理方法までを整理したガイドです。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

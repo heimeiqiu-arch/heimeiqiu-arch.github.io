@@ -2,7 +2,7 @@
 title: "Thanh Toán Định Kỳ Bị Lỗi Khi Gia Hạn Dịch Vụ? Cách Kiểm Tra"
 slug: "thanh-toan-dinh-ky-bi-loi-khi-gia-han-dich-vu"
 date: 2026-10-24
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

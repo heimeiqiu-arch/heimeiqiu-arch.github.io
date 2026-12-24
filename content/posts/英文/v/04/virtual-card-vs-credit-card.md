@@ -3,7 +3,7 @@ title: "Virtual Card vs Credit Card: Understanding the Key Differences"
 slug: "virtual-card-vs-credit-card"
 url: "/posts/英文/virtual-card-vs-credit-card/"
 date: 2026-09-24
-draft: false
+draft: true
 categories:
   - "Card Comparison"
 tags:

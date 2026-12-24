@@ -3,7 +3,7 @@ title: "Instant Free Virtual Debit and Electronic Debit Cards: Mechanics, Fees, 
 slug: "instant-free-virtual-debit-electronic-debit-cards"
 url: "/posts/英文/instant-free-virtual-debit-electronic-debit-cards/"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Virtual Cards"
   - "Online Payments"

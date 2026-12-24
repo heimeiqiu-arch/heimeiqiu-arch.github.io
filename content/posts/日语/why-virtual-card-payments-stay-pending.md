@@ -3,7 +3,7 @@ title: "バーチャルカードの決済が保留中になる原因｜Pending�
 slug: "why-virtual-card-payments-stay-pending"
 date: 2026-10-07
 description: "バーチャルカードの決済がPending（保留中）になる原因と意味、利用可能残高への影響、再決済で二重決済が起きるリスクを整理。ショップの注文状況との照合手順や、長引くとき・心当たりがないときの対応基準が分かります。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

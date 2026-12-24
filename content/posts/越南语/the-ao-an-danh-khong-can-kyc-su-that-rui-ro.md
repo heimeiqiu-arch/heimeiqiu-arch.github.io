@@ -2,7 +2,7 @@
 title: "Sự thật về thẻ ảo ẩn danh không cần KYC và rủi ro khóa tiền"
 slug: "the-ao-an-danh-khong-can-kyc-su-that-rui-ro"
 date: 2026-12-24
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
   - "Thẻ ảo & Bảo mật"

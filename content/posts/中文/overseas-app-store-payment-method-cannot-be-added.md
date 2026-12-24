@@ -8,7 +8,7 @@ tags:
   - "Apple 账户"
   - "银行卡绑定"
   - "账单地址"
-draft: false
+draft: true
 categories:
   - "数字服务支付"
 ---

@@ -2,7 +2,7 @@
 title: "海外 AI API 付款指南：香港虛擬卡扣款條件、拒付排查與成本控制"
 slug: "hong-kong-virtual-card-ai-api-payment-guide"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:

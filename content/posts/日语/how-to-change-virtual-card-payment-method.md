@@ -3,7 +3,7 @@ title: "バーチャルカードの支払い方法を変更するには？サブ
 slug: "how-to-change-virtual-card-payment-method"
 date: 2026-10-08
 description: "バーチャルカードの支払い方法を切り替える手順と、次回更新前に済ませるべき確認事項を整理しました。既定設定や登録エラーの切り分け、複数サービスと海外決済の注意点まで一通り把握できます。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

@@ -2,7 +2,7 @@
 title: "Nên Chọn Thanh Toán Bằng Nội Tệ Hay Ngoại Tệ Trên Website Nước Ngoài?"
 slug: "cbpayments-chon-noi-te-hay-ngoai-te-khi-thanh-toan"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thanh toán quốc tế"
 tags:

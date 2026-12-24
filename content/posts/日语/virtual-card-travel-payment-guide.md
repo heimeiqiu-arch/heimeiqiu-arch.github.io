@@ -3,7 +3,7 @@ title: "バーチャルカードで海外旅行の支払いはできる？旅行
 slug: "virtual-card-travel-payment-guide"
 date: 2026-10-08
 description: "海外旅行でバーチャルカードが使える範囲はオンライン決済と実店舗・ATMで異なります。ホテルやレンタカーのデポジット、タッチ決済の条件、為替手数料と通貨選択、利用限度額、決済失敗時の確認手順まで出発前に見るべき点をまとめました。"
-draft: false
+draft: true
 categories:
   - "バーチャルカード"
 tags:

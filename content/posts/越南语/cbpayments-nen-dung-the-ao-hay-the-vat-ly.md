@@ -2,7 +2,7 @@
 title: "Nên Dùng Thẻ Ảo Hay Thẻ Vật Lý Cho Mua Sắm Và Thanh Toán Online?"
 slug: "cbpayments-nen-dung-the-ao-hay-the-vat-ly"
 date: 2026-10-25
-draft: false
+draft: true
 categories:
   - "Thẻ thanh toán"
 tags:

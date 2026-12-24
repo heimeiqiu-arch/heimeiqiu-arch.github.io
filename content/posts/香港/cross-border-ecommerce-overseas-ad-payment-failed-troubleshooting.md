@@ -2,7 +2,7 @@
 title: "跨境電商海外廣告扣款失敗點算？拒付原因排查及付款管理指南"
 slug: "cross-border-ecommerce-overseas-ad-payment-failed-troubleshooting"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "跨境電商"
 tags:

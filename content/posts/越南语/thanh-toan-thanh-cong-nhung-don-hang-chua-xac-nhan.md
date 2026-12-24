@@ -2,7 +2,7 @@
 title: "Đã Thanh Toán Nhưng Đơn Hàng Chưa Được Xác Nhận? Cách Xử Lý"
 slug: "thanh-toan-thanh-cong-nhung-don-hang-chua-xac-nhan"
 date: 2026-10-24
-draft: false
+draft: true
 categories:
   - "Thanh toán trực tuyến"
 tags:

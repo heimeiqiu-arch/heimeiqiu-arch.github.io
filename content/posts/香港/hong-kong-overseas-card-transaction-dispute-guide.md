@@ -2,7 +2,7 @@
 title: "海外信用卡交易有爭議，香港用戶應該如何提出申訴？"
 slug: "hong-kong-overseas-card-transaction-dispute-guide"
 date: 2026-10-22
-draft: false
+draft: true
 categories:
   - "海外付款"
 tags:

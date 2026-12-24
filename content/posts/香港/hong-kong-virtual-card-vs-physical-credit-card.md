@@ -2,7 +2,7 @@
 title: "香港虛擬卡 vs 實體信用卡：海外付款選擇指南"
 slug: "hong-kong-virtual-card-vs-physical-credit-card"
 date: 2026-10-09
-draft: false
+draft: true
 categories:
   - "虛擬卡"
 tags:
