@@ -12,7 +12,6 @@ tags:
   - "Card Transactions"
 description: "Learn how card transaction velocity limits work, why repeated payments get declined even with enough balance, and the steps to fix a blocked checkout."
 ---
-
 A card transaction velocity limit restricts how many payment attempts, and sometimes how much total value, a card, account, device, or merchant profile can submit inside a rolling time window. When a card with sufficient funds declines right after one or more recent charges, pause retries immediately, verify whether an earlier attempt already succeeded or sits pending, and determine whether the issuer or the merchant blocked the request before trying again. Below is how velocity rules evaluate repeated activity, how they differ from spending limits, which everyday checkout behaviors trigger them, and how to clear declines on physical or virtual cards without raising new risk flags.
 
 ## How Card Transaction Velocity Limits Work
@@ -100,4 +99,4 @@ Not always. Some short rolling windows expire automatically, while other blocks 
 
 ### Are velocity limits the same as daily spending limits?
 
-No. Spending limits usually focus on transaction value, whereas velocity limits evaluate frequency or a mix of frequency and total value.
+No. Spending limits usually focus on transaction value, whereas velocity limits evaluate frequency or a mix of frequency and total value. If you want to review how card limits interact with activation, AVS checks, and balance clearing, read the [reloadable prepaid virtual Visa and Mastercard guide](/posts/英文/reloadable-prepaid-virtual-visa-mastercard-guide/).

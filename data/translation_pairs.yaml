@@ -9,12 +9,21 @@
     zh-CN: "/posts/中文/overseas-payment-3ds-authentication-failed/"
     zh-HK: "/posts/香港/hong-kong-virtual-card-3d-secure-verification-failed/"
     vi-VN: "/posts/越南语/khong-nhan-duoc-ma-otp-3d-secure/"
+- id: "anonymous-privacy-virtual-card-kyc-limits"
+  x_default: "/posts/英文/anonymous-virtual-cards-no-id-kyc-reality/"
+  pages:
+    en: "/posts/英文/anonymous-virtual-cards-no-id-kyc-reality/"
+    zh-CN: "/posts/中文/privacy-virtual-card-no-id-kyc-compliance-truth/"
+    zh-HK: "/posts/香港/hk-anonymous-virtual-card-no-id-kyc-reality/"
+    ja-JP: "/posts/日语/anonymous-virtual-card-no-kyc-risks-guide/"
+    vi-VN: "/posts/越南语/the-ao-an-danh-khong-can-kyc-su-that-rui-ro/"
 - id: "apple-pay-google-pay-virtual-card"
   x_default: "/posts/英文/why-wont-apple-pay-accept-my-virtual-card/"
   pages:
     en: "/posts/英文/why-wont-apple-pay-accept-my-virtual-card/"
     zh-HK: "/posts/香港/hong-kong-virtual-card-apple-pay-google-pay-compatibility/"
     ja-JP: "/posts/日语/virtual-card-apple-pay-google-pay-guide/"
+    vi-VN: "/posts/越南语/lien-ket-the-ao-apple-pay-google-wallet-nfc/"
 - id: "billing-address-online-payments"
   x_default: "/posts/英文/virtual-card-billing-address-online-payments/"
   pages:
@@ -78,6 +87,14 @@
   pages:
     ja-JP: "/posts/日语/virtual-card-online-service-registration-guide/"
     vi-VN: "/posts/越南语/cbpayments-kiem-tra-truoc-khi-thanh-toan-website-nuoc-ngoai/"
+- id: "crypto-virtual-card-settlement-compliance"
+  x_default: "/posts/英文/how-crypto-virtual-cards-work-settlement-compliance/"
+  pages:
+    en: "/posts/英文/how-crypto-virtual-cards-work-settlement-compliance/"
+    zh-CN: "/posts/中文/crypto-virtual-card-settlement-spread-compliance-guide/"
+    zh-HK: "/posts/香港/hk-crypto-virtual-card-settlement-compliance-guide/"
+    ja-JP: "/posts/日语/crypto-virtual-card-settlement-kyc-guide/"
+    vi-VN: "/posts/越南语/the-ao-tien-dien-tu-co-che-thanh-toan-kyc/"
 - id: "currency-conversion-dcc-fees"
   x_default: "/posts/英文/how-currency-conversion-works-with-virtual-cards/"
   pages:
@@ -86,6 +103,14 @@
     zh-HK: "/posts/香港/hong-kong-overseas-payment-fees-and-currency-conversion/"
     ja-JP: "/posts/日语/virtual-card-local-currency-vs-jpy-guide/"
     vi-VN: "/posts/越南语/cbpayments-chon-noi-te-hay-ngoai-te-khi-thanh-toan/"
+- id: "decline-code-57-14-restricted-card"
+  x_default: "/posts/英文/card-decline-code-57-14-restricted-troubleshooting/"
+  pages:
+    en: "/posts/英文/card-decline-code-57-14-restricted-troubleshooting/"
+    zh-CN: "/posts/中文/card-decline-code-57-14-restricted-troubleshooting/"
+    zh-HK: "/posts/香港/hk-card-decline-code-57-14-restricted-fix/"
+    ja-JP: "/posts/日语/virtual-card-decline-code-57-14-restricted-guide/"
+    vi-VN: "/posts/越南语/ma-loi-tu-choi-the-57-14-card-restricted/"
 - id: "domain-and-web-hosting-payments"
   x_default: "/posts/香港/hong-kong-virtual-card-domain-hosting-payment-guide/"
   pages:
@@ -117,6 +142,14 @@
   pages:
     en: "/posts/英文/how-to-choose-the-right-virtual-card/"
     zh-CN: "/posts/中文/how-to-choose-online-payment-tools/"
+- id: "instant-free-virtual-debit-card-electronic-debit"
+  x_default: "/posts/英文/instant-free-virtual-debit-electronic-debit-cards/"
+  pages:
+    en: "/posts/英文/instant-free-virtual-debit-electronic-debit-cards/"
+    zh-CN: "/posts/中文/instant-free-virtual-debit-card-electronic-debit-guide/"
+    zh-HK: "/posts/香港/hk-instant-free-virtual-debit-electronic-debit-guide/"
+    ja-JP: "/posts/日语/instant-free-virtual-debit-card-guide/"
+    vi-VN: "/posts/越南语/the-ghi-no-ao-mien-phi-cap-nhanh-la-gi/"
 - id: "manage-online-subscriptions-avoid-auto-renewals"
   x_default: "/posts/中文/manage-overseas-software-auto-renewals/"
   pages:
@@ -140,6 +173,7 @@
     en: "/posts/英文/one-time-vs-reusable-virtual-cards/"
     zh-HK: "/posts/香港/hong-kong-single-use-vs-reusable-virtual-cards/"
     ja-JP: "/posts/日语/single-use-vs-reusable-virtual-cards/"
+    vi-VN: "/posts/越南语/the-ao-dung-mot-lan-tam-thoi-thanh-toan-online/"
 - id: "online-payment-additional-verification"
   x_default: "/posts/英文/virtual-card-payment-verification-online-transactions/"
   pages:
@@ -171,6 +205,7 @@
   pages:
     zh-CN: "/posts/中文5/overseas-saas-subscription-expense-reconciliation-checklist/"
     zh-HK: "/posts/香港/cross-border-ecommerce-overseas-payment-reconciliation-records/"
+    ja-JP: "/posts/日语/corporate-virtual-card-expense-management-guide/"
 - id: "overseas-payment-postal-code-avs"
   x_default: "/posts/中文/why-overseas-sites-require-postal-code-for-card-payment/"
   pages:
@@ -214,6 +249,13 @@
     en: "/posts/英文/refund-vs-chargeback-difference/"
     zh-CN: "/posts/中文5/overseas-card-refund-vs-dispute-chargeback-guide/"
     ja-JP: "/posts/日语/virtual-card-chargeback-vs-refund/"
+- id: "singapore-hong-kong-zero-fx-multi-currency-card"
+  x_default: "/posts/英文/singapore-hong-kong-zero-fx-multi-currency-cards/"
+  pages:
+    en: "/posts/英文/singapore-hong-kong-zero-fx-multi-currency-cards/"
+    zh-CN: "/posts/中文/singapore-hong-kong-zero-fx-multi-currency-card-guide/"
+    zh-HK: "/posts/香港/hk-singapore-zero-fx-multi-currency-virtual-card/"
+    ja-JP: "/posts/日语/singapore-hong-kong-zero-fx-virtual-card-guide/"
 - id: "small-card-verification-charge"
   x_default: "/posts/中文/small-card-charge-when-verifying-overseas-site/"
   pages:
@@ -225,6 +267,13 @@
     en: "/posts/英文/prevent-subscription-lapses-after-replacing-a-virtual-card/"
     zh-CN: "/posts/中文/subscription-payment-fails-after-card-replacement/"
     ja-JP: "/posts/日语/how-to-change-virtual-card-payment-method/"
+- id: "uk-canada-australia-europe-virtual-card"
+  x_default: "/posts/英文/virtual-cards-uk-canada-australia-europe-guide/"
+  pages:
+    en: "/posts/英文/virtual-cards-uk-canada-australia-europe-guide/"
+    zh-CN: "/posts/中文/uk-canada-australia-europe-virtual-card-payment-rules/"
+    zh-HK: "/posts/香港/hk-uk-canada-australia-europe-virtual-card-guide/"
+    ja-JP: "/posts/日语/uk-canada-australia-europe-virtual-card-guide/"
 - id: "unauthorized-suspicious-card-transaction"
   x_default: "/posts/中文/suspicious-card-transaction-notification-response/"
   pages:

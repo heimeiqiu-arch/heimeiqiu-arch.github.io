@@ -15,7 +15,6 @@ tags:
   - "digital payments"
 description: "Learn when a virtual card works at a contactless ATM, why card credentials alone cannot dispense cash, and which card features, limits, and fees apply."
 ---
-
 You can withdraw cash with a virtual card only when four pieces align: the issuer allows cash access, the card network routes it, a compatible digital wallet holds the card, and the ATM supports contactless withdrawals. A card number, expiration date, and CVV cover online checkouts, yet card details alone never dispense cash from an ATM. Check your card terms for explicit ATM or contactless cash withdrawal support before counting on a virtual card for banknotes, and keep a physical card or bank-account withdrawal method handy for regular cash needs.
 
 ## Why Card Details Alone Do Not Work at an ATM
@@ -102,7 +101,7 @@ If a supported virtual card gets declined at an ATM, review these checkpoints:
 
 Virtual and physical cards complement each other. Virtual cards work well for software subscriptions, digital shopping, and online services without exposing plastic details at checkout. A supported physical debit card stays more dependable for routine ATM withdrawals, travel cash, and locations lacking contactless ATMs.
 
-If you are comparing options for digital spending, see [how to choose the right virtual card for different online payments](/posts/英文/how-to-choose-the-right-virtual-card/).
+If you are comparing options for digital spending, see [how to choose the right virtual card for different online payments](/posts/英文/how-to-choose-the-right-virtual-card/). If you have also run across offers claiming you can skip identity verification, check our guide to [anonymous virtual cards and what KYC rules actually allow](/posts/英文/anonymous-virtual-cards-no-id-kyc-reality/).
 
 ### Common Questions
 

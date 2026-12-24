@@ -30,6 +30,15 @@ draft: false
 - [银行卡消费争议需要准备哪些证据？](/posts/中文5/overseas-card-transaction-dispute-evidence-checklist/)提供记录和材料清单。
 - [海外退款金额为什么与原扣款不同？](/posts/中文/overseas-website-refund-not-received/)帮助核对币种和汇率因素。
 
+## 专题延伸与规则对照
+
+- [刷卡报错 Decline Code 57、14 与 Restricted 怎么排查](/posts/中文/card-decline-code-57-14-restricted-troubleshooting/)拆解 ISO 8583 拒绝代码在发卡行权限、卡号校验与商户风控三层的定位顺序。
+- [加密货币关联虚拟卡结算机制与合规边界](/posts/中文/crypto-virtual-card-settlement-spread-compliance-guide/)说明 USDT/USDC 兑换法币清算、点差与外币费核算及 KYC 合规界线。
+- [匿名虚拟卡与「免实名」虚拟借记卡合规真相](/posts/中文/privacy-virtual-card-no-id-kyc-compliance-truth/)区分合法隐私遮蔽与反洗钱实名要求，拆解免验证卡片风险。
+- [英、加、澳、欧虚拟卡支付规则对比](/posts/中文/uk-canada-australia-europe-virtual-card-payment-rules/)对比多币种结算、PSD2/SCA 强认证、邮编 AVS 与地区 BIN 门槛。
+- [新加坡与香港 Zero FX 多币种卡跨境省费实务](/posts/中文/singapore-hong-kong-zero-fx-multi-currency-card-guide/)拆解显性外币交易费、基准汇率点差、周末加价与 DCC。
+- [免费即时虚拟借记卡与电子借记卡全解](/posts/中文/instant-free-virtual-debit-card-electronic-debit-guide/)对比支票账户直连与预充值型流程、隐藏费用清单与 ATM 边界。
+
 ## 阅读顺序建议
 
 若交易还处于待处理状态，可先确认授权与入账状态；若金额已正式入账，再按陌生账单、额外费用、退款或争议类别继续核对。怀疑卡片未经授权使用时，应尽快通过发卡机构官方渠道报告。不同地区和账户类型的争议时限与持卡人权益存在差异，提交申请前需核对发卡机构的卡产品条款与受理流程。

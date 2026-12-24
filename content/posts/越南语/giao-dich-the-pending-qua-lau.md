@@ -11,7 +11,6 @@ tags:
   - "trạng thái thanh toán"
 description: "Giải thích giao dịch thẻ Pending, khoản tạm giữ trước hạch toán và cách kiểm tra trạng thái, xử lý khi Failed để tránh trả trùng."
 ---
-
 Giao dịch hiển thị *Pending* hoặc “Đang xử lý” chưa phải là dấu hiệu bạn bị mất tiền hay đơn hàng chắc chắn lỗi, mà cho thấy yêu cầu thanh toán chưa hoàn tất bước ghi nhận cuối cùng. Trước khi bấm trả tiền lại cho cùng một đơn hàng, bạn cần **dừng thao tác thanh toán lặp lại** và kiểm tra ngay hai nơi: trạng thái cùng số dư khả dụng trong ứng dụng thẻ chính thức, và mục quản lý đơn hàng trên website hoặc ứng dụng của người bán. Nguyên tắc này áp dụng cho cả thẻ vật lý lẫn thẻ ảo khi mua sắm trong nước hoặc quốc tế, dù cách gọi trạng thái và thời gian cập nhật cụ thể còn tùy thuộc vào từng đơn vị phát hành thẻ, cổng thanh toán và hệ thống của người bán.
 
 ## Pending và khoản tạm giữ trên thẻ khác nhau thế nào?
@@ -83,4 +82,4 @@ Bạn nên chủ động liên hệ bộ phận hỗ trợ chính thức khi g�
 
 Chỉ gửi các thông tin cần thiết này qua kênh hỗ trợ chính thức của người bán hoặc đơn vị phát hành thẻ. Không cung cấp toàn bộ số thẻ, mã CVV, mật khẩu đăng nhập hay mã xác thực OTP trong bất kỳ cuộc trao đổi nào. Riêng trường hợp rà soát danh sách Pending mà phát hiện một khoản lạ không phải do bạn thao tác, hãy xử lý theo các bước trong bài [Phát Hiện Giao Dịch Lạ Trên Thẻ? Các Bước Cần Làm Ngay](/posts/越南语/phat-hien-giao-dich-la-tren-the-cac-buoc-can-lam/) để bảo vệ tài khoản kịp thời.
 
-Xử lý đúng theo trạng thái thực tế trên cả ứng dụng thẻ lẫn trang người bán sẽ giúp bạn hạn chế thanh toán trùng, tránh hiểu nhầm về số dư khả dụng và cung cấp đúng dữ liệu khi cần đối soát.
+Xử lý đúng theo trạng thái thực tế trên cả ứng dụng thẻ lẫn trang người bán sẽ giúp bạn hạn chế thanh toán trùng, tránh hiểu nhầm về số dư khả dụng và cung cấp đúng dữ liệu khi cần đối soát. Nếu giao dịch sau đó chuyển sang trạng thái thất bại kèm mã lỗi, bạn có thể tham khảo hướng dẫn [cách đọc và xử lý lỗi từ chối thẻ Code 57, Code 14 và Restricted](/posts/越南语/ma-loi-tu-choi-the-57-14-card-restricted/) để xác định đúng nguyên nhân trước khi thử thanh toán lại.

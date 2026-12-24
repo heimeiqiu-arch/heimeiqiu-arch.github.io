@@ -15,7 +15,6 @@ tags:
   - "payment failures"
 description: "Learn why a funded virtual card works on one site and fails on another across merchant rules, processors, AVS, 3D Secure, and recurring billing checks."
 ---
-
 A valid, funded virtual card can pass checkout on one site and fail on another because online card approval runs through five independent checkpoints: the merchant, payment gateway, card network, card issuer, and transaction rules. Clearing those checks at one store gives no guarantee at the next. When a decline happens, stop retrying the charge, identify which stage stopped the transaction, and fix that mismatch or switch to a more compatible card before trying again.
 
 ## Where a Virtual Card Payment Can Be Rejected
@@ -100,4 +99,4 @@ Subscriptions rely on stored credentials and automated recurring charges. A card
 
 ### Can an international merchant reject a valid virtual card?
 
-Yes. Cross-border payments face additional rules around issuing country, currency settlement, processor risk checks, merchant policies, and 3D Secure verification. Any mismatch along that chain can stop an otherwise valid card.
+Yes. Cross-border payments face additional rules around issuing country, currency settlement, processor risk checks, merchant policies, and 3D Secure verification. Any mismatch along that chain can stop an otherwise valid card. For cards funded by digital assets, our guide on [how crypto-linked virtual cards settle at checkout](/posts/英文/how-crypto-virtual-cards-work-settlement-compliance/) explains the timing, conversion fees, and compliance checks that can also determine whether a cross-border charge clears.

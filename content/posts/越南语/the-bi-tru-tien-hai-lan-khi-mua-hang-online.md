@@ -11,7 +11,6 @@ tags:
   - "thanh toán thẻ"
 description: "Hướng dẫn kiểm tra khi thẻ hiển thị hai khoản trừ tiền giống nhau, phân biệt giao dịch trùng lặp với khoản tạm giữ và quy trình xử lý hoàn tiền an toàn."
 ---
-
 Khi ứng dụng thẻ hiển thị hai khoản tiền giống nhau, bạn chưa chắc đã bị thu tiền hai lần. Điều này chỉ xảy ra nếu cả hai dòng đều ở trạng thái đã hạch toán trong khi người bán xác nhận chỉ có một đơn hàng. Trước khi thanh toán thêm hay gửi khiếu nại, hãy mở lịch sử giao dịch để kiểm tra ngay trạng thái từng dòng tiền, thời gian phát sinh và mã tham chiếu.
 
 ## Phân biệt khoản trừ trùng với khoản tạm giữ
@@ -78,4 +77,4 @@ Phần lớn tình huống giao dịch trùng lặp có thể tránh được n�
 - Thực hiện giao dịch trên mạng ổn định và chỉ điền thông tin thẻ tại trang thanh toán chính thức.
 - Lưu lại mã đơn hàng và chi tiết giao dịch để tiện đối chiếu khi cần yêu cầu hỗ trợ.
 
-Nếu thường xuyên mua hàng ở nhiều website hoặc đăng ký dịch vụ quốc tế, việc tách riêng giao dịch bằng thẻ ảo cũng giúp bạn theo dõi và kiểm soát từng khoản thanh toán rõ ràng hơn. Bạn có thể cân nhắc lựa chọn phù hợp thông qua bài so sánh [nên dùng thẻ ảo hay thẻ vật lý cho mua sắm và thanh toán online](/posts/越南语/cbpayments-nen-dung-the-ao-hay-the-vat-ly/). Khi đã đối chiếu đủ trạng thái, thời gian, mã tham chiếu và thông tin đơn hàng, việc làm việc với người bán hay đơn vị phát hành sẽ diễn ra nhanh và chính xác hơn.
+Nếu thường xuyên mua hàng ở nhiều website hoặc đăng ký dịch vụ quốc tế, việc tách riêng giao dịch bằng thẻ ảo cũng giúp bạn theo dõi và kiểm soát từng khoản thanh toán rõ ràng hơn. Bạn có thể cân nhắc lựa chọn phù hợp thông qua bài so sánh [nên dùng thẻ ảo hay thẻ vật lý cho mua sắm và thanh toán online](/posts/越南语/cbpayments-nen-dung-the-ao-hay-the-vat-ly/). Khi đã đối chiếu đủ trạng thái, thời gian, mã tham chiếu và thông tin đơn hàng, việc làm việc với người bán hay đơn vị phát hành sẽ diễn ra nhanh và chính xác hơn. Nếu giao dịch đó được thanh toán bằng thẻ nạp từ tài sản số, bạn có thể xem thêm bài viết về [cơ chế quy đổi, phí và KYC của thẻ ảo liên kết tiền điện tử](/posts/越南语/the-ao-tien-dien-tu-co-che-thanh-toan-kyc/) để hiểu rõ cách khoản tiền được xử lý khi tra soát.

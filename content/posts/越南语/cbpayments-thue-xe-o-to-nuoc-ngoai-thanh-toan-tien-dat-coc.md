@@ -12,7 +12,6 @@ tags:
   - "thanh toán quốc tế"
 description: "Hướng dẫn thuê xe ô tô ở nước ngoài trực tuyến: phân biệt thẻ đặt xe với thẻ giữ cọc, kiểm tra bằng lái, bảo hiểm, phụ phí và xử lý hoàn tiền đặt cọc."
 ---
-
 Bạn hoàn toàn có thể đặt và thanh toán tiền thuê xe ô tô ở nước ngoài trực tuyến bằng thẻ Visa hoặc Mastercard, kể cả thẻ ảo nếu website cho phép. Điều kiện bắt buộc là phải tách biệt thẻ dùng để đặt xe online với thẻ giữ tiền đặt cọc tại quầy, vì nhiều công ty cho thuê yêu cầu thẻ tín dụng vật lý đứng tên người lái chính khi giao xe; thẻ ảo, thẻ trả trước hoặc thẻ ghi nợ từng thanh toán thành công trên mạng vẫn có thể bị từ chối ở bước nhận xe. Trước khi bấm trả tiền, hãy kiểm tra ngay bốn điểm: tính hợp lệ của bằng lái tại nước đến, yêu cầu thẻ và số tiền đặt cọc tại quầy, phạm vi bảo hiểm kèm mức miễn thường, và toàn bộ phụ phí ngoài giá thuê cơ bản.
 
 ## Chọn xe, kiểm tra bằng lái và điều khoản trước khi đặt
@@ -125,4 +124,4 @@ Một số trường hợp cho phép nhưng thường cần xác nhận trước
 
 ### Giá thuê hiển thị trực tuyến đã bao gồm bảo hiểm chưa?
 
-Không phải lúc nào cũng bao gồm đầy đủ. Bạn cần đọc kỹ phạm vi bảo hiểm trong gói đã chọn và mức miễn thường trước khi thanh toán.
+Không phải lúc nào cũng bao gồm đầy đủ. Bạn cần đọc kỹ phạm vi bảo hiểm trong gói đã chọn và mức miễn thường trước khi thanh toán. Bên cạnh việc thanh toán tiền đặt cọc trực tuyến, nếu muốn dùng thẻ ảo cho các khoản chi tại quầy khi đi du lịch, bạn có thể tham khảo hướng dẫn [liên kết thẻ ảo với Apple Pay và Google Wallet để thanh toán NFC tại cửa hàng](/posts/越南语/lien-ket-the-ao-apple-pay-google-wallet-nfc/).
