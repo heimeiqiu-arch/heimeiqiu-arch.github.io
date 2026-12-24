@@ -15,7 +15,6 @@ tags:
   - "payment processing"
 description: "Learn how virtual cards move through payment gateways, processors, networks, and issuers, what triggers declines, and how to troubleshoot failed payments."
 ---
-
 Virtual cards use the same online payment infrastructure as physical cards: they move through the checkout page, payment gateway, payment processor, card network, and card issuer. When a virtual card payment fails, find the exact layer that stopped it (input error, gateway filter, merchant rule, authentication prompt, or issuer decline) before replacing the card. This guide shows how each layer processes a virtual card, why acceptance shifts between sites, and how to diagnose failed one-time, recurring, and cross-border payments.
 
 ## How a Virtual Card Moves From Checkout to Authorization
@@ -103,4 +102,4 @@ Some do, depending on the card and merchant. Recurring billing relies on stored 
 
 ### How do 3D Secure and international rules affect approval?
 
-If a merchant requests 3D Secure and authentication fails or stays incomplete, the transaction stops. On international orders, gateways and issuers review card country, merchant country, billing country, currency, and regional rules, adding checks absent from domestic purchases.
+If a merchant requests 3D Secure and authentication fails or stays incomplete, the transaction stops. On international orders, gateways and issuers review card country, merchant country, billing country, currency, and regional rules, adding checks absent from domestic purchases. If payment retries after a failed authentication or timeout leave more than one settled charge on your statement, follow the steps in [how to handle duplicate payment disputes](/posts/英文/how-to-handle-duplicate-payment-disputes/).

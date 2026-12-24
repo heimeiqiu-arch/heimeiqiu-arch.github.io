@@ -13,7 +13,6 @@ tags:
   - "Payment Troubleshooting"
 description: "Find out why an online-capable virtual card fails in Apple Pay, from issuer eligibility and regional limits to verification and troubleshooting steps."
 ---
-
 Apple Pay rejects a virtual card most often because the issuer has not enabled Wallet provisioning for that exact card product or region. Working at online checkout does not predict Apple Wallet acceptance. Before retrying setup, confirm product-level Apple Pay eligibility with your card issuer, then check regional rules, pending verification, card details, and device settings in order.
 
 ## Why Online Cards Still Fail Apple Pay Provisioning
@@ -113,4 +112,4 @@ Contact your issuer for eligibility, approval, verification, or card restriction
 
 ### Can I still spend online with a card that Apple Pay rejects?
 
-Possibly. Apple Pay eligibility and online acceptance are separate. You can use the card directly at checkout when the merchant accepts it and the issuer authorizes the charge.
+Possibly. Apple Pay eligibility and online acceptance are separate. You can use the card directly at checkout when the merchant accepts it and the issuer authorizes the charge. If you rely on that card for recurring subscriptions, keeping a secondary option on file helps avoid interruptions, as explained in our guide on [why software platforms require a backup payment method](/posts/英文/why-software-platforms-require-a-backup-payment-method/).

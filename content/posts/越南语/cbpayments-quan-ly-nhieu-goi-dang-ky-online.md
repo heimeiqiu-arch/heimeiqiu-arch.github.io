@@ -11,7 +11,6 @@ tags:
   - "chi tiêu online"
 description: "Cách lập bảng theo dõi gói đăng ký online, quản lý dùng thử, tách phương thức thanh toán và rà soát định kỳ để tránh bị trừ tiền bất ngờ."
 ---
-
 Cách gọn nhất để không bị trừ tiền bất ngờ khi dùng nhiều gói đăng ký online là gom toàn bộ dịch vụ vào một bảng theo dõi, tách riêng lịch nhắc gói dùng thử, phân nhóm phương thức thanh toán và rà soát 10 phút mỗi tháng. Quy trình này dùng được cho cả cá nhân lẫn nhóm nhỏ trả phí theo tháng hoặc năm. Việc cần làm ngay hôm nay là mở sao kê 30 đến 60 ngày gần nhất cùng mục đăng ký trong cửa hàng ứng dụng và từng tài khoản nhà cung cấp để chốt các khoản đang bật tự động gia hạn.
 
 ## Lập bảng theo dõi tập trung
@@ -48,7 +47,7 @@ Gói năm chỉ hợp lý khi dịch vụ thiết yếu và bạn chắc chắn 
 
 ## Phân tách phương thức thanh toán
 
-Dùng chung một thẻ cho mọi dịch vụ khiến việc đối soát khá rối. Nếu nhà cung cấp cho phép, bạn có thể tách phương thức thanh toán theo nhóm như công việc, học tập hay giải trí. Nhóm công cụ trả phí định kỳ hoặc theo mức dùng như trợ lý lập trình AI càng nên tách riêng để dễ theo dõi biến động chi phí. Dù vậy, đừng tạo quá nhiều thẻ đến mức quên kiểm soát số dư và hạn mức.
+Dùng chung một thẻ cho mọi dịch vụ khiến việc đối soát khá rối. Nếu nhà cung cấp cho phép, bạn có thể tách phương thức thanh toán theo nhóm như công việc, học tập hay giải trí. Nhóm công cụ trả phí định kỳ hoặc theo mức dùng như [trợ lý lập trình AI](/posts/越南语/cbpayments-thanh-toan-tro-ly-lap-trinh-ai/) càng nên tách riêng để dễ theo dõi biến động chi phí. Dù vậy, đừng tạo quá nhiều thẻ đến mức quên kiểm soát số dư và hạn mức.
 
 Trước khi gắn thẻ mới, kiểm tra xem dịch vụ có chấp nhận loại thẻ đó, có hỗ trợ thanh toán định kỳ và đủ số dư vào ngày gia hạn không. Thanh toán lần đầu thành công chưa bảo đảm các lần gia hạn sau đều được duyệt. Khi gia hạn lỗi dù còn tiền, hãy đối chiếu theo bài [vì sao thẻ còn đủ tiền nhưng thanh toán online vẫn bị từ chối](/posts/越南语/cbpayments-the-con-du-tien-thanh-toan-online-bi-tu-choi/).
 

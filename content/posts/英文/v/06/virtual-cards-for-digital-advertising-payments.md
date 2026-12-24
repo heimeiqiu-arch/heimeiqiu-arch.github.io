@@ -15,7 +15,6 @@ tags:
   - "ad platform payments"
 description: "Learn when reusable virtual cards fit digital ad billing, how to separate platform and client spend, and how to diagnose declined campaign charges."
 ---
-
 Virtual cards work well for digital advertising payments when the ad platform accepts the card network and card type, and when the card supports recurring, variable billing rather than single-use checkouts. Use a dedicated reusable virtual card for each ad platform, department, or client whenever you need clean expense separation and spending caps, while keeping campaign pacing inside the ad platform's own budget settings. Below, you will find how card structure maps to ad billing models, practical ways to organize cards across teams and clients, how to diagnose declined charges and authorization holds, and what to verify before paying international ad platforms.
 
 ## Matching Card Structure to Ad Platform Billing
@@ -97,4 +96,4 @@ That depends on spend volume and accounting needs. Using separate cards per plat
 
 ### Can virtual cards handle international ad platform charges?
 
-Yes, when the card provider supports international online transactions and the merchant accepts the card network, currency, and billing region. Always confirm foreign-currency conversion handling and regional rules before relying on the card for live international spend.
+Yes, when the card provider supports international online transactions and the merchant accepts the card network, currency, and billing region. Always confirm foreign-currency conversion handling and regional rules before relying on the card for live international spend. For remote team members or individuals handling cross-border expenses on the move, our guide to [virtual cards for digital nomads](/posts/英文/virtual-cards-for-digital-nomads/) explains how to manage payments while traveling.

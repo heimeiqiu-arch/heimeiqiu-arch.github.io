@@ -11,7 +11,6 @@ tags:
   - "giao dịch thẻ"
 description: "Hướng dẫn xác định nguyên nhân bị trừ tiền sau dùng thử miễn phí, kiểm tra điều kiện gia hạn và cách xử lý khi nghi ngờ bị tính phí sai."
 ---
-
 Bị trừ tiền sau thời gian dùng thử miễn phí thường xảy ra vì gói dịch vụ tự động chuyển sang trả phí khi bạn chưa hủy đúng hạn, thao tác hủy chưa hoàn tất, khoản thu thuộc một tài khoản khác, hoặc đó chỉ là giao dịch xác minh tạm giữ tiền. Tình huống này áp dụng cho các ứng dụng, nền tảng AI và dịch vụ trực tuyến yêu cầu gắn thẻ ngay lúc bắt đầu dùng thử. Việc bạn cần làm ngay là kiểm tra trạng thái giao dịch trên ứng dụng thẻ (đang chờ xử lý hay đã ghi nhận), đối chiếu tên đơn vị thu tiền với email xác nhận đăng ký và xác minh trạng thái gói trên đúng tài khoản đã dùng.
 
 ## Nguyên nhân phổ biến khiến thẻ bị trừ tiền sau dùng thử
@@ -97,4 +96,4 @@ Thông thường là không. Gỡ ứng dụng không đồng nghĩa với việ
 
 ### Thấy tiền bị giữ ngay khi mới đăng ký dùng thử có phải bị trừ phí sớm không?
 
-Không hẳn. Một số nhà cung cấp thực hiện giao dịch xác minh hoặc giữ tạm một khoản tiền để kiểm tra thẻ hợp lệ trước khi hoàn tất hoặc giải phóng khoản đó. Hãy kiểm tra trạng thái giao dịch trong ứng dụng thẻ thay vì chỉ nhìn vào thông báo số tiền.
+Không hẳn. Một số nhà cung cấp thực hiện giao dịch xác minh hoặc giữ tạm một khoản tiền để kiểm tra thẻ hợp lệ trước khi hoàn tất hoặc giải phóng khoản đó. Hãy kiểm tra trạng thái giao dịch trong ứng dụng thẻ thay vì chỉ nhìn vào thông báo số tiền. Nếu trong quá trình đối chiếu giao dịch hoặc khiếu nại mà nhà cung cấp yêu cầu gửi ảnh thẻ hay thông tin cá nhân vượt mức thông thường, bạn nên tham khảo cách [đánh giá rủi ro khi website yêu cầu ảnh thẻ hoặc thông tin nhạy cảm](/posts/越南语/website-yeu-cau-anh-the-hoac-thong-tin-nhay-cam/) trước khi phản hồi.

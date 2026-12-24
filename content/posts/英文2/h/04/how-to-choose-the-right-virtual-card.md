@@ -15,7 +15,6 @@ tags:
   - "international payments"
 description: "Match virtual card type, billing support, limits, network, and currency options to one-time purchases, subscriptions, SaaS tools, and overseas payments."
 ---
-
 Choose a virtual card by matching its billing type, spending limits, card network, and currency support to the specific transaction you plan to run. One-time virtual cards fit single online purchases when the merchant accepts them. Recurring subscriptions, SaaS tools, AI platforms, and business vendors require reusable cards with verified recurring-billing support and expiration dates that cover the billing term. Use the criteria below to evaluate personal, business, and international payments before checkout.
 
 ## Match Card Structure to Payment Frequency
@@ -105,4 +104,4 @@ Both networks are widely accepted, though individual merchants choose which ones
 
 ### Can one virtual card be used for multiple subscriptions?
 
-Yes, a reusable virtual card can handle multiple recurring payments subject to the card's spending limits and each merchant's policies. Using separate cards can help organize distinct categories.
+Yes, a reusable virtual card can handle multiple recurring payments subject to the card's spending limits and each merchant's policies. Using separate cards can help organize distinct categories. For teams managing metered software expenses as a separate category, our guide on [paying for API usage and developer credits online](/posts/英文/how-to-pay-for-api-usage-and-developer-credits-online/) covers how to handle variable billing and prepaid top-ups.

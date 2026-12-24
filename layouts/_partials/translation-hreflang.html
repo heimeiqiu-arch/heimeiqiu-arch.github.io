@@ -1,9 +1,19 @@
-{{- $current := .RelPermalink -}}
-{{- range site.Data.translation_pairs -}}
-  {{- $sourceURL := .source.url -}}
-  {{- $targetURL := .target.url -}}
-  {{- if or (eq $current $sourceURL) (eq $current $targetURL) -}}
-<link rel="alternate" hreflang="{{ .source.lang }}" href="{{ $sourceURL | absURL }}">
-<link rel="alternate" hreflang="{{ .target.lang }}" href="{{ $targetURL | absURL }}">
+{{- if .IsPage -}}
+  {{- $current := .Permalink -}}
+  {{- range site.Data.translation_pairs -}}
+    {{- $matched := false -}}
+    {{- range $lang, $path := .pages -}}
+      {{- if eq $current ($path | absURL) -}}
+        {{- $matched = true -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $matched -}}
+      {{- range $lang, $path := .pages -}}
+<link rel="alternate" hreflang="{{ $lang }}" href="{{ $path | absURL }}">
+      {{- end -}}
+      {{- with .x_default -}}
+<link rel="alternate" hreflang="x-default" href="{{ . | absURL }}">
+      {{- end -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}

@@ -15,7 +15,6 @@ tags:
   - "cross-border payments"
 description: "Learn how virtual card currency conversion works, why final charges differ from checkout prices, and how to prevent declines on international payments."
 ---
-
 When a merchant bills in a currency that differs from the balance funding your virtual card, currency conversion changes what actually leaves your account. The payment network, card provider, or merchant converts the charge during processing, and any applicable conversion fees adjust the total further. Before paying an international store, confirm the exact billing currency at checkout, leave a small balance buffer above your estimate, and check the settled transaction record afterward. Below is how foreign-currency processing works on virtual cards, why final totals and refunds differ from checkout numbers, how Dynamic Currency Conversion compares with network conversion, and how to keep recurring bills from failing.
 
 ## How Foreign-Currency Payments Move Through a Virtual Card
@@ -98,4 +97,4 @@ Run through these checks before completing a cross-border order:
 - Verify available balance and single-transaction limits before larger orders.
 - Read your provider's terms to confirm whether conversion costs sit in the rate or appear separately.
 
-If you regularly buy from overseas retailers, software platforms, or AI services, pairing the right card setup with your billing currencies cuts repeat issues. See [how to choose the right virtual card for different online payments](/posts/英文/how-to-choose-the-right-virtual-card/) when setting up dedicated cards for cross-border spending.
+If you regularly buy from overseas retailers, software platforms, or AI services, pairing the right card setup with your billing currencies cuts repeat issues. See [how to choose the right virtual card for different online payments](/posts/英文/how-to-choose-the-right-virtual-card/) when setting up dedicated cards for cross-border spending. If you ever rotate or reissue one of those cards, review how to [prevent subscription lapses after replacing a virtual card](/posts/英文/prevent-subscription-lapses-after-replacing-a-virtual-card/) so recurring software and AI plans keep renewing without interruption.

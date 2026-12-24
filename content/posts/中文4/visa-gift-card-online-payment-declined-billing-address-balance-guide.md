@@ -19,7 +19,6 @@ keywords:
   - "Visa礼品卡有余额不能用"
   - "Visa gift card billing address"
 ---
-
 Visa礼品卡或预付卡网购被拒，就算卡里还有余额，问题通常落在五个环节：卡片未激活或状态异常、可用余额低于含税费的授权总额、姓名与账单地址或邮编未登记或不匹配、商户拒绝预付卡或拦截交易类型、存在境外或币种限制。最直接的排查入口是卡片背面印着的发行方官网或官方客服电话，先核实卡片状态、可用余额和登记资料，再决定是否重新提交付款。
 
 本文适用于实体和电子Visa预付礼品卡的线上及电话消费场景。需要分清一条权责边界：Visa是支付网络，单张礼品卡的激活规则、资料登记、风控拦截、退款进度和客服记录均由发卡方管理，Visa品牌客服无法直接查询所有发行方的卡片余额与拒绝明细。
@@ -119,3 +118,5 @@ Visa礼品卡或预付卡网购被拒，就算卡里还有余额，问题通常�
 - [美国消费者金融保护局：预付卡网上购物被拒的原因](https://www.consumerfinance.gov/ask-cfpb/why-was-my-online-purchase-with-a-prepaid-card-declined-en-521/)
 
 {{< cbpayments-button >}}
+
+如果遇到拒付的是企业卡而非预付礼品卡，可以参考[Airwallex 商业卡交易被拒排查指南](/posts/中文2/airwallex-card-transaction-declined-guide/)，按币种余额、3DS 验证和卡片限额逐项检查。

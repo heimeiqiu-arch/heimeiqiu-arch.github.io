@@ -12,7 +12,6 @@ draft: false
 categories:
   - "跨境支付"
 ---
-
 查看银行卡交易详情时，可能会看到 MCC、Merchant Category Code 或“商户类别码”等字段。用户容易把它误认为交易编号、产品代码，或把它与账单上显示的商户名称混为一谈。MCC 是描述商户业务类别的数字代码之一，主要用于支付网络与相关机构处理交易数据；它并不直接说明某笔交易购买了什么具体商品，也不能单独判断交易是否合规或是否属于欺诈。
 
 Visa 的开发者资料将 MCC 描述为四位数字代码，用来说明商户的业务类型；其商户数据手册也按不同类别列出代码和定义。Mastercard 的商户参考手册同样按商户类别整理相关代码。这些资料可以帮助理解字段含义，但代码的分配、显示和发卡行具体使用方式，应以对应卡组织规则、收单数据和发卡行说明为准。[Visa：商户类别码字段定义](https://developer.visa.com/api-reference/visa-merchant-screening-service)；[Visa Merchant Data Standards Manual](https://usa.visa.com/content/dam/VCOM/download/merchants/visa-merchant-data-standards-manual.pdf)；[Mastercard Merchant Quick Reference](https://www.mastercard.com/content/dam/mccom/shared/business/support/rules-pdfs/mastercard-quick-reference-booklet-merchant.pdf)。
@@ -61,4 +60,4 @@ MCC 也不是某个产品型号或交易的唯一流水号。同一家商户的�
 
 每月将订阅管理台账、服务商账单和银行卡记录交叉核对。若企业内部按类别分析支出，应以实际业务用途和正式凭证为依据，再把 MCC 作为辅助信息，而非唯一归类标准。具体对账步骤可参考[海外 SaaS 月末费用核对清单](/posts/中文5/overseas-saas-subscription-expense-reconciliation-checklist/)。
 
-MCC 提供的是商户业务类别线索，不是付款原因、商品明细或交易安全结论。判断一笔跨境卡消费，需要同时看商户名称、订单凭证、金额、币种和交易状态；涉及发卡行规则、奖励或争议处理时，应通过官方渠道确认适用到自己账户的具体条件。
+MCC 提供的是商户业务类别线索，不是付款原因、商品明细或交易安全结论。判断一笔跨境卡消费，需要同时看商户名称、订单凭证、金额、币种和交易状态；涉及发卡行规则、奖励或争议处理时，应通过官方渠道确认适用到自己账户的具体条件。如果核对交易状态时还涉及付款为何跳过验证或触发二次认证，可参考 [3DS SCA 豁免、低额与 TRA 及可信商户验证说明](/posts/中文5/3ds-sca-exemptions-low-value-tra-trusted-beneficiary-guide/)。

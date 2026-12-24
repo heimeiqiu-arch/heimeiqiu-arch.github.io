@@ -12,7 +12,6 @@ tags:
   - "Payment Troubleshooting"
 description: "Compare soft and hard card declines, see why online payments fail, when to retry, and how merchants and virtual card users handle them."
 ---
-
 A soft decline is a payment rejection that may succeed after extra verification, restored funds, or a later attempt, while a hard decline indicates a card, account, or permission problem that blocks approval until you fix the underlying issue. Follow one practical decision rule for failed payments: read the decline reason first, complete requested verification or make a timed retry for a soft decline, and stop submitting a hard decline until the cause changes. This guide covers cardholders, virtual card users, and merchants handling rejected online authorizations.
 
 ## Soft Decline vs. Hard Decline at a Glance
@@ -114,4 +113,4 @@ It helps only when a browser or checkout glitch disrupts the payment form or aut
 
 ### Who can explain the exact decline reason?
 
-The merchant or payment provider can explain the checkout error and related response details. The card issuer holds the fullest view of account-specific restrictions, risk checks, and authorization decisions.
+The merchant or payment provider can explain the checkout error and related response details. The card issuer holds the fullest view of account-specific restrictions, risk checks, and authorization decisions. Card network rules can also shape how authorizations and decline responses behave, so reviewing [the differences between Visa and Mastercard virtual cards](/posts/英文/visa-and-mastercard-virtual-cards-differences/) helps clarify what to expect across both networks.

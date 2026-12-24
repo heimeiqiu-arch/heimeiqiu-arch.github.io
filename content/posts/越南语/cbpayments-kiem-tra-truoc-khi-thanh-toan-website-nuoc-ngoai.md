@@ -11,7 +11,6 @@ tags:
   - "bảo mật thanh toán"
 description: "Danh sách kiểm tra trước khi thanh toán quốc tế: xác minh người bán, loại thẻ được chấp nhận, ngoại tệ, xác thực 3D Secure và cách xử lý khi bị trừ tiền."
 ---
-
 Trước khi bấm thanh toán trên website nước ngoài, hãy kiểm tra ngay năm việc: đúng người bán, website chấp nhận loại thẻ đang dùng, tổng tiền theo đúng đơn vị tiền tệ kèm khoản dự phòng, thông tin thanh toán cùng bước xác thực, và điều kiện gia hạn hoặc hoàn tiền. Quy trình này áp dụng cho thẻ vật lý, thẻ trả trước lẫn thẻ ảo khi mua phần mềm, gói đăng ký định kỳ hoặc hàng hóa quốc tế.
 
 ## Xác minh người bán và điều kiện đơn hàng
@@ -61,7 +60,7 @@ Tránh thử thanh toán nhiều lần liên tiếp trong thời gian ngắn, v�
 
 Khi thanh toán thành công, hãy lưu email xác nhận, mã đơn hàng, hóa đơn và thông tin liên hệ của người bán. Với dịch vụ định kỳ, lưu thêm ngày gia hạn và cách hủy. Trước khi gửi ảnh chụp màn hình cho bộ phận hỗ trợ, hãy che số thẻ đầy đủ, mã bảo mật, OTP, mật khẩu và dữ liệu cá nhân không liên quan. Bạn có thể xem [cách chuẩn bị bằng chứng khi gửi yêu cầu hỗ trợ thanh toán online](/posts/越南语/cbpayments-chuan-bi-bang-chung-ho-tro-thanh-toan-online/) để gửi đúng thông tin cần thiết. Đồng thời, bật thông báo giao dịch nếu phương thức đang dùng hỗ trợ để sớm phát hiện hoạt động bất thường.
 
-Ngay trước khi bấm nút "Pay", "Place order", "Subscribe" hoặc "Start trial", hãy rà lại năm câu hỏi sau:
+Ngay trước khi bấm nút "Pay", "Place order", "Subscribe" hoặc "Start trial", hãy rà lại năm câu hỏi sau: Với trường hợp mua hạ tầng web như tên miền hay máy chủ ở nước ngoài, bạn có thể xem thêm hướng dẫn về [cách đăng ký tên miền quốc tế và thanh toán dịch vụ hosting nước ngoài](/posts/越南语/cbpayments-dang-ky-ten-mien-quoc-te-thanh-toan-hosting-nuoc-ngoai/) để đối chiếu kỹ hơn trước khi hoàn tất đơn.
 
 - Đã xác minh đúng tên miền, người bán và điều khoản chưa?
 - Website có chấp nhận loại thẻ và quốc gia phát hành của bạn không?

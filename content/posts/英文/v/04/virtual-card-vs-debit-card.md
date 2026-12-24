@@ -15,7 +15,6 @@ tags:
   - "payment cards"
 description: "Compare virtual cards and debit cards for online shopping, recurring subscriptions, international payments, travel, and business expenses."
 ---
-
 Use a virtual card when you want digital card details separated from your primary bank account for online subscriptions, software tools, or e-commerce checkout. Use a physical debit card when you need direct access to a checking balance, card-present terminal payments, travel spending, or ATM cash withdrawals. Many people and businesses carry both to match each payment context. Below is how the two card types differ in structure, recurring billing, cross-border acceptance, security controls, and "virtual debit card" product labels.
 
 ## How Virtual Cards and Debit Cards Differ
@@ -103,4 +102,4 @@ A virtual card provides extra separation by keeping your primary physical card o
 
 ### Can a virtual card handle international online payments?
 
-Some virtual cards support cross-border online payments. Confirm the issuing region, supported currencies, foreign transaction or conversion fees, and international restrictions before paying an overseas merchant.
+Some virtual cards support cross-border online payments. Confirm the issuing region, supported currencies, foreign transaction or conversion fees, and international restrictions before paying an overseas merchant. If you also pay online merchants through stored-credential apps, our guide comparing [virtual cards vs digital wallets for online payments](/posts/英文/virtual-card-vs-digital-wallet-online-payments/) explains how the two payment layers differ at checkout.

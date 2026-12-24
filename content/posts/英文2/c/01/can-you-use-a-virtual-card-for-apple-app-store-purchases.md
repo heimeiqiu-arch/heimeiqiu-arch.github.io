@@ -14,7 +14,6 @@ tags:
   - "Payment Declines"
 description: "Learn when a virtual card works for Apple App Store purchases, how to check regional eligibility and add it, and how to fix declines or failed renewals."
 ---
-
 You can use a virtual card for Apple App Store purchases only if Apple supports that payment method in your Apple Account's country or region and your card issuer approves the charge. A Visa or Mastercard logo alone never guarantees acceptance, because Apple's regional rules and your issuer's controls both apply. Below are the eligibility checks, setup steps, and troubleshooting actions to get a card working or diagnose a decline.
 
 ## How Apple evaluates virtual cards by region and issuer
@@ -123,7 +122,7 @@ Start with the error message. Apple Support handles Apple Account and purchase-h
 
 ## Pre-purchase checklist
 
-Confirm these five items before paying on the App Store with a virtual card:
+Confirm these five items before paying on the App Store with a virtual card: If you also need to pull leftover funds off the card later, see [whether you can withdraw cash with a virtual card](/posts/英文/can-you-withdraw-cash-with-a-virtual-card/), as most virtual cards are built for online spending rather than ATM access.
 
 - Your Apple Account region supports the payment method.
 - Your issuer allows Apple Account charges and recurring billing where needed.
